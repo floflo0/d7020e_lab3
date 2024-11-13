@@ -144,7 +144,7 @@ Then read the `data` register `n` times (but we don't do anything with the read 
   Let's see how this goes down.
 
   ```
-  cargo symex --example ex3 --function device_test_sum --release
+  cargo symex --elf --example ex3 --function device_test_sum --release
   ```
 
   How many paths did you obtain?
