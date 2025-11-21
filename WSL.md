@@ -52,7 +52,7 @@ If this fails, you have to go back and try to figure out the problem.
 Now we want to clone the lab3:
 
 ```shell
-git clone https://vesuvio-git.neteq.ltu.se/pln/d7020e_lab3.git --branch master
+git clone https://vesuvio-git.neteq.ltu.se/pawdzi-7/d7020e_lab3.git --branch master
 ```
 
 Notice, the `--branch master`, its needed to override the politically correct `--branch main` default.
@@ -73,12 +73,13 @@ Before we can install `cargo-symex`, we first need to fix some dependencies:
 sudo apt-get update
 sudo apt install build-essential
 sudo apt-get install cmake
+sudo apt install cadical
 ```
 
 Given this worked out, you should be good to go:
 
 ```shell
-cargo install --git https://github.com/ivajon/symex --branch trivial_stack_size cargo-symex
+cargo install --git https://github.com/symex-rs/Symex --features=build-bitwuzla
 ```
 
 You can test that you got it right by:

@@ -1,8 +1,6 @@
 # Symbolic Execution
 
-In this lab you will work with symbolic execution using the [symex](https://github.com/ivajon/symex/tree/trivial_stack_size) crate.
-
-The repository is a fork by LTU student Ivar Jönsson of the original work [symex](https://github.com/norlen/symex) by LTU students Joacim Norlen and Erik Serrander.
+In this lab you will work with symbolic execution using the [symex](https://github.com/symex-rs/Symex) crate. The Symex project is work done by LTU students Ivar Jönsson, Erik Serrander and Joacim Norlen.
 
 ## Learning objectives
 
@@ -11,8 +9,6 @@ The repository is a fork by LTU student Ivar Jönsson of the original work [syme
   `Symex` is an example of a static symbolic execution framework. Static here implies that symex either covers all feasible paths or fails with an error (no approximation is done by the tool).
 
 - General characteristics of low-level symbolic execution:
-
-  In the `trivial_stack_size` branch, Ivar has extended `symex` with an execution engine for the `armv7em` instruction set (ISA). This allows for detailed/low-level analysis of binary code (extracted from `elf` files).
 
   Benefits of binary level analysis include:
 
@@ -46,18 +42,47 @@ For Windows WSL please confer to [WSL.md](WSL.md).
 
 `symex` is in early development and has not yet been released through `crates.io`. Instead you can install the tool directly from the git repo.
 
+Symex is a symbolic execution engine building on the Bitwuzla SMT solver, which in turn builds on the Cadical SAT solver. 
+
+Bitwuzla and Cadical are not Rust projects, and must be built out-of-tree. For our use-case, the easiest option is to build Bitwuzla directly as a Symex dependency
+
+Symex comes with the `build-bitwuzla` feature, which builds Bitwuzla as part of the Symex build. This allows us to avoid having a system-wide installation of Bitwuzla, however Cadical is still needed. On Linux, Cadical can typically be installed from your system package manager, e.g. on Arch
+
 ```shell
-cargo install --git https://github.com/ivajon/symex --branch trivial_stack_size cargo-symex
+yay -S cadical
 ```
+
+On MacOS, Homebrew is the recommended and supported way of sourcing Cadical
+
+```shell
+brew install cadical
+```
+
+Once you've installed Cadical, you can install Symex by running
+
+```shell
+cargo install --git https://github.com/symex-rs/Symex.git --features=build-bitwuzla
+```
+
+On MacOS, the Homebrew installation directory for Cadical is not on the default library search path, so you will need to add a Rust flag to tell the compiler where to find the Cadical library. By default using Homebrew, instead running 
+
+```shell
+RUSTFLAGS='-L /opt/homebrew/lib' cargo install --git https://github.com/symex-rs/Symex.git --features=build-bitwuzla
+```
+
+should do the trick.
+
 
 Alternatively, if you are interested in looking into the source code/and or play around with the examples in the repository, you may clone the repo and install the tool manually as follows:
 
 - `cd` to some folder outside this repo.
-- `git clone https://github.com/ivajon/symex/tree/trivial_stack_size`, and
+- `git clone https://github.com/symex-rs/Symex.git`, and
 
 - `cd symex`. Now you can install the `cargo-symex` cargo sub command.
 
-- `cargo install --path cargo-symex`
+- `cargo install --path cargo-symex --features=build-bitwuzla`
+
+In this case you will also need Cadical, and the same Rust flags apply for MacOS.
 
 If you already have a `cargo-symex` installed you can update an install by adding the `--force` flag to the install command.
 
