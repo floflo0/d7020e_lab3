@@ -22,7 +22,7 @@ In this lab you will work with symbolic execution using the [symex](https://gith
 
   - Performance (analysis at binary level is more detailed at the cost of (typically) increased number of instructions to analyze)
 
-  - An custom execution engine for each target ISA architecture is required (in this case the `armv7em`), whereas target agnostic analysis at LLVM-IR level covers all backends supported by LLVM.
+  - An expression of instruction semantics in terms of bitvector operations (a translation unit) for each target ISA architecture is required (in this case the `armv7em`), whereas target agnostic analysis at LLVM-IR level covers all backends supported by LLVM.
 
 - General understanding of execution time estimation by path analysis:
 
@@ -61,13 +61,13 @@ brew install cadical
 Once you've installed Cadical, you can install Symex by running
 
 ```shell
-cargo install --git https://github.com/symex-rs/Symex.git --features=build-bitwuzla
+cargo install --git https://github.com/symex-rs/Symex.git --features=build-bitwuzla,verbose-results
 ```
 
 On MacOS, the Homebrew installation directory for Cadical is not on the default library search path, so you will need to add a Rust flag to tell the compiler where to find the Cadical library. By default using Homebrew, instead running 
 
 ```shell
-RUSTFLAGS='-L /opt/homebrew/lib' cargo install --git https://github.com/symex-rs/Symex.git --features=build-bitwuzla
+RUSTFLAGS='-L /opt/homebrew/lib' cargo install --git https://github.com/symex-rs/Symex.git --features=build-bitwuzla,verbose-results
 ```
 
 should do the trick.
@@ -80,7 +80,7 @@ Alternatively, if you are interested in looking into the source code/and or play
 
 - `cd symex`. Now you can install the `cargo-symex` cargo sub command.
 
-- `cargo install --path cargo-symex --features=build-bitwuzla`
+- `cargo install --path cargo-symex --features=build-bitwuzla,verbose-results`
 
 In this case you will also need Cadical, and the same Rust flags apply for MacOS.
 
