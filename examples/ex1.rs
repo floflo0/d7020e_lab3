@@ -1,6 +1,6 @@
-//! cargo symex --elf --example ex1 --function get_sign [--release]
-//! cargo symex --elf --example ex1 --function addu [--release]
-//! cargo symex --elf --example ex1 --function addi [--release]
+//! cargo symex --example ex1 [--release] function get_sign
+//! cargo symex --example ex1 [--release] function addu
+//! cargo symex --example ex1 [--release] function addi
 //!
 //! functional verification
 
