@@ -6,7 +6,7 @@ The `cargo-symex` cli toll integrates as a sub-command `cargo symex`. You can in
 
 Run the tool:
 ```shell
-cargo symex --elf --example ex1 --function get_sign
+cargo symex --example ex1 function get_sign
 ```
 
 If you get an error at this point check the install instructions. If still does not work let me know on the discord and we'll figure out a solution.
@@ -15,15 +15,15 @@ If you get an error at this point check the install instructions. If still does 
 
   [Paste your output here]
 
-  If everything worked out correctly `symex` will report three paths (PATH 1, PATH 2 and PATH 3).
+  If everything worked out correctly `symex` will report three paths (PATH 0, PATH 1 and PATH 2).
 
   For each path it should report `Symbolic:` (reflecting the symbolic argument register(s)), and `End State:` (the final values for each register being touched). You should also see the aggregated number of assembly instruction executed along the path, and the estimated (upper bound) execution time in CPU cycles.
 
 - Ex1 A2) 
   
-  Each path returns with a value (as the function `get_sign` is returning an `i32` typed value). Arguments is stored in the `R0..R3` (additional arguments are passed on the stack). Results come in `R0, R1` (essentially following/extending on the C ABI). For mare info you can look at e.g. [Arm Blog](https://community.arm.com/arm-community-blogs/b/architectures-and-processors-blog/posts/on-the-aapcs-with-an-application-to-efficient-parameter-passing), or even the ARM official spec [ARM ABI](https://github.com/ARM-software/abi-aa/releases), (but its a lot of info to dig through). 
+  Each path returns with a value (as the function `get_sign` is returning an `i32` typed value). Arguments is stored in the `R0..R3` (additional arguments are passed on the stack). Results come in `R0, R1` (essentially following/extending on the C ABI). For more info you can look at e.g. [Arm Blog](https://community.arm.com/arm-community-blogs/b/architectures-and-processors-blog/posts/on-the-aapcs-with-an-application-to-efficient-parameter-passing), or even the ARM official spec [ARM ABI](https://github.com/ARM-software/abi-aa/releases), (but its a lot of info to dig through). 
 
-  The register values are written in hex, use a converter e.g., [RapidTables](https://www.rapidtables.com/convert/number/binary-to-decimal.html).
+  The register values are written in binary, use a converter e.g., [RapidTables](https://www.rapidtables.com/convert/number/binary-to-decimal.html).
 
   For each path now look at the `Symbolic:` and `End State` and carefully match which reported path, that corresponds to each path in the source code:
   
@@ -65,7 +65,7 @@ If you get an error at this point check the install instructions. If still does 
 
   [Which input value in unsigned integer in decimal triggered the success path]
 
-  [Which was the corresponding result (R1) in unsigned decimal]
+  [Which was the corresponding result (R1) expression? What does it mean?]
 
   Now fix the code such that it returns the `u32::MAX` in case the value would wrap. Hint, you can use an `if then else` expression here.
 
@@ -79,11 +79,16 @@ If you get an error at this point check the install instructions. If still does 
 
   [Which input value in unsigned integer in decimal triggered a normal add]
 
-  [Which was the corresponding result (R1) in unsigned decimal]
+  [Which was the corresponding result (R1) expression? What does it mean? (HINT: (the Quantifier-Free Bit Vector (QF-BV) formulas)[https://smt-lib.org/logics-all.shtml#QF_BV] define common bitvector operations)]
 
   [Which input value in unsigned integer in decimal triggered a saturating add]
 
-  [Which was the corresponding result (R1) in unsigned decimal]
+  [Which was the corresponding result (R1) expression? What does it mean?]
+
+  The saturating add should result in a constant R1 value, while the normal add should result in an expression for R1.
+  Why is this?
+
+  [Your answer here]
 
   Add/commit/push as a new git branch `B1`.
 
@@ -94,7 +99,7 @@ If you get an error at this point check the install instructions. If still does 
   Run the example:
 
   ```shell
-  cargo symex --elf --example ex1 --function addi
+  cargo symex --example ex1 --function addi
   ```
 
   [Paste output here]
@@ -121,17 +126,15 @@ If you get an error at this point check the install instructions. If still does 
 
   [Which input value in signed integer in decimal triggered a normal add]
 
-  [Which was the corresponding result (R1) in signed decimal]
+  [Which was the corresponding result (R1) expression? What does it mean?]
 
   [Which input value in unsigned integer in decimal triggered a positive saturating add]
 
-  [Which was the corresponding result (R1) in unsigned decimal]
+  [Which was the corresponding result (R1)?]
 
   [Which input value in unsigned integer in decimal triggered a negative saturating add]
 
-  [Which was the corresponding result (R1) in unsigned decimal]
-
-  Add/commit/push as a new git branch `B2`.
+  [Which was the corresponding result (R1)?]
 
 ---
 

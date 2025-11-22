@@ -23,8 +23,9 @@ In this exercise we will look at a release build of the `timed_loop` also found 
   Now its time (pun intended) to look at the timing estimation.
 
   ```shell
-  cargo symex --elf --example ex2 --function timed_loop --release
+  cargo symex --example ex2 --release function timed_loop
   ```
+  (This might take a while...)
 
   [Paste your result here]
 

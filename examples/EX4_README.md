@@ -31,7 +31,7 @@ pub fn equal_formula_rec(n: u8) {
 Run:
 
 ```shell
-cargo symex --elf --example ex4 --function equal_formula_rec --release
+cargo symex --example ex4 --release function equal_formula_rec
 ```
 
 However, inherent to symbolic execution, we might run into path explosion. For the `sum_recursive` function, each `n` will render a new path. So the number of paths is linear to `n`. `n` is this case can be any number that fits into a `u8` (so 2\*\*8 = 256). Under the hood, the SMT solver will try to satisfy constraints with increasing complexity, so the execution time is likely exponential in `n`.
@@ -85,7 +85,7 @@ pub fn equal_iter_rec(n: u8) {
 Run:
 
 ```shell
-cargo symex --elf --example ex4 --function equal_iter_rec --release
+cargo symex --example ex4 --release function equal_iter_rec
 ```
 
 Now look at the `sum_iterative` code in detail, identify the problem and fix the bug.
@@ -106,7 +106,7 @@ Under the hood, symbolic execution operates on a representation of the program a
 
 For this lab `symex` performs symbolic execution on the `elf` binary (so it is simulating the machine code instructions according to the ARM documentation). In this way, paths found by `symex` equates 1-1 to paths taken by the actual processor. In this way, we can estimate both execution time and stack memory depth.
 
-`symex` provides an execution engines for `LLVM-IR` and `armv6m`. `armv7em`. This allows `symex` `LLVM-IR` analysis to be used with any language that uses `LLVM` for code generation (which includes, Rust, C, C++, etc.). However, we need access to the `LLVM-IR`, so we cannot analyze inline assembly and code linked to our application (unless it is linked in as `LLVM-IR`, so libraries compiled with `gcc` is a no go).
+`symex` provides an execution engines for `LLVM-IR`, `armv6m`, `armv7em` and `riscv32i`. This allows `symex` `LLVM-IR` analysis to be used with any language that uses `LLVM` for code generation (which includes, Rust, C, C++, etc.). However, we need access to the `LLVM-IR`, so we cannot analyze inline assembly and code linked to our application (unless it is linked in as `LLVM-IR`, so libraries compiled with `gcc` is a no go).
 
 More importantly, analysis at `LLVM-IR` level does not reflect the exact behavior of the target binary, as applications are further optimized in the backend (on assembly level) and at link time.
 
@@ -133,36 +133,32 @@ And prior research:
 Now let us inspect the our three implementations.
 
 ```shell
-cargo symex --elf --example ex4 --function complexity_sum_recursive --release
+cargo symex --example ex4 --release function complexity_sum_recursive
 
-cargo symex --elf --example ex4 --function complexity_sum_iterative --release
+cargo symex --example ex4 --release function complexity_sum_iterative
 
-cargo symex --elf --example ex4 --function complexity_sum_formula --release
+cargo symex --example ex4 --release function complexity_sum_formula
 ```
 
 For each test, report three values
 
 - P: number of paths
 
-- I: number of instructions for final path
-
 - C: number of clock cycles for final path
-
-- S: stack usage for the final path
 
 Your answer for complexity_sum_recursive:
 
-[P, I, C, S]
+[P, C]
 
 Your answer for complexity_sum_iterative:
 
-[P, I, C, S]
+[P, C]
 
 Your answer for complexity_sum_formula:
 
-[P, I, C, S]
+[P, C]
 
-In your own words, compare the P, I, C, S results obtained, and why did the complexity_sum_formula just produce one path?
+In your own words, compare the P, C results obtained, and why did the complexity_sum_formula just produce one path?
 
 [Your answer here]
 
@@ -179,6 +175,5 @@ You should now have gained basic insights into the use of symbolic execution to:
 - Test for functional equivalence. Can we replace one implementation by another?
 - Symbolic execution to assess performance differences. Can we distinguish good implementations from bad ones regarding performance?
 - Model based (safe) worst case cycle estimations.
-- Worst case stack usage (also for recursive code).
 
 In prior research at LTU, we developed an automated framework that generated concrete input assignments triggering each found path, which was fed to an automated test-bed that replayed each path on the actual target and measured the corresponding execution time. However, this tool was based on `cargo klee`, which is adopting _dynamic_ symbolic execution and thus may be inexact. Moreover, `klee` operates on LLVM-IR, thus even without approximation, the actual paths running on the target might differ (due to backend code generation and optimizations). Adopting `symex --elf` addresses these shortcomings, and You can take part in developing a further improved worst case execution time (WCET) framework, challenging the best WCET tools!

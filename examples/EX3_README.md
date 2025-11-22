@@ -76,7 +76,7 @@ Then read the `data` register `n` times (but we don't do anything with the read 
   Run the test.
 
   ```shell
-  cargo symex --elf --example ex3 --function device_test --release
+  cargo symex --example ex3 --release function device_test
   ```
 
   [Paste your output here]

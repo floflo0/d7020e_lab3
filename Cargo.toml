@@ -9,8 +9,8 @@ cortex-m = { version = "0.7.7", features = [
     "critical-section-single-core",
 ] }
 cortex-m-rt = "0.7.5"
-symex_lib = { git = "https://github.com/ivajon/symex", branch = "trivial_stack_size" }
-valid_derive = { git = "https://github.com/ivajon/symex" }
+symex_lib = { git = "https://github.com/symex-rs/symex"}
+valid_derive = { git = "https://github.com/symex-rs/symex" }
 
 panic-halt = "1.0.0"
 
@@ -21,7 +21,7 @@ version = "0.18.0"
 
 [profile.dev]
 codegen-units = 1
-debug = 2
+debug = true
 debug-assertions = true
 incremental = false
 opt-level = 3
@@ -30,7 +30,7 @@ overflow-checks = true
 # cargo build/run --release
 [profile.release]
 codegen-units = 1
-debug = 2
+debug = true
 debug-assertions = true
 incremental = false
 lto = 'fat'
