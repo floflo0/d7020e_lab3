@@ -10,7 +10,7 @@ use panic_halt as _;
 #[no_mangle]
 #[inline(never)]
 pub fn timed_loop() {
-    for _ in 0..10000 {
+    for _ in 0..1000 {
         cortex_m::asm::nop();
     }
 }
@@ -18,7 +18,7 @@ pub fn timed_loop() {
 #[entry]
 
 fn main() -> ! {
-    // force the result to be read, thus prevent LLVM to optimize out the `get_sign` function.
+    // force the result to be read, thus prevent LLVM to optimize out the `timed_loop` function.
     unsafe {
         core::ptr::read_volatile(&timed_loop());
     }
