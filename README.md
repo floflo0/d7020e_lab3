@@ -58,6 +58,12 @@ On MacOS, Homebrew is the recommended and supported way of sourcing Cadical
 brew install cadical
 ```
 
+It appears some other dependencies are needed, one of them is `meson`, you can also get it via e.g. Homebrew
+
+```shell
+brew install meson
+```
+
 Once you've installed Cadical, you can install Symex by running
 
 ```shell
