@@ -96,7 +96,7 @@ Then read the `data` register `n` times (but we don't do anything with the read 
   Now let's try again:
 
   ```shell
-  cargo symex --elf --example ex3 --function device_test --release
+  cargo symex --example ex3 --release function device_test
   ```
 
   [Paste your output here]
@@ -115,7 +115,7 @@ Then read the `data` register `n` times (but we don't do anything with the read 
   Now, let's see what happens:
 
   ```shell
-  cargo symex --elf --example ex3 --function device_test_sum --release
+  cargo symex --example ex3 --release function device_test_sum
   ```
 
   [Your output here]
@@ -144,7 +144,7 @@ Then read the `data` register `n` times (but we don't do anything with the read 
   Let's see how this goes down.
 
   ```
-  cargo symex --elf --example ex3 --function device_test_sum --release
+  cargo symex --example ex3 --release function device_test_sum
   ```
 
   How many paths did you obtain?
@@ -156,7 +156,7 @@ Then read the `data` register `n` times (but we don't do anything with the read 
   Now re-run the test but pipe it to a file:
 
   ```shell
-  cargo symex --elf --example ex3 --function device_test_sum --release > ex3_fail.txt
+  cargo symex --example ex3 --release function device_test_sum > ex3_fail.txt
   ```
 
   Now, take a close look at the generated file and identify the first path that led to an error.
