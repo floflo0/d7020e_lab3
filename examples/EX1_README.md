@@ -52,7 +52,7 @@ If you get an error at this point check the install instructions. If still does 
   Run the example:
 
   ```shell
-  cargo symex --elf --example ex1 --function addu
+  cargo symex --example ex1 function addu
   ```
 
   [Paste output here]
@@ -99,7 +99,7 @@ If you get an error at this point check the install instructions. If still does 
   Run the example:
 
   ```shell
-  cargo symex --example ex1 --function addi
+  cargo symex --example ex1 function addi
   ```
 
   [Paste output here]
