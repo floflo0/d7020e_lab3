@@ -163,7 +163,7 @@ Then read the `data` register `n` times (but we don't do anything with the read 
 
   [Past your first failing path here]
 
-  Under `Symbolic:` for each test you will find the assigned registers and a set of `any` marked symbolic values. The `any` values are introduced in the `Device` model.
+  Under `Variables:` for each path you will find the assigned registers and a set of `any` marked symbolic values. The `any` values are introduced in the `Device` model.
 
   As seen, the number of generated `any` values differs between reported paths.
 
