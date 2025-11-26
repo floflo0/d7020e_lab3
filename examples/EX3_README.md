@@ -81,7 +81,7 @@ Then read the `data` register `n` times (but we don't do anything with the read 
 
   [Paste your output here]
 
-  You should have encountered an `Error` (if not go back and check, if still no error let me know on Discord).
+  One of the paths through the program should have led to a panic. (if not go back and check, if still no panic let me know on Discord).
 
 - Ex3 A2)
 
@@ -151,7 +151,7 @@ Then read the `data` register `n` times (but we don't do anything with the read 
 
   [Your answer here]
 
-  At this point you should have obtained a significant number of paths, many of them failing with an `Error`. (If not double check and report.)
+  At this point you should have obtained a significant number of paths, many of them failing with a panic. (If not double check and report.)
 
   Now re-run the test but pipe it to a file:
 
@@ -159,7 +159,7 @@ Then read the `data` register `n` times (but we don't do anything with the read 
   cargo symex --example ex3 --release function device_test_sum > ex3_fail.txt
   ```
 
-  Now, take a close look at the generated file and identify the first path that led to an error.
+  Now, take a close look at the generated file and identify the first path that led to a panic.
 
   [Past your first failing path here]
 
