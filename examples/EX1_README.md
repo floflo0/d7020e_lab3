@@ -67,7 +67,7 @@ If you get an error at this point check the install instructions. If still does 
 
   [Which was the corresponding result (R1) expression? What does it mean?]
 
-  Now fix the code such that it returns the `u32::MAX` in case the value would wrap. Hint, you can use an `if then else` expression here.
+  Now fix the code such that it returns the `u32::MAX` in case the value would wrap. Hint, you can check operations implemented on the `u32` type by the `core` library in the docs, or use an `if then else` expression here.
 
   Run the example, to validate that there are no panics.
 
@@ -85,7 +85,7 @@ If you get an error at this point check the install instructions. If still does 
 
   [Which was the corresponding result (R1) expression? What does it mean?]
 
-  The saturating add should result in a constant R1 value, while the normal add should result in an expression for R1.
+  The saturating path should result in a constant R1 value, while the normal path should result in an expression for R1.
   Why is this?
 
   [Your answer here]
@@ -114,7 +114,7 @@ If you get an error at this point check the install instructions. If still does 
 
   [Which was the corresponding result (R1) in signed decimal]
 
-  Now fix the code such that it returns the `i32::MAX` in case the value would overflow on the positive side and `i32::MIN` if it would overflow on the negative side. Hint, you can use a nested `if then else` expression here.
+  Now fix the code such that it returns the `i32::MAX` in case the value would overflow on the positive side and `i32::MIN` if it would overflow on the negative side. The ARMv7 instruction set offers a saturating add instruction, exposed by the `core` library through `i32::saturating_add`. This is one of the few instructions Symex does not yet support, you may look into extending Symex with support for saturating operations as a higher grade project. Hint, to avoid the saturating add instruction, you can use an `if then else` expression here.
 
   Run the example, to validate that there are no panics.
 
@@ -145,8 +145,6 @@ The idea here is to exercise analysis, panic detection and avoidance (not necess
 The examples shown are trivial, you could probably have come up with panic:ing solutions by hand. However, for more complex examples `symex` holds your hand. Our tool will automatically find ALL paths that lead up to a panic, not relying on You to figure them out manually (by e.g., extensive unit testing).
 
 Already at this point you have learned to reap the benefits of symbolic execution though the `symex` tool is in early stages.
-
-As an aside: Regarding saturating arithmetics, if extreme/optimal performance is required, the Rust compiler allows to exploit hardware supported saturating arithmetics by means of compiler intrinsics, in this case the [saturating_add](https://doc.rust-lang.org/std/intrinsics/fn.saturating_add.html) intrinsic. However, (this) intrinsic is not yet stabilized thus requires the nightly compiler. 
 
 
 
