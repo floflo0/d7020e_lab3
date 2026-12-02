@@ -130,6 +130,8 @@ And prior research:
 
 - [Verification of Safety Functions Implemented in Rust: a Symbolic Execution based approach](http://ltu.diva-portal.org/smash/record.jsf?pid=diva2%3A1426544&dswid=-2583)
 
+- [Minimally Intrusive Safety and Security Verification of Rust RTIC Applications](http://ltu.diva-portal.org/smash/record.jsf?pid=diva2:2051945)
+
 Now let us inspect the our three implementations.
 
 ```shell
