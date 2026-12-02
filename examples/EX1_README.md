@@ -17,7 +17,7 @@ If you get an error at this point check the install instructions. If still does 
 
   If everything worked out correctly `symex` will report three paths (PATH 0, PATH 1 and PATH 2).
 
-  For each path it should report `Symbolic:` (reflecting the symbolic argument register(s)), and `End State:` (the final values for each register being touched). You should also see the aggregated number of assembly instruction executed along the path, and the estimated (upper bound) execution time in CPU cycles.
+  For each path it should report a `Final state` for the path: `Variables:` (reflecting the symbolic argument register(s)), and `Register File:` (the final values for each register being touched). You should also see the estimated (upper bound) execution time in CPU cycles.
 
 - Ex1 A2) 
   
@@ -25,7 +25,7 @@ If you get an error at this point check the install instructions. If still does 
 
   The register values are written in binary, use a converter e.g., [RapidTables](https://www.rapidtables.com/convert/number/binary-to-decimal.html).
 
-  For each path now look at the `Symbolic:` and `End State` and carefully match which reported path, that corresponds to each path in the source code:
+  For each path now look at the `Variables:` and `Register File:` and carefully match which reported path that corresponds to each path in the source code:
   
   Path 1
   
