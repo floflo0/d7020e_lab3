@@ -34,10 +34,10 @@ impl Device {
         // we return an unknown number of bytes received
         #[allow(clippy::let_and_return)]
         let n = u8::any();
-        //assume(n <= 8);
-        //for v in self.buffer[0..n as usize].iter_mut() {
-        //    *v = u8::any()
-        //}
+        assume(n <= 8);
+        for v in self.buffer[0..n as usize].iter_mut() {
+           *v = u8::any()
+        }
         n
     }
 
@@ -69,7 +69,7 @@ pub fn device_test_sum() -> u8 {
 
     let mut sum: u8 = 0;
     for _ in 0..n {
-        sum += device.data();
+        sum = u8::saturating_add(sum,device.data());
     }
     sum
 }

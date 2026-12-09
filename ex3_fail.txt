@@ -1,0 +1,3481 @@
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ PATH 0 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+Visited:
+	device_test_sum
+	symbolic<core::mem::maybe_uninit::MaybeUninit<u8>>
+	symbolic_size<core::mem::maybe_uninit::MaybeUninit<u8>>
+	assume
+Named variables : 
+	
+Function arguments: 
+	
+Final state : 
+	Variables:
+		FPSCR :	 Solution: 0b00000000110000000000000000000011 (others possible)
+			 Expression: BitwuzlaExpr(FPSCR)
+		R7 :	 Solution: 0b00000000000000000000000000000011 (others possible)
+			 Expression: BitwuzlaExpr(R7)
+		XPSR :	 Constant: 0b00000000000000000000000000000000
+		SP :	 Constant: 0b00100000000001000000000000000000
+		R6 :	 Solution: 0b00000000000000000000000000000011 (others possible)
+			 Expression: BitwuzlaExpr(R6)
+		LR :	 Constant: 0b11111111111111111111111111111110
+		R8 :	 Solution: 0b00000000000000000000000000000011 (others possible)
+			 Expression: BitwuzlaExpr(R8)
+		R5 :	 Solution: 0b00000000000000000000000000000011 (others possible)
+			 Expression: BitwuzlaExpr(R5)
+		any_0 :	 Constant: 0b00000000
+		R0 :	 Constant: 0b00100000000000111111111111100110
+		R4 :	 Solution: 0b00000000000000000000000000000011 (others possible)
+			 Expression: BitwuzlaExpr(R4)
+		R1 :	 Constant: 0b00000000000000000000000000000001
+	FP Variables:
+	Register file:
+		R1 :	 Constant: 0b00000000000000000000000000000001
+		R6 :	 Solution: 0b00000000000000000000000000000110 (others possible)
+			 Expression: Large symbolic expression
+		LR :	 Constant: 0b00000000000000000000001010110101
+		XPSR :	 Constant: 0b01100000000000000000000000000000
+		R4 :	 Solution: 0b00000000000000000000000000000110 (others possible)
+			 Expression: Large symbolic expression
+		R0 :	 Constant: 0b00000000000000000000000000000000
+		SP :	 Constant: 0b00100000000001000000000000000000
+		FPSCR :	 Solution: 0b00000000110000000000000000000000 (others possible)
+			 Expression: Large symbolic expression
+		R5 :	 Solution: 0b00000000000000000000000000000110 (others possible)
+			 Expression: Large symbolic expression
+		R7 :	 Solution: 0b00000000000000000000000000000110 (others possible)
+			 Expression: Large symbolic expression
+		R8 :	 Solution: 0b00000000000000000000000000000110 (others possible)
+			 Expression: Large symbolic expression
+	Flags:
+
+Rounding mode : Ties toward zero
+
+
+Execution took : 82
+Result: Success
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ PATH 1 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+Logs:
+	<device_test_sum ()> -> [WARN]: PC: 0x2be: Forking paths due to conditional branch
+Visited:
+	device_test_sum
+	symbolic<core::mem::maybe_uninit::MaybeUninit<u8>>
+	symbolic_size<core::mem::maybe_uninit::MaybeUninit<u8>>
+	assume
+	symbolic<core::mem::maybe_uninit::MaybeUninit<u8>>
+	symbolic_size<core::mem::maybe_uninit::MaybeUninit<u8>>
+Constraints:
+
+	[CONSTRAINT]: un_named = 0x1
+Named variables : 
+	
+Function arguments: 
+	
+Final state : 
+	Variables:
+		FPSCR :	 Solution: 0b00000000100000000000000000000011 (others possible)
+			 Expression: BitwuzlaExpr(FPSCR)
+		R7 :	 Solution: 0b00000000000000000000000000000101 (others possible)
+			 Expression: BitwuzlaExpr(R7)
+		XPSR :	 Constant: 0b00000000000000000000000000000000
+		SP :	 Constant: 0b00100000000001000000000000000000
+		R6 :	 Solution: 0b00000000000000000000000000000101 (others possible)
+			 Expression: BitwuzlaExpr(R6)
+		LR :	 Constant: 0b11111111111111111111111111111110
+		R8 :	 Solution: 0b00000000000000000000000000000101 (others possible)
+			 Expression: BitwuzlaExpr(R8)
+		R5 :	 Solution: 0b00000000000000000000000000000101 (others possible)
+			 Expression: BitwuzlaExpr(R5)
+		any_0 :	 Constant: 0b00000001
+		R0 :	 Constant: 0b00100000000000111111111111100110
+		R4 :	 Solution: 0b00000000000000000000000000000101 (others possible)
+			 Expression: BitwuzlaExpr(R4)
+		any_1 :	 Solution: 0b00000011 (others possible)
+			 Expression: BitwuzlaExpr(any_1)
+		R1 :	 Constant: 0b00000000000000000000000000000001
+		R2 :	 Solution: 0b00000000000000000000000000000110 (others possible)
+			 Expression: Large symbolic expression
+	FP Variables:
+	Register file:
+		R1 :	 Constant: 0b00100000000000111111111111011000
+		R6 :	 Solution: 0b00000000000000000000000000001100 (others possible)
+			 Expression: Large symbolic expression
+		LR :	 Constant: 0b00000000000000000000001101110111
+		XPSR :	 Constant: 0b01100000000000000000000000000000
+		R4 :	 Solution: 0b00000000000000000000000000001100 (others possible)
+			 Expression: Large symbolic expression
+		R0 :	 Solution: 0b00000000000000000000000000000101 (others possible)
+			 Expression: Large symbolic expression
+		SP :	 Constant: 0b00100000000001000000000000000000
+		R2 :	 Solution: 0b00000000000000000000000000001100 (others possible)
+			 Expression: Large symbolic expression
+		FPSCR :	 Solution: 0b00000000110000000000000000000110 (others possible)
+			 Expression: Large symbolic expression
+		R5 :	 Solution: 0b00000000000000000000000000001100 (others possible)
+			 Expression: Large symbolic expression
+		R7 :	 Solution: 0b00000000000000000000000000001100 (others possible)
+			 Expression: Large symbolic expression
+		R8 :	 Solution: 0b00000000000000000000000000001100 (others possible)
+			 Expression: Large symbolic expression
+	Flags:
+
+Rounding mode : Ties toward zero
+
+
+Execution took : 137
+Result: Success
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ PATH 1 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+Logs:
+	<device_test_sum ()> -> [WARN]: PC: 0x2be: Forking paths due to conditional branch
+	<device_test_sum ()> -> [WARN]: PC : 0x2d4 -> in file /home/floris/.rustup/toolchains/stable-x86_64-unknown-linux-gnu/lib/rustlib/src/rust/library/core/src/slice/iter/macros.rs on line 180: Forking paths due to conditional branch
+Visited:
+	device_test_sum
+	symbolic<core::mem::maybe_uninit::MaybeUninit<u8>>
+	symbolic_size<core::mem::maybe_uninit::MaybeUninit<u8>>
+	assume
+	symbolic<core::mem::maybe_uninit::MaybeUninit<u8>>
+	symbolic_size<core::mem::maybe_uninit::MaybeUninit<u8>>
+	symbolic<core::mem::maybe_uninit::MaybeUninit<u8>>
+	symbolic_size<core::mem::maybe_uninit::MaybeUninit<u8>>
+	panic
+	panic_fmt
+Constraints:
+
+	[CONSTRAINT]: un_named = 0x1
+Named variables : 
+	
+Function arguments: 
+	
+Final state : 
+	Variables:
+		R8 :	 Solution: 0b00000000000000000000000000001111 (others possible)
+			 Expression: BitwuzlaExpr(R8)
+		R7 :	 Solution: 0b00000000000000000000000000001111 (others possible)
+			 Expression: BitwuzlaExpr(R7)
+		XPSR :	 Constant: 0b00000000000000000000000000000000
+		SP :	 Constant: 0b00100000000001000000000000000000
+		any_1 :	 Solution: 0b10000011 (others possible)
+			 Expression: BitwuzlaExpr(any_1)
+		R5 :	 Solution: 0b00000000000000000000000000001111 (others possible)
+			 Expression: BitwuzlaExpr(R5)
+		any_0 :	 Constant: 0b00000010
+		R0 :	 Constant: 0b00100000000000111111111111100110
+		any_2 :	 Solution: 0b11111111 (others possible)
+			 Expression: BitwuzlaExpr(any_2)
+		R1 :	 Constant: 0b00000000000000000000000000000001
+		FPSCR :	 Solution: 0b00000000100000000000000000000101 (others possible)
+			 Expression: BitwuzlaExpr(FPSCR)
+		LR :	 Constant: 0b11111111111111111111111111111110
+		R6 :	 Solution: 0b00000000000000000000000000001111 (others possible)
+			 Expression: BitwuzlaExpr(R6)
+		R2 :	 Solution: 0b00000000000000000000000010000110 (others possible)
+			 Expression: Large symbolic expression
+		R4 :	 Solution: 0b00000000000000000000000000001111 (others possible)
+			 Expression: BitwuzlaExpr(R4)
+	FP Variables:
+	Register file:
+		R1 :	 Constant: 0b00100000000000111111111111011000
+		R6 :	 Constant: 0b00100000000000111111111111011000
+		LR :	 Constant: 0b00000000000000000000001111000111
+		XPSR :	 Constant: 0b10000000000000000000000000000000
+		R4 :	 Constant: 0b00000000000000000000000000000001
+		R0 :	 Solution: 0b11000011000000000000000000000000 (others possible)
+			 Expression: Large symbolic expression
+		SP :	 Constant: 0b00100000000000111111111111010000
+		R2 :	 Solution: 0b00000000000000000000000011111011 (others possible)
+			 Expression: Large symbolic expression
+		FPSCR :	 Solution: 0b00000000110000000000000000000000 (others possible)
+			 Expression: Large symbolic expression
+		R5 :	 Solution: 0b00000000000000000000000110000011 (others possible)
+			 Expression: Large symbolic expression
+		R7 :	 Constant: 0b00100000000000111111111111010000
+		R8 :	 Constant: 0b00000000000000000000000000000010
+	Flags:
+
+Rounding mode : Ties toward zero
+
+
+Execution took : 193
+Result: Failure panic
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ PATH 3 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+Logs:
+	<device_test_sum ()> -> [WARN]: PC: 0x2be: Forking paths due to conditional branch
+	<device_test_sum ()> -> [WARN]: PC : 0x2d4 -> in file /home/floris/.rustup/toolchains/stable-x86_64-unknown-linux-gnu/lib/rustlib/src/rust/library/core/src/slice/iter/macros.rs on line 180: Forking paths due to conditional branch
+	<device_test_sum ()> -> [WARN]: PC: 0x37e: Forking paths due to conditional branch
+Visited:
+	device_test_sum
+	symbolic<core::mem::maybe_uninit::MaybeUninit<u8>>
+	symbolic_size<core::mem::maybe_uninit::MaybeUninit<u8>>
+	assume
+	symbolic<core::mem::maybe_uninit::MaybeUninit<u8>>
+	symbolic_size<core::mem::maybe_uninit::MaybeUninit<u8>>
+	symbolic<core::mem::maybe_uninit::MaybeUninit<u8>>
+	symbolic_size<core::mem::maybe_uninit::MaybeUninit<u8>>
+Constraints:
+
+	[CONSTRAINT]: un_named = 0x1
+Named variables : 
+	
+Function arguments: 
+	
+Final state : 
+	Variables:
+		R8 :	 Solution: 0b00000000000000000000000000001010 (others possible)
+			 Expression: BitwuzlaExpr(R8)
+		R7 :	 Solution: 0b00000000000000000000000000001010 (others possible)
+			 Expression: BitwuzlaExpr(R7)
+		XPSR :	 Constant: 0b00000000000000000000000000000000
+		SP :	 Constant: 0b00100000000001000000000000000000
+		any_1 :	 Solution: 0b00000000 (others possible)
+			 Expression: BitwuzlaExpr(any_1)
+		R5 :	 Solution: 0b00000000000000000000000000001010 (others possible)
+			 Expression: BitwuzlaExpr(R5)
+		any_0 :	 Constant: 0b00000010
+		R0 :	 Constant: 0b00100000000000111111111111100110
+		any_2 :	 Solution: 0b11110010 (others possible)
+			 Expression: BitwuzlaExpr(any_2)
+		R1 :	 Constant: 0b00000000000000000000000000000001
+		FPSCR :	 Solution: 0b00000000100000000000000000000000 (others possible)
+			 Expression: BitwuzlaExpr(FPSCR)
+		LR :	 Constant: 0b11111111111111111111111111111110
+		R6 :	 Solution: 0b00000000000000000000000000001010 (others possible)
+			 Expression: BitwuzlaExpr(R6)
+		R2 :	 Solution: 0b00000000000000000000000000001010 (others possible)
+			 Expression: Large symbolic expression
+		R4 :	 Solution: 0b00000000000000000000000000001010 (others possible)
+			 Expression: BitwuzlaExpr(R4)
+	FP Variables:
+	Register file:
+		R1 :	 Constant: 0b00100000000000111111111111011000
+		R6 :	 Solution: 0b00000000000000000000000000001001 (others possible)
+			 Expression: Large symbolic expression
+		LR :	 Constant: 0b00000000000000000000001101110111
+		XPSR :	 Constant: 0b01100000000000000000000000000000
+		R4 :	 Solution: 0b00000000000000000000000000001001 (others possible)
+			 Expression: Large symbolic expression
+		R0 :	 Solution: 0b00000000000000000000000011111111 (others possible)
+			 Expression: Large symbolic expression
+		SP :	 Constant: 0b00100000000001000000000000000000
+		R2 :	 Solution: 0b00000000000000000000000011110110 (others possible)
+			 Expression: Large symbolic expression
+		FPSCR :	 Solution: 0b00000000110000000000000000000011 (others possible)
+			 Expression: Large symbolic expression
+		R5 :	 Solution: 0b00000000000000000000000000001001 (others possible)
+			 Expression: Large symbolic expression
+		R7 :	 Solution: 0b00000000000000000000000000001001 (others possible)
+			 Expression: Large symbolic expression
+		R8 :	 Solution: 0b00000000000000000000000000001001 (others possible)
+			 Expression: Large symbolic expression
+	Flags:
+
+Rounding mode : Ties toward zero
+
+
+Execution took : 193
+Result: Success
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ PATH 4 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+Logs:
+	<device_test_sum ()> -> [WARN]: PC: 0x2be: Forking paths due to conditional branch
+	<device_test_sum ()> -> [WARN]: PC : 0x2d4 -> in file /home/floris/.rustup/toolchains/stable-x86_64-unknown-linux-gnu/lib/rustlib/src/rust/library/core/src/slice/iter/macros.rs on line 180: Forking paths due to conditional branch
+	<device_test_sum ()> -> [WARN]: PC : 0x2ea -> in file /home/floris/.rustup/toolchains/stable-x86_64-unknown-linux-gnu/lib/rustlib/src/rust/library/core/src/slice/iter/macros.rs on line 180: Forking paths due to conditional branch
+Visited:
+	device_test_sum
+	symbolic<core::mem::maybe_uninit::MaybeUninit<u8>>
+	symbolic_size<core::mem::maybe_uninit::MaybeUninit<u8>>
+	assume
+	symbolic<core::mem::maybe_uninit::MaybeUninit<u8>>
+	symbolic_size<core::mem::maybe_uninit::MaybeUninit<u8>>
+	symbolic<core::mem::maybe_uninit::MaybeUninit<u8>>
+	symbolic_size<core::mem::maybe_uninit::MaybeUninit<u8>>
+	symbolic<core::mem::maybe_uninit::MaybeUninit<u8>>
+	symbolic_size<core::mem::maybe_uninit::MaybeUninit<u8>>
+	panic
+	panic_fmt
+Constraints:
+
+	[CONSTRAINT]: un_named = 0x1
+Named variables : 
+	
+Function arguments: 
+	
+Final state : 
+	Variables:
+		R8 :	 Solution: 0b00000000000000000000000000011000 (others possible)
+			 Expression: BitwuzlaExpr(R8)
+		R7 :	 Solution: 0b00000000000000000000000000011000 (others possible)
+			 Expression: BitwuzlaExpr(R7)
+		XPSR :	 Constant: 0b00000000000000000000000000000000
+		SP :	 Constant: 0b00100000000001000000000000000000
+		any_1 :	 Solution: 0b00001110 (others possible)
+			 Expression: BitwuzlaExpr(any_1)
+		R5 :	 Solution: 0b00000000000000000000000000011000 (others possible)
+			 Expression: BitwuzlaExpr(R5)
+		any_0 :	 Constant: 0b00000011
+		R0 :	 Constant: 0b00100000000000111111111111100110
+		any_2 :	 Solution: 0b11110001 (others possible)
+			 Expression: BitwuzlaExpr(any_2)
+		R1 :	 Constant: 0b00000000000000000000000000000001
+		FPSCR :	 Solution: 0b00000000100000000000000000001000 (others possible)
+			 Expression: BitwuzlaExpr(FPSCR)
+		LR :	 Constant: 0b11111111111111111111111111111110
+		R6 :	 Solution: 0b00000000000000000000000000011000 (others possible)
+			 Expression: BitwuzlaExpr(R6)
+		any_3 :	 Solution: 0b00000011 (others possible)
+			 Expression: BitwuzlaExpr(any_3)
+		R2 :	 Solution: 0b00000000000000000000000001001101 (others possible)
+			 Expression: Large symbolic expression
+		R4 :	 Solution: 0b00000000000000000000000000011000 (others possible)
+			 Expression: BitwuzlaExpr(R4)
+	FP Variables:
+	Register file:
+		R1 :	 Constant: 0b00100000000000111111111111011000
+		R6 :	 Constant: 0b00100000000000111111111111011000
+		LR :	 Constant: 0b00000000000000000000001111000111
+		XPSR :	 Constant: 0b10000000000000000000000000000000
+		R4 :	 Constant: 0b00000000000000000000000000000001
+		R0 :	 Solution: 0b10011111000000000000000000000000 (others possible)
+			 Expression: Large symbolic expression
+		SP :	 Constant: 0b00100000000000111111111111010000
+		R2 :	 Solution: 0b00000000000000000000000011110010 (others possible)
+			 Expression: Large symbolic expression
+		FPSCR :	 Solution: 0b00000000110000000000000000001011 (others possible)
+			 Expression: Large symbolic expression
+		R5 :	 Solution: 0b00000000000000000000000100101111 (others possible)
+			 Expression: Large symbolic expression
+		R7 :	 Constant: 0b00100000000000111111111111010000
+		R8 :	 Constant: 0b00000000000000000000000000000011
+	Flags:
+
+Rounding mode : Ties toward zero
+
+
+Execution took : 218
+Result: Failure panic
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ PATH 5 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+Logs:
+	<device_test_sum ()> -> [WARN]: PC: 0x2be: Forking paths due to conditional branch
+	<device_test_sum ()> -> [WARN]: PC : 0x2d4 -> in file /home/floris/.rustup/toolchains/stable-x86_64-unknown-linux-gnu/lib/rustlib/src/rust/library/core/src/slice/iter/macros.rs on line 180: Forking paths due to conditional branch
+	<device_test_sum ()> -> [WARN]: PC : 0x2ea -> in file /home/floris/.rustup/toolchains/stable-x86_64-unknown-linux-gnu/lib/rustlib/src/rust/library/core/src/slice/iter/macros.rs on line 180: Forking paths due to conditional branch
+	<device_test_sum ()> -> [WARN]: PC: 0x37e: Forking paths due to conditional branch
+Visited:
+	device_test_sum
+	symbolic<core::mem::maybe_uninit::MaybeUninit<u8>>
+	symbolic_size<core::mem::maybe_uninit::MaybeUninit<u8>>
+	assume
+	symbolic<core::mem::maybe_uninit::MaybeUninit<u8>>
+	symbolic_size<core::mem::maybe_uninit::MaybeUninit<u8>>
+	symbolic<core::mem::maybe_uninit::MaybeUninit<u8>>
+	symbolic_size<core::mem::maybe_uninit::MaybeUninit<u8>>
+	symbolic<core::mem::maybe_uninit::MaybeUninit<u8>>
+	symbolic_size<core::mem::maybe_uninit::MaybeUninit<u8>>
+	panic
+	panic_fmt
+Constraints:
+
+	[CONSTRAINT]: un_named = 0x1
+Named variables : 
+	
+Function arguments: 
+	
+Final state : 
+	Variables:
+		R8 :	 Solution: 0b00000000000000000000000000011011 (others possible)
+			 Expression: BitwuzlaExpr(R8)
+		R7 :	 Solution: 0b00000000000000000000000000011011 (others possible)
+			 Expression: BitwuzlaExpr(R7)
+		XPSR :	 Constant: 0b00000000000000000000000000000000
+		SP :	 Constant: 0b00100000000001000000000000000000
+		any_1 :	 Solution: 0b01000100 (others possible)
+			 Expression: BitwuzlaExpr(any_1)
+		R5 :	 Solution: 0b00000000000000000000000000011011 (others possible)
+			 Expression: BitwuzlaExpr(R5)
+		any_0 :	 Constant: 0b00000011
+		R0 :	 Constant: 0b00100000000000111111111111100110
+		any_2 :	 Solution: 0b01100000 (others possible)
+			 Expression: BitwuzlaExpr(any_2)
+		R1 :	 Constant: 0b00000000000000000000000000000001
+		FPSCR :	 Solution: 0b00000000100000000000000000001000 (others possible)
+			 Expression: BitwuzlaExpr(FPSCR)
+		LR :	 Constant: 0b11111111111111111111111111111110
+		R6 :	 Solution: 0b00000000000000000000000000011011 (others possible)
+			 Expression: BitwuzlaExpr(R6)
+		any_3 :	 Solution: 0b11011001 (others possible)
+			 Expression: BitwuzlaExpr(any_3)
+		R2 :	 Solution: 0b00000000000000000000000001000101 (others possible)
+			 Expression: Large symbolic expression
+		R4 :	 Solution: 0b00000000000000000000000000011011 (others possible)
+			 Expression: BitwuzlaExpr(R4)
+	FP Variables:
+	Register file:
+		R1 :	 Constant: 0b00100000000000111111111111011000
+		R6 :	 Constant: 0b00100000000000111111111111011000
+		LR :	 Constant: 0b00000000000000000000001111000111
+		XPSR :	 Constant: 0b10000000000000000000000000000000
+		R4 :	 Constant: 0b00000000000000000000000000000010
+		R0 :	 Solution: 0b10111110100000000000000000000000 (others possible)
+			 Expression: Large symbolic expression
+		SP :	 Constant: 0b00100000000000111111111111010000
+		R2 :	 Solution: 0b00000000000000000000000011011100 (others possible)
+			 Expression: Large symbolic expression
+		FPSCR :	 Solution: 0b00000000110000000000000000001101 (others possible)
+			 Expression: Large symbolic expression
+		R5 :	 Solution: 0b00000000000000000000000101111000 (others possible)
+			 Expression: Large symbolic expression
+		R7 :	 Constant: 0b00100000000000111111111111010000
+		R8 :	 Constant: 0b00000000000000000000000000000011
+	Flags:
+
+Rounding mode : Ties toward zero
+
+
+Execution took : 249
+Result: Failure panic
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ PATH 6 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+Logs:
+	<device_test_sum ()> -> [WARN]: PC: 0x2be: Forking paths due to conditional branch
+	<device_test_sum ()> -> [WARN]: PC : 0x2d4 -> in file /home/floris/.rustup/toolchains/stable-x86_64-unknown-linux-gnu/lib/rustlib/src/rust/library/core/src/slice/iter/macros.rs on line 180: Forking paths due to conditional branch
+	<device_test_sum ()> -> [WARN]: PC : 0x2ea -> in file /home/floris/.rustup/toolchains/stable-x86_64-unknown-linux-gnu/lib/rustlib/src/rust/library/core/src/slice/iter/macros.rs on line 180: Forking paths due to conditional branch
+	<device_test_sum ()> -> [WARN]: PC: 0x37e: Forking paths due to conditional branch
+	<device_test_sum ()> -> [WARN]: PC: 0x37e: Forking paths due to conditional branch
+Visited:
+	device_test_sum
+	symbolic<core::mem::maybe_uninit::MaybeUninit<u8>>
+	symbolic_size<core::mem::maybe_uninit::MaybeUninit<u8>>
+	assume
+	symbolic<core::mem::maybe_uninit::MaybeUninit<u8>>
+	symbolic_size<core::mem::maybe_uninit::MaybeUninit<u8>>
+	symbolic<core::mem::maybe_uninit::MaybeUninit<u8>>
+	symbolic_size<core::mem::maybe_uninit::MaybeUninit<u8>>
+	symbolic<core::mem::maybe_uninit::MaybeUninit<u8>>
+	symbolic_size<core::mem::maybe_uninit::MaybeUninit<u8>>
+Constraints:
+
+	[CONSTRAINT]: un_named = 0x1
+Named variables : 
+	
+Function arguments: 
+	
+Final state : 
+	Variables:
+		R8 :	 Solution: 0b00000000000000000000000000011110 (others possible)
+			 Expression: BitwuzlaExpr(R8)
+		R7 :	 Solution: 0b00000000000000000000000000011110 (others possible)
+			 Expression: BitwuzlaExpr(R7)
+		XPSR :	 Constant: 0b00000000000000000000000000000000
+		SP :	 Constant: 0b00100000000001000000000000000000
+		any_1 :	 Solution: 0b01000000 (others possible)
+			 Expression: BitwuzlaExpr(any_1)
+		R5 :	 Solution: 0b00000000000000000000000000011110 (others possible)
+			 Expression: BitwuzlaExpr(R5)
+		any_0 :	 Constant: 0b00000011
+		R0 :	 Constant: 0b00100000000000111111111111100110
+		any_2 :	 Solution: 0b00011111 (others possible)
+			 Expression: BitwuzlaExpr(any_2)
+		R1 :	 Constant: 0b00000000000000000000000000000001
+		FPSCR :	 Solution: 0b00000000100000000000000000001110 (others possible)
+			 Expression: BitwuzlaExpr(FPSCR)
+		LR :	 Constant: 0b11111111111111111111111111111110
+		R6 :	 Solution: 0b00000000000000000000000000011110 (others possible)
+			 Expression: BitwuzlaExpr(R6)
+		any_3 :	 Solution: 0b10011010 (others possible)
+			 Expression: BitwuzlaExpr(any_3)
+		R2 :	 Solution: 0b00000000000000000000000001000011 (others possible)
+			 Expression: Large symbolic expression
+		R4 :	 Solution: 0b00000000000000000000000000011110 (others possible)
+			 Expression: BitwuzlaExpr(R4)
+	FP Variables:
+	Register file:
+		R1 :	 Constant: 0b00100000000000111111111111011000
+		R6 :	 Solution: 0b00000000000000000000000000011101 (others possible)
+			 Expression: Large symbolic expression
+		LR :	 Constant: 0b00000000000000000000001101110111
+		XPSR :	 Constant: 0b01100000000000000000000000000000
+		R4 :	 Solution: 0b00000000000000000000000000011101 (others possible)
+			 Expression: Large symbolic expression
+		R0 :	 Solution: 0b00000000000000000000000011111111 (others possible)
+			 Expression: Large symbolic expression
+		SP :	 Constant: 0b00100000000001000000000000000000
+		R2 :	 Solution: 0b00000000000000000000000010011111 (others possible)
+			 Expression: Large symbolic expression
+		FPSCR :	 Solution: 0b00000000110000000000000000001011 (others possible)
+			 Expression: Large symbolic expression
+		R5 :	 Solution: 0b00000000000000000000000000011101 (others possible)
+			 Expression: Large symbolic expression
+		R7 :	 Solution: 0b00000000000000000000000000011101 (others possible)
+			 Expression: Large symbolic expression
+		R8 :	 Solution: 0b00000000000000000000000000011101 (others possible)
+			 Expression: Large symbolic expression
+	Flags:
+
+Rounding mode : Ties toward zero
+
+
+Execution took : 249
+Result: Success
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ PATH 7 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+Logs:
+	<device_test_sum ()> -> [WARN]: PC: 0x2be: Forking paths due to conditional branch
+	<device_test_sum ()> -> [WARN]: PC : 0x2d4 -> in file /home/floris/.rustup/toolchains/stable-x86_64-unknown-linux-gnu/lib/rustlib/src/rust/library/core/src/slice/iter/macros.rs on line 180: Forking paths due to conditional branch
+	<device_test_sum ()> -> [WARN]: PC : 0x2ea -> in file /home/floris/.rustup/toolchains/stable-x86_64-unknown-linux-gnu/lib/rustlib/src/rust/library/core/src/slice/iter/macros.rs on line 180: Forking paths due to conditional branch
+	<device_test_sum ()> -> [WARN]: PC : 0x300 -> in file /home/floris/.rustup/toolchains/stable-x86_64-unknown-linux-gnu/lib/rustlib/src/rust/library/core/src/slice/iter/macros.rs on line 180: Forking paths due to conditional branch
+Visited:
+	device_test_sum
+	symbolic<core::mem::maybe_uninit::MaybeUninit<u8>>
+	symbolic_size<core::mem::maybe_uninit::MaybeUninit<u8>>
+	assume
+	symbolic<core::mem::maybe_uninit::MaybeUninit<u8>>
+	symbolic_size<core::mem::maybe_uninit::MaybeUninit<u8>>
+	symbolic<core::mem::maybe_uninit::MaybeUninit<u8>>
+	symbolic_size<core::mem::maybe_uninit::MaybeUninit<u8>>
+	symbolic<core::mem::maybe_uninit::MaybeUninit<u8>>
+	symbolic_size<core::mem::maybe_uninit::MaybeUninit<u8>>
+	symbolic<core::mem::maybe_uninit::MaybeUninit<u8>>
+	symbolic_size<core::mem::maybe_uninit::MaybeUninit<u8>>
+	panic
+	panic_fmt
+Constraints:
+
+	[CONSTRAINT]: un_named = 0x1
+Named variables : 
+	
+Function arguments: 
+	
+Final state : 
+	Variables:
+		R8 :	 Solution: 0b00000000000000000000000000010100 (others possible)
+			 Expression: BitwuzlaExpr(R8)
+		R7 :	 Solution: 0b00000000000000000000000000010100 (others possible)
+			 Expression: BitwuzlaExpr(R7)
+		XPSR :	 Constant: 0b00000000000000000000000000000000
+		SP :	 Constant: 0b00100000000001000000000000000000
+		any_4 :	 Solution: 0b00000011 (others possible)
+			 Expression: BitwuzlaExpr(any_4)
+		any_1 :	 Solution: 0b11000000 (others possible)
+			 Expression: BitwuzlaExpr(any_1)
+		R5 :	 Solution: 0b00000000000000000000000000010100 (others possible)
+			 Expression: BitwuzlaExpr(R5)
+		any_0 :	 Constant: 0b00000100
+		R0 :	 Constant: 0b00100000000000111111111111100110
+		any_2 :	 Solution: 0b11011111 (others possible)
+			 Expression: BitwuzlaExpr(any_2)
+		R1 :	 Constant: 0b00000000000000000000000000000001
+		FPSCR :	 Solution: 0b00000000100000000000000000001011 (others possible)
+			 Expression: BitwuzlaExpr(FPSCR)
+		LR :	 Constant: 0b11111111111111111111111111111110
+		R6 :	 Solution: 0b00000000000000000000000000010100 (others possible)
+			 Expression: BitwuzlaExpr(R6)
+		any_3 :	 Solution: 0b10101110 (others possible)
+			 Expression: BitwuzlaExpr(any_3)
+		R2 :	 Solution: 0b00000000000000000000000010111101 (others possible)
+			 Expression: Large symbolic expression
+		R4 :	 Solution: 0b00000000000000000000000000010100 (others possible)
+			 Expression: BitwuzlaExpr(R4)
+	FP Variables:
+	Register file:
+		R1 :	 Constant: 0b00100000000000111111111111011000
+		R6 :	 Constant: 0b00100000000000111111111111011000
+		LR :	 Constant: 0b00000000000000000000001111000111
+		XPSR :	 Constant: 0b10000000000000000000000000000000
+		R4 :	 Constant: 0b00000000000000000000000000000001
+		R0 :	 Solution: 0b11000111100000000000000000000000 (others possible)
+			 Expression: Large symbolic expression
+		SP :	 Constant: 0b00100000000000111111111111010000
+		R2 :	 Solution: 0b00000000000000000000000011010001 (others possible)
+			 Expression: Large symbolic expression
+		FPSCR :	 Solution: 0b00000000110000000000000000001000 (others possible)
+			 Expression: Large symbolic expression
+		R5 :	 Solution: 0b00000000000000000000000110001010 (others possible)
+			 Expression: Large symbolic expression
+		R7 :	 Constant: 0b00100000000000111111111111010000
+		R8 :	 Constant: 0b00000000000000000000000000000100
+	Flags:
+
+Rounding mode : Ties toward zero
+
+
+Execution took : 243
+Result: Failure panic
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ PATH 8 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+Logs:
+	<device_test_sum ()> -> [WARN]: PC: 0x2be: Forking paths due to conditional branch
+	<device_test_sum ()> -> [WARN]: PC : 0x2d4 -> in file /home/floris/.rustup/toolchains/stable-x86_64-unknown-linux-gnu/lib/rustlib/src/rust/library/core/src/slice/iter/macros.rs on line 180: Forking paths due to conditional branch
+	<device_test_sum ()> -> [WARN]: PC : 0x2ea -> in file /home/floris/.rustup/toolchains/stable-x86_64-unknown-linux-gnu/lib/rustlib/src/rust/library/core/src/slice/iter/macros.rs on line 180: Forking paths due to conditional branch
+	<device_test_sum ()> -> [WARN]: PC : 0x300 -> in file /home/floris/.rustup/toolchains/stable-x86_64-unknown-linux-gnu/lib/rustlib/src/rust/library/core/src/slice/iter/macros.rs on line 180: Forking paths due to conditional branch
+	<device_test_sum ()> -> [WARN]: PC: 0x37e: Forking paths due to conditional branch
+Visited:
+	device_test_sum
+	symbolic<core::mem::maybe_uninit::MaybeUninit<u8>>
+	symbolic_size<core::mem::maybe_uninit::MaybeUninit<u8>>
+	assume
+	symbolic<core::mem::maybe_uninit::MaybeUninit<u8>>
+	symbolic_size<core::mem::maybe_uninit::MaybeUninit<u8>>
+	symbolic<core::mem::maybe_uninit::MaybeUninit<u8>>
+	symbolic_size<core::mem::maybe_uninit::MaybeUninit<u8>>
+	symbolic<core::mem::maybe_uninit::MaybeUninit<u8>>
+	symbolic_size<core::mem::maybe_uninit::MaybeUninit<u8>>
+	symbolic<core::mem::maybe_uninit::MaybeUninit<u8>>
+	symbolic_size<core::mem::maybe_uninit::MaybeUninit<u8>>
+	panic
+	panic_fmt
+Constraints:
+
+	[CONSTRAINT]: un_named = 0x1
+Named variables : 
+	
+Function arguments: 
+	
+Final state : 
+	Variables:
+		R8 :	 Solution: 0b00000000000000000000000000010111 (others possible)
+			 Expression: BitwuzlaExpr(R8)
+		R7 :	 Solution: 0b00000000000000000000000000010111 (others possible)
+			 Expression: BitwuzlaExpr(R7)
+		XPSR :	 Constant: 0b00000000000000000000000000000000
+		SP :	 Constant: 0b00100000000001000000000000000000
+		any_4 :	 Solution: 0b00000110 (others possible)
+			 Expression: BitwuzlaExpr(any_4)
+		any_1 :	 Solution: 0b00111110 (others possible)
+			 Expression: BitwuzlaExpr(any_1)
+		R5 :	 Solution: 0b00000000000000000000000000010111 (others possible)
+			 Expression: BitwuzlaExpr(R5)
+		any_0 :	 Constant: 0b00000100
+		R0 :	 Constant: 0b00100000000000111111111111100110
+		any_2 :	 Solution: 0b01111111 (others possible)
+			 Expression: BitwuzlaExpr(any_2)
+		R1 :	 Constant: 0b00000000000000000000000000000001
+		FPSCR :	 Solution: 0b00000000100000000000000000000011 (others possible)
+			 Expression: BitwuzlaExpr(FPSCR)
+		LR :	 Constant: 0b11111111111111111111111111111110
+		R6 :	 Solution: 0b00000000000000000000000000010111 (others possible)
+			 Expression: BitwuzlaExpr(R6)
+		any_3 :	 Solution: 0b11001101 (others possible)
+			 Expression: BitwuzlaExpr(any_3)
+		R2 :	 Solution: 0b00000000000000000000000000111011 (others possible)
+			 Expression: Large symbolic expression
+		R4 :	 Solution: 0b00000000000000000000000000010111 (others possible)
+			 Expression: BitwuzlaExpr(R4)
+	FP Variables:
+	Register file:
+		R1 :	 Constant: 0b00100000000000111111111111011000
+		R6 :	 Constant: 0b00100000000000111111111111011000
+		LR :	 Constant: 0b00000000000000000000001111000111
+		XPSR :	 Constant: 0b10000000000000000000000000000000
+		R4 :	 Constant: 0b00000000000000000000000000000010
+		R0 :	 Solution: 0b11000010000000000000000000000000 (others possible)
+			 Expression: Large symbolic expression
+		SP :	 Constant: 0b00100000000000111111111111010000
+		R2 :	 Solution: 0b00000000000000000000000011001010 (others possible)
+			 Expression: Large symbolic expression
+		FPSCR :	 Solution: 0b00000000110000000000000000000011 (others possible)
+			 Expression: Large symbolic expression
+		R5 :	 Solution: 0b00000000000000000000000110000011 (others possible)
+			 Expression: Large symbolic expression
+		R7 :	 Constant: 0b00100000000000111111111111010000
+		R8 :	 Constant: 0b00000000000000000000000000000100
+	Flags:
+
+Rounding mode : Ties toward zero
+
+
+Execution took : 274
+Result: Failure panic
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ PATH 9 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+Logs:
+	<device_test_sum ()> -> [WARN]: PC: 0x2be: Forking paths due to conditional branch
+	<device_test_sum ()> -> [WARN]: PC : 0x2d4 -> in file /home/floris/.rustup/toolchains/stable-x86_64-unknown-linux-gnu/lib/rustlib/src/rust/library/core/src/slice/iter/macros.rs on line 180: Forking paths due to conditional branch
+	<device_test_sum ()> -> [WARN]: PC : 0x2ea -> in file /home/floris/.rustup/toolchains/stable-x86_64-unknown-linux-gnu/lib/rustlib/src/rust/library/core/src/slice/iter/macros.rs on line 180: Forking paths due to conditional branch
+	<device_test_sum ()> -> [WARN]: PC : 0x300 -> in file /home/floris/.rustup/toolchains/stable-x86_64-unknown-linux-gnu/lib/rustlib/src/rust/library/core/src/slice/iter/macros.rs on line 180: Forking paths due to conditional branch
+	<device_test_sum ()> -> [WARN]: PC: 0x37e: Forking paths due to conditional branch
+	<device_test_sum ()> -> [WARN]: PC: 0x37e: Forking paths due to conditional branch
+Visited:
+	device_test_sum
+	symbolic<core::mem::maybe_uninit::MaybeUninit<u8>>
+	symbolic_size<core::mem::maybe_uninit::MaybeUninit<u8>>
+	assume
+	symbolic<core::mem::maybe_uninit::MaybeUninit<u8>>
+	symbolic_size<core::mem::maybe_uninit::MaybeUninit<u8>>
+	symbolic<core::mem::maybe_uninit::MaybeUninit<u8>>
+	symbolic_size<core::mem::maybe_uninit::MaybeUninit<u8>>
+	symbolic<core::mem::maybe_uninit::MaybeUninit<u8>>
+	symbolic_size<core::mem::maybe_uninit::MaybeUninit<u8>>
+	symbolic<core::mem::maybe_uninit::MaybeUninit<u8>>
+	symbolic_size<core::mem::maybe_uninit::MaybeUninit<u8>>
+	panic
+	panic_fmt
+Constraints:
+
+	[CONSTRAINT]: un_named = 0x1
+Named variables : 
+	
+Function arguments: 
+	
+Final state : 
+	Variables:
+		R8 :	 Solution: 0b00000000000000000000000000010010 (others possible)
+			 Expression: BitwuzlaExpr(R8)
+		R7 :	 Solution: 0b00000000000000000000000000010010 (others possible)
+			 Expression: BitwuzlaExpr(R7)
+		XPSR :	 Constant: 0b00000000000000000000000000000000
+		SP :	 Constant: 0b00100000000001000000000000000000
+		any_4 :	 Solution: 0b11111111 (others possible)
+			 Expression: BitwuzlaExpr(any_4)
+		any_1 :	 Solution: 0b00000000 (others possible)
+			 Expression: BitwuzlaExpr(any_1)
+		R5 :	 Solution: 0b00000000000000000000000000010010 (others possible)
+			 Expression: BitwuzlaExpr(R5)
+		any_0 :	 Constant: 0b00000100
+		R0 :	 Constant: 0b00100000000000111111111111100110
+		any_2 :	 Solution: 0b00110011 (others possible)
+			 Expression: BitwuzlaExpr(any_2)
+		R1 :	 Constant: 0b00000000000000000000000000000001
+		FPSCR :	 Solution: 0b00000000100000000000000000000011 (others possible)
+			 Expression: BitwuzlaExpr(FPSCR)
+		LR :	 Constant: 0b11111111111111111111111111111110
+		R6 :	 Solution: 0b00000000000000000000000000010010 (others possible)
+			 Expression: BitwuzlaExpr(R6)
+		any_3 :	 Solution: 0b01001111 (others possible)
+			 Expression: BitwuzlaExpr(any_3)
+		R2 :	 Solution: 0b00000000000000000000000001000010 (others possible)
+			 Expression: Large symbolic expression
+		R4 :	 Solution: 0b00000000000000000000000000010010 (others possible)
+			 Expression: BitwuzlaExpr(R4)
+	FP Variables:
+	Register file:
+		R1 :	 Constant: 0b00100000000000111111111111011000
+		R6 :	 Constant: 0b00100000000000111111111111011000
+		LR :	 Constant: 0b00000000000000000000001111000111
+		XPSR :	 Constant: 0b10000000000000000000000000000000
+		R4 :	 Constant: 0b00000000000000000000000000000011
+		R0 :	 Solution: 0b11011110000000000000000000000000 (others possible)
+			 Expression: Large symbolic expression
+		SP :	 Constant: 0b00100000000000111111111111010000
+		R2 :	 Solution: 0b00000000000000000000000011111010 (others possible)
+			 Expression: Large symbolic expression
+		FPSCR :	 Solution: 0b00000000110000000000000000000011 (others possible)
+			 Expression: Large symbolic expression
+		R5 :	 Solution: 0b00000000000000000000000110111001 (others possible)
+			 Expression: Large symbolic expression
+		R7 :	 Constant: 0b00100000000000111111111111010000
+		R8 :	 Constant: 0b00000000000000000000000000000100
+	Flags:
+
+Rounding mode : Ties toward zero
+
+
+Execution took : 305
+Result: Failure panic
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ PATH 10 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+Logs:
+	<device_test_sum ()> -> [WARN]: PC: 0x2be: Forking paths due to conditional branch
+	<device_test_sum ()> -> [WARN]: PC : 0x2d4 -> in file /home/floris/.rustup/toolchains/stable-x86_64-unknown-linux-gnu/lib/rustlib/src/rust/library/core/src/slice/iter/macros.rs on line 180: Forking paths due to conditional branch
+	<device_test_sum ()> -> [WARN]: PC : 0x2ea -> in file /home/floris/.rustup/toolchains/stable-x86_64-unknown-linux-gnu/lib/rustlib/src/rust/library/core/src/slice/iter/macros.rs on line 180: Forking paths due to conditional branch
+	<device_test_sum ()> -> [WARN]: PC : 0x300 -> in file /home/floris/.rustup/toolchains/stable-x86_64-unknown-linux-gnu/lib/rustlib/src/rust/library/core/src/slice/iter/macros.rs on line 180: Forking paths due to conditional branch
+	<device_test_sum ()> -> [WARN]: PC: 0x37e: Forking paths due to conditional branch
+	<device_test_sum ()> -> [WARN]: PC: 0x37e: Forking paths due to conditional branch
+	<device_test_sum ()> -> [WARN]: PC: 0x37e: Forking paths due to conditional branch
+Visited:
+	device_test_sum
+	symbolic<core::mem::maybe_uninit::MaybeUninit<u8>>
+	symbolic_size<core::mem::maybe_uninit::MaybeUninit<u8>>
+	assume
+	symbolic<core::mem::maybe_uninit::MaybeUninit<u8>>
+	symbolic_size<core::mem::maybe_uninit::MaybeUninit<u8>>
+	symbolic<core::mem::maybe_uninit::MaybeUninit<u8>>
+	symbolic_size<core::mem::maybe_uninit::MaybeUninit<u8>>
+	symbolic<core::mem::maybe_uninit::MaybeUninit<u8>>
+	symbolic_size<core::mem::maybe_uninit::MaybeUninit<u8>>
+	symbolic<core::mem::maybe_uninit::MaybeUninit<u8>>
+	symbolic_size<core::mem::maybe_uninit::MaybeUninit<u8>>
+Constraints:
+
+	[CONSTRAINT]: un_named = 0x1
+Named variables : 
+	
+Function arguments: 
+	
+Final state : 
+	Variables:
+		R8 :	 Solution: 0b00000000000000000000000000010001 (others possible)
+			 Expression: BitwuzlaExpr(R8)
+		R7 :	 Solution: 0b00000000000000000000000000010001 (others possible)
+			 Expression: BitwuzlaExpr(R7)
+		XPSR :	 Constant: 0b00000000000000000000000000000000
+		SP :	 Constant: 0b00100000000001000000000000000000
+		any_4 :	 Solution: 0b11110111 (others possible)
+			 Expression: BitwuzlaExpr(any_4)
+		any_1 :	 Solution: 0b00000001 (others possible)
+			 Expression: BitwuzlaExpr(any_1)
+		R5 :	 Solution: 0b00000000000000000000000000010001 (others possible)
+			 Expression: BitwuzlaExpr(R5)
+		any_0 :	 Constant: 0b00000100
+		R0 :	 Constant: 0b00100000000000111111111111100110
+		any_2 :	 Solution: 0b00000011 (others possible)
+			 Expression: BitwuzlaExpr(any_2)
+		R1 :	 Constant: 0b00000000000000000000000000000001
+		FPSCR :	 Solution: 0b00000000100000000000000000000011 (others possible)
+			 Expression: BitwuzlaExpr(FPSCR)
+		LR :	 Constant: 0b11111111111111111111111111111110
+		R6 :	 Solution: 0b00000000000000000000000000010001 (others possible)
+			 Expression: BitwuzlaExpr(R6)
+		any_3 :	 Solution: 0b00000010 (others possible)
+			 Expression: BitwuzlaExpr(any_3)
+		R2 :	 Solution: 0b00000000000000000000000000000000 (others possible)
+			 Expression: Large symbolic expression
+		R4 :	 Solution: 0b00000000000000000000000000010001 (others possible)
+			 Expression: BitwuzlaExpr(R4)
+	FP Variables:
+	Register file:
+		R1 :	 Constant: 0b00100000000000111111111111011000
+		R6 :	 Solution: 0b00000000000000000000000000110000 (others possible)
+			 Expression: Large symbolic expression
+		LR :	 Constant: 0b00000000000000000000001101110111
+		XPSR :	 Constant: 0b01100000000000000000000000000000
+		R4 :	 Solution: 0b00000000000000000000000000110000 (others possible)
+			 Expression: Large symbolic expression
+		R0 :	 Solution: 0b00000000000000000000000011110100 (others possible)
+			 Expression: Large symbolic expression
+		SP :	 Constant: 0b00100000000001000000000000000000
+		R2 :	 Solution: 0b00000000000000000000000011100100 (others possible)
+			 Expression: Large symbolic expression
+		FPSCR :	 Solution: 0b00000000110000000000000000000011 (others possible)
+			 Expression: Large symbolic expression
+		R5 :	 Solution: 0b00000000000000000000000000110000 (others possible)
+			 Expression: Large symbolic expression
+		R7 :	 Solution: 0b00000000000000000000000000110000 (others possible)
+			 Expression: Large symbolic expression
+		R8 :	 Solution: 0b00000000000000000000000000110000 (others possible)
+			 Expression: Large symbolic expression
+	Flags:
+
+Rounding mode : Ties toward zero
+
+
+Execution took : 305
+Result: Success
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ PATH 11 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+Logs:
+	<device_test_sum ()> -> [WARN]: PC: 0x2be: Forking paths due to conditional branch
+	<device_test_sum ()> -> [WARN]: PC : 0x2d4 -> in file /home/floris/.rustup/toolchains/stable-x86_64-unknown-linux-gnu/lib/rustlib/src/rust/library/core/src/slice/iter/macros.rs on line 180: Forking paths due to conditional branch
+	<device_test_sum ()> -> [WARN]: PC : 0x2ea -> in file /home/floris/.rustup/toolchains/stable-x86_64-unknown-linux-gnu/lib/rustlib/src/rust/library/core/src/slice/iter/macros.rs on line 180: Forking paths due to conditional branch
+	<device_test_sum ()> -> [WARN]: PC : 0x300 -> in file /home/floris/.rustup/toolchains/stable-x86_64-unknown-linux-gnu/lib/rustlib/src/rust/library/core/src/slice/iter/macros.rs on line 180: Forking paths due to conditional branch
+	<device_test_sum ()> -> [WARN]: PC : 0x316 -> in file /home/floris/.rustup/toolchains/stable-x86_64-unknown-linux-gnu/lib/rustlib/src/rust/library/core/src/slice/iter/macros.rs on line 180: Forking paths due to conditional branch
+Visited:
+	device_test_sum
+	symbolic<core::mem::maybe_uninit::MaybeUninit<u8>>
+	symbolic_size<core::mem::maybe_uninit::MaybeUninit<u8>>
+	assume
+	symbolic<core::mem::maybe_uninit::MaybeUninit<u8>>
+	symbolic_size<core::mem::maybe_uninit::MaybeUninit<u8>>
+	symbolic<core::mem::maybe_uninit::MaybeUninit<u8>>
+	symbolic_size<core::mem::maybe_uninit::MaybeUninit<u8>>
+	symbolic<core::mem::maybe_uninit::MaybeUninit<u8>>
+	symbolic_size<core::mem::maybe_uninit::MaybeUninit<u8>>
+	symbolic<core::mem::maybe_uninit::MaybeUninit<u8>>
+	symbolic_size<core::mem::maybe_uninit::MaybeUninit<u8>>
+	symbolic<core::mem::maybe_uninit::MaybeUninit<u8>>
+	symbolic_size<core::mem::maybe_uninit::MaybeUninit<u8>>
+	panic
+	panic_fmt
+Constraints:
+
+	[CONSTRAINT]: un_named = 0x1
+Named variables : 
+	
+Function arguments: 
+	
+Final state : 
+	Variables:
+		R8 :	 Solution: 0b00000000000000000000000000110011 (others possible)
+			 Expression: BitwuzlaExpr(R8)
+		R7 :	 Solution: 0b00000000000000000000000000110011 (others possible)
+			 Expression: BitwuzlaExpr(R7)
+		XPSR :	 Constant: 0b00000000000000000000000000000000
+		SP :	 Constant: 0b00100000000001000000000000000000
+		any_4 :	 Solution: 0b11100001 (others possible)
+			 Expression: BitwuzlaExpr(any_4)
+		any_1 :	 Solution: 0b11101001 (others possible)
+			 Expression: BitwuzlaExpr(any_1)
+		R5 :	 Solution: 0b00000000000000000000000000110011 (others possible)
+			 Expression: BitwuzlaExpr(R5)
+		any_0 :	 Constant: 0b00000101
+		R0 :	 Constant: 0b00100000000000111111111111100110
+		any_2 :	 Solution: 0b10100000 (others possible)
+			 Expression: BitwuzlaExpr(any_2)
+		R1 :	 Constant: 0b00000000000000000000000000000001
+		FPSCR :	 Solution: 0b00000000100000000000000000000011 (others possible)
+			 Expression: BitwuzlaExpr(FPSCR)
+		LR :	 Constant: 0b11111111111111111111111111111110
+		any_5 :	 Solution: 0b00000011 (others possible)
+			 Expression: BitwuzlaExpr(any_5)
+		R6 :	 Solution: 0b00000000000000000000000000110011 (others possible)
+			 Expression: BitwuzlaExpr(R6)
+		any_3 :	 Solution: 0b10000101 (others possible)
+			 Expression: BitwuzlaExpr(any_3)
+		R2 :	 Solution: 0b00000000000000000000000011101100 (others possible)
+			 Expression: Large symbolic expression
+		R4 :	 Solution: 0b00000000000000000000000000110011 (others possible)
+			 Expression: BitwuzlaExpr(R4)
+	FP Variables:
+	Register file:
+		R1 :	 Constant: 0b00100000000000111111111111011000
+		R6 :	 Constant: 0b00100000000000111111111111011000
+		LR :	 Constant: 0b00000000000000000000001111000111
+		XPSR :	 Constant: 0b10000000000000000000000000000000
+		R4 :	 Constant: 0b00000000000000000000000000000001
+		R0 :	 Solution: 0b11000010100000000000000000000000 (others possible)
+			 Expression: Large symbolic expression
+		SP :	 Constant: 0b00100000000000111111111111010000
+		R2 :	 Solution: 0b00000000000000000000000010100100 (others possible)
+			 Expression: Large symbolic expression
+		FPSCR :	 Solution: 0b00000000110000000000000000000011 (others possible)
+			 Expression: Large symbolic expression
+		R5 :	 Solution: 0b00000000000000000000000110000100 (others possible)
+			 Expression: Large symbolic expression
+		R7 :	 Constant: 0b00100000000000111111111111010000
+		R8 :	 Constant: 0b00000000000000000000000000000101
+	Flags:
+
+Rounding mode : Ties toward zero
+
+
+Execution took : 268
+Result: Failure panic
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ PATH 12 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+Logs:
+	<device_test_sum ()> -> [WARN]: PC: 0x2be: Forking paths due to conditional branch
+	<device_test_sum ()> -> [WARN]: PC : 0x2d4 -> in file /home/floris/.rustup/toolchains/stable-x86_64-unknown-linux-gnu/lib/rustlib/src/rust/library/core/src/slice/iter/macros.rs on line 180: Forking paths due to conditional branch
+	<device_test_sum ()> -> [WARN]: PC : 0x2ea -> in file /home/floris/.rustup/toolchains/stable-x86_64-unknown-linux-gnu/lib/rustlib/src/rust/library/core/src/slice/iter/macros.rs on line 180: Forking paths due to conditional branch
+	<device_test_sum ()> -> [WARN]: PC : 0x300 -> in file /home/floris/.rustup/toolchains/stable-x86_64-unknown-linux-gnu/lib/rustlib/src/rust/library/core/src/slice/iter/macros.rs on line 180: Forking paths due to conditional branch
+	<device_test_sum ()> -> [WARN]: PC : 0x316 -> in file /home/floris/.rustup/toolchains/stable-x86_64-unknown-linux-gnu/lib/rustlib/src/rust/library/core/src/slice/iter/macros.rs on line 180: Forking paths due to conditional branch
+	<device_test_sum ()> -> [WARN]: PC: 0x37e: Forking paths due to conditional branch
+Visited:
+	device_test_sum
+	symbolic<core::mem::maybe_uninit::MaybeUninit<u8>>
+	symbolic_size<core::mem::maybe_uninit::MaybeUninit<u8>>
+	assume
+	symbolic<core::mem::maybe_uninit::MaybeUninit<u8>>
+	symbolic_size<core::mem::maybe_uninit::MaybeUninit<u8>>
+	symbolic<core::mem::maybe_uninit::MaybeUninit<u8>>
+	symbolic_size<core::mem::maybe_uninit::MaybeUninit<u8>>
+	symbolic<core::mem::maybe_uninit::MaybeUninit<u8>>
+	symbolic_size<core::mem::maybe_uninit::MaybeUninit<u8>>
+	symbolic<core::mem::maybe_uninit::MaybeUninit<u8>>
+	symbolic_size<core::mem::maybe_uninit::MaybeUninit<u8>>
+	symbolic<core::mem::maybe_uninit::MaybeUninit<u8>>
+	symbolic_size<core::mem::maybe_uninit::MaybeUninit<u8>>
+	panic
+	panic_fmt
+Constraints:
+
+	[CONSTRAINT]: un_named = 0x1
+Named variables : 
+	
+Function arguments: 
+	
+Final state : 
+	Variables:
+		R8 :	 Solution: 0b00000000000000000000000000110110 (others possible)
+			 Expression: BitwuzlaExpr(R8)
+		R7 :	 Solution: 0b00000000000000000000000000110110 (others possible)
+			 Expression: BitwuzlaExpr(R7)
+		XPSR :	 Constant: 0b00000000000000000000000000000000
+		SP :	 Constant: 0b00100000000001000000000000000000
+		any_4 :	 Solution: 0b00100010 (others possible)
+			 Expression: BitwuzlaExpr(any_4)
+		any_1 :	 Solution: 0b00000000 (others possible)
+			 Expression: BitwuzlaExpr(any_1)
+		R5 :	 Solution: 0b00000000000000000000000000110110 (others possible)
+			 Expression: BitwuzlaExpr(R5)
+		any_0 :	 Constant: 0b00000101
+		R0 :	 Constant: 0b00100000000000111111111111100110
+		any_2 :	 Solution: 0b10100111 (others possible)
+			 Expression: BitwuzlaExpr(any_2)
+		R1 :	 Constant: 0b00000000000000000000000000000001
+		FPSCR :	 Solution: 0b00000000100000000000000000000011 (others possible)
+			 Expression: BitwuzlaExpr(FPSCR)
+		LR :	 Constant: 0b11111111111111111111111111111110
+		any_5 :	 Solution: 0b00000110 (others possible)
+			 Expression: BitwuzlaExpr(any_5)
+		R6 :	 Solution: 0b00000000000000000000000000110110 (others possible)
+			 Expression: BitwuzlaExpr(R6)
+		any_3 :	 Solution: 0b10111110 (others possible)
+			 Expression: BitwuzlaExpr(any_3)
+		R2 :	 Solution: 0b00000000000000000000000000010111 (others possible)
+			 Expression: Large symbolic expression
+		R4 :	 Solution: 0b00000000000000000000000000110110 (others possible)
+			 Expression: BitwuzlaExpr(R4)
+	FP Variables:
+	Register file:
+		R1 :	 Constant: 0b00100000000000111111111111011000
+		R6 :	 Constant: 0b00100000000000111111111111011000
+		LR :	 Constant: 0b00000000000000000000001111000111
+		XPSR :	 Constant: 0b10000000000000000000000000000000
+		R4 :	 Constant: 0b00000000000000000000000000000010
+		R0 :	 Solution: 0b10111100000000000000000000000000 (others possible)
+			 Expression: Large symbolic expression
+		SP :	 Constant: 0b00100000000000111111111111010000
+		R2 :	 Solution: 0b00000000000000000000000010111011 (others possible)
+			 Expression: Large symbolic expression
+		FPSCR :	 Solution: 0b00000000110000000000000000000011 (others possible)
+			 Expression: Large symbolic expression
+		R5 :	 Solution: 0b00000000000000000000000101110101 (others possible)
+			 Expression: Large symbolic expression
+		R7 :	 Constant: 0b00100000000000111111111111010000
+		R8 :	 Constant: 0b00000000000000000000000000000101
+	Flags:
+
+Rounding mode : Ties toward zero
+
+
+Execution took : 299
+Result: Failure panic
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ PATH 13 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+Logs:
+	<device_test_sum ()> -> [WARN]: PC: 0x2be: Forking paths due to conditional branch
+	<device_test_sum ()> -> [WARN]: PC : 0x2d4 -> in file /home/floris/.rustup/toolchains/stable-x86_64-unknown-linux-gnu/lib/rustlib/src/rust/library/core/src/slice/iter/macros.rs on line 180: Forking paths due to conditional branch
+	<device_test_sum ()> -> [WARN]: PC : 0x2ea -> in file /home/floris/.rustup/toolchains/stable-x86_64-unknown-linux-gnu/lib/rustlib/src/rust/library/core/src/slice/iter/macros.rs on line 180: Forking paths due to conditional branch
+	<device_test_sum ()> -> [WARN]: PC : 0x300 -> in file /home/floris/.rustup/toolchains/stable-x86_64-unknown-linux-gnu/lib/rustlib/src/rust/library/core/src/slice/iter/macros.rs on line 180: Forking paths due to conditional branch
+	<device_test_sum ()> -> [WARN]: PC : 0x316 -> in file /home/floris/.rustup/toolchains/stable-x86_64-unknown-linux-gnu/lib/rustlib/src/rust/library/core/src/slice/iter/macros.rs on line 180: Forking paths due to conditional branch
+	<device_test_sum ()> -> [WARN]: PC: 0x37e: Forking paths due to conditional branch
+	<device_test_sum ()> -> [WARN]: PC: 0x37e: Forking paths due to conditional branch
+Visited:
+	device_test_sum
+	symbolic<core::mem::maybe_uninit::MaybeUninit<u8>>
+	symbolic_size<core::mem::maybe_uninit::MaybeUninit<u8>>
+	assume
+	symbolic<core::mem::maybe_uninit::MaybeUninit<u8>>
+	symbolic_size<core::mem::maybe_uninit::MaybeUninit<u8>>
+	symbolic<core::mem::maybe_uninit::MaybeUninit<u8>>
+	symbolic_size<core::mem::maybe_uninit::MaybeUninit<u8>>
+	symbolic<core::mem::maybe_uninit::MaybeUninit<u8>>
+	symbolic_size<core::mem::maybe_uninit::MaybeUninit<u8>>
+	symbolic<core::mem::maybe_uninit::MaybeUninit<u8>>
+	symbolic_size<core::mem::maybe_uninit::MaybeUninit<u8>>
+	symbolic<core::mem::maybe_uninit::MaybeUninit<u8>>
+	symbolic_size<core::mem::maybe_uninit::MaybeUninit<u8>>
+	panic
+	panic_fmt
+Constraints:
+
+	[CONSTRAINT]: un_named = 0x1
+Named variables : 
+	
+Function arguments: 
+	
+Final state : 
+	Variables:
+		R8 :	 Solution: 0b00000000000000000000000000110101 (others possible)
+			 Expression: BitwuzlaExpr(R8)
+		R7 :	 Solution: 0b00000000000000000000000000110101 (others possible)
+			 Expression: BitwuzlaExpr(R7)
+		XPSR :	 Constant: 0b00000000000000000000000000000000
+		SP :	 Constant: 0b00100000000001000000000000000000
+		any_4 :	 Solution: 0b01000101 (others possible)
+			 Expression: BitwuzlaExpr(any_4)
+		any_1 :	 Solution: 0b00010101 (others possible)
+			 Expression: BitwuzlaExpr(any_1)
+		R5 :	 Solution: 0b00000000000000000000000000110101 (others possible)
+			 Expression: BitwuzlaExpr(R5)
+		any_0 :	 Constant: 0b00000101
+		R0 :	 Constant: 0b00100000000000111111111111100110
+		any_2 :	 Solution: 0b10101010 (others possible)
+			 Expression: BitwuzlaExpr(any_2)
+		R1 :	 Constant: 0b00000000000000000000000000000001
+		FPSCR :	 Solution: 0b00000000100000000000000000000011 (others possible)
+			 Expression: BitwuzlaExpr(FPSCR)
+		LR :	 Constant: 0b11111111111111111111111111111110
+		any_5 :	 Solution: 0b00000101 (others possible)
+			 Expression: BitwuzlaExpr(any_5)
+		R6 :	 Solution: 0b00000000000000000000000000110101 (others possible)
+			 Expression: BitwuzlaExpr(R6)
+		any_3 :	 Solution: 0b00111011 (others possible)
+			 Expression: BitwuzlaExpr(any_3)
+		R2 :	 Solution: 0b00000000000000000000000000000100 (others possible)
+			 Expression: Large symbolic expression
+		R4 :	 Solution: 0b00000000000000000000000000110101 (others possible)
+			 Expression: BitwuzlaExpr(R4)
+	FP Variables:
+	Register file:
+		R1 :	 Constant: 0b00100000000000111111111111011000
+		R6 :	 Constant: 0b00100000000000111111111111011000
+		LR :	 Constant: 0b00000000000000000000001111000111
+		XPSR :	 Constant: 0b10000000000000000000000000000000
+		R4 :	 Constant: 0b00000000000000000000000000000011
+		R0 :	 Solution: 0b10110111000000000000000000000000 (others possible)
+			 Expression: Large symbolic expression
+		SP :	 Constant: 0b00100000000000111111111111010000
+		R2 :	 Solution: 0b00000000000000000000000010010111 (others possible)
+			 Expression: Large symbolic expression
+		FPSCR :	 Solution: 0b00000000110000000000000000000011 (others possible)
+			 Expression: Large symbolic expression
+		R5 :	 Solution: 0b00000000000000000000000101101101 (others possible)
+			 Expression: Large symbolic expression
+		R7 :	 Constant: 0b00100000000000111111111111010000
+		R8 :	 Constant: 0b00000000000000000000000000000101
+	Flags:
+
+Rounding mode : Ties toward zero
+
+
+Execution took : 330
+Result: Failure panic
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ PATH 14 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+Logs:
+	<device_test_sum ()> -> [WARN]: PC: 0x2be: Forking paths due to conditional branch
+	<device_test_sum ()> -> [WARN]: PC : 0x2d4 -> in file /home/floris/.rustup/toolchains/stable-x86_64-unknown-linux-gnu/lib/rustlib/src/rust/library/core/src/slice/iter/macros.rs on line 180: Forking paths due to conditional branch
+	<device_test_sum ()> -> [WARN]: PC : 0x2ea -> in file /home/floris/.rustup/toolchains/stable-x86_64-unknown-linux-gnu/lib/rustlib/src/rust/library/core/src/slice/iter/macros.rs on line 180: Forking paths due to conditional branch
+	<device_test_sum ()> -> [WARN]: PC : 0x300 -> in file /home/floris/.rustup/toolchains/stable-x86_64-unknown-linux-gnu/lib/rustlib/src/rust/library/core/src/slice/iter/macros.rs on line 180: Forking paths due to conditional branch
+	<device_test_sum ()> -> [WARN]: PC : 0x316 -> in file /home/floris/.rustup/toolchains/stable-x86_64-unknown-linux-gnu/lib/rustlib/src/rust/library/core/src/slice/iter/macros.rs on line 180: Forking paths due to conditional branch
+	<device_test_sum ()> -> [WARN]: PC: 0x37e: Forking paths due to conditional branch
+	<device_test_sum ()> -> [WARN]: PC: 0x37e: Forking paths due to conditional branch
+	<device_test_sum ()> -> [WARN]: PC: 0x37e: Forking paths due to conditional branch
+Visited:
+	device_test_sum
+	symbolic<core::mem::maybe_uninit::MaybeUninit<u8>>
+	symbolic_size<core::mem::maybe_uninit::MaybeUninit<u8>>
+	assume
+	symbolic<core::mem::maybe_uninit::MaybeUninit<u8>>
+	symbolic_size<core::mem::maybe_uninit::MaybeUninit<u8>>
+	symbolic<core::mem::maybe_uninit::MaybeUninit<u8>>
+	symbolic_size<core::mem::maybe_uninit::MaybeUninit<u8>>
+	symbolic<core::mem::maybe_uninit::MaybeUninit<u8>>
+	symbolic_size<core::mem::maybe_uninit::MaybeUninit<u8>>
+	symbolic<core::mem::maybe_uninit::MaybeUninit<u8>>
+	symbolic_size<core::mem::maybe_uninit::MaybeUninit<u8>>
+	symbolic<core::mem::maybe_uninit::MaybeUninit<u8>>
+	symbolic_size<core::mem::maybe_uninit::MaybeUninit<u8>>
+	panic
+	panic_fmt
+Constraints:
+
+	[CONSTRAINT]: un_named = 0x1
+Named variables : 
+	
+Function arguments: 
+	
+Final state : 
+	Variables:
+		R8 :	 Solution: 0b00000000000000000000000000111100 (others possible)
+			 Expression: BitwuzlaExpr(R8)
+		R7 :	 Solution: 0b00000000000000000000000000111100 (others possible)
+			 Expression: BitwuzlaExpr(R7)
+		XPSR :	 Constant: 0b00000000000000000000000000000000
+		SP :	 Constant: 0b00100000000001000000000000000000
+		any_4 :	 Solution: 0b10010010 (others possible)
+			 Expression: BitwuzlaExpr(any_4)
+		any_1 :	 Solution: 0b00001111 (others possible)
+			 Expression: BitwuzlaExpr(any_1)
+		R5 :	 Solution: 0b00000000000000000000000000111100 (others possible)
+			 Expression: BitwuzlaExpr(R5)
+		any_0 :	 Constant: 0b00000101
+		R0 :	 Constant: 0b00100000000000111111111111100110
+		any_2 :	 Solution: 0b00001000 (others possible)
+			 Expression: BitwuzlaExpr(any_2)
+		R1 :	 Constant: 0b00000000000000000000000000000001
+		FPSCR :	 Solution: 0b00000000100000000000000000000011 (others possible)
+			 Expression: BitwuzlaExpr(FPSCR)
+		LR :	 Constant: 0b11111111111111111111111111111110
+		any_5 :	 Solution: 0b10011101 (others possible)
+			 Expression: BitwuzlaExpr(any_5)
+		R6 :	 Solution: 0b00000000000000000000000000111100 (others possible)
+			 Expression: BitwuzlaExpr(R6)
+		any_3 :	 Solution: 0b00111111 (others possible)
+			 Expression: BitwuzlaExpr(any_3)
+		R2 :	 Solution: 0b00000000000000000000000000001011 (others possible)
+			 Expression: Large symbolic expression
+		R4 :	 Solution: 0b00000000000000000000000000111100 (others possible)
+			 Expression: BitwuzlaExpr(R4)
+	FP Variables:
+	Register file:
+		R1 :	 Constant: 0b00100000000000111111111111011000
+		R6 :	 Constant: 0b00100000000000111111111111011000
+		LR :	 Constant: 0b00000000000000000000001111000111
+		XPSR :	 Constant: 0b10000000000000000000000000000000
+		R4 :	 Constant: 0b00000000000000000000000000000100
+		R0 :	 Solution: 0b10111111100000000000000000000000 (others possible)
+			 Expression: Large symbolic expression
+		SP :	 Constant: 0b00100000000000111111111111010000
+		R2 :	 Solution: 0b00000000000000000000000010111100 (others possible)
+			 Expression: Large symbolic expression
+		FPSCR :	 Solution: 0b00000000110000000000000000000011 (others possible)
+			 Expression: Large symbolic expression
+		R5 :	 Solution: 0b00000000000000000000000101111010 (others possible)
+			 Expression: Large symbolic expression
+		R7 :	 Constant: 0b00100000000000111111111111010000
+		R8 :	 Constant: 0b00000000000000000000000000000101
+	Flags:
+
+Rounding mode : Ties toward zero
+
+
+Execution took : 361
+Result: Failure panic
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ PATH 15 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+Logs:
+	<device_test_sum ()> -> [WARN]: PC: 0x2be: Forking paths due to conditional branch
+	<device_test_sum ()> -> [WARN]: PC : 0x2d4 -> in file /home/floris/.rustup/toolchains/stable-x86_64-unknown-linux-gnu/lib/rustlib/src/rust/library/core/src/slice/iter/macros.rs on line 180: Forking paths due to conditional branch
+	<device_test_sum ()> -> [WARN]: PC : 0x2ea -> in file /home/floris/.rustup/toolchains/stable-x86_64-unknown-linux-gnu/lib/rustlib/src/rust/library/core/src/slice/iter/macros.rs on line 180: Forking paths due to conditional branch
+	<device_test_sum ()> -> [WARN]: PC : 0x300 -> in file /home/floris/.rustup/toolchains/stable-x86_64-unknown-linux-gnu/lib/rustlib/src/rust/library/core/src/slice/iter/macros.rs on line 180: Forking paths due to conditional branch
+	<device_test_sum ()> -> [WARN]: PC : 0x316 -> in file /home/floris/.rustup/toolchains/stable-x86_64-unknown-linux-gnu/lib/rustlib/src/rust/library/core/src/slice/iter/macros.rs on line 180: Forking paths due to conditional branch
+	<device_test_sum ()> -> [WARN]: PC: 0x37e: Forking paths due to conditional branch
+	<device_test_sum ()> -> [WARN]: PC: 0x37e: Forking paths due to conditional branch
+	<device_test_sum ()> -> [WARN]: PC: 0x37e: Forking paths due to conditional branch
+	<device_test_sum ()> -> [WARN]: PC: 0x37e: Forking paths due to conditional branch
+Visited:
+	device_test_sum
+	symbolic<core::mem::maybe_uninit::MaybeUninit<u8>>
+	symbolic_size<core::mem::maybe_uninit::MaybeUninit<u8>>
+	assume
+	symbolic<core::mem::maybe_uninit::MaybeUninit<u8>>
+	symbolic_size<core::mem::maybe_uninit::MaybeUninit<u8>>
+	symbolic<core::mem::maybe_uninit::MaybeUninit<u8>>
+	symbolic_size<core::mem::maybe_uninit::MaybeUninit<u8>>
+	symbolic<core::mem::maybe_uninit::MaybeUninit<u8>>
+	symbolic_size<core::mem::maybe_uninit::MaybeUninit<u8>>
+	symbolic<core::mem::maybe_uninit::MaybeUninit<u8>>
+	symbolic_size<core::mem::maybe_uninit::MaybeUninit<u8>>
+	symbolic<core::mem::maybe_uninit::MaybeUninit<u8>>
+	symbolic_size<core::mem::maybe_uninit::MaybeUninit<u8>>
+Constraints:
+
+	[CONSTRAINT]: un_named = 0x1
+Named variables : 
+	
+Function arguments: 
+	
+Final state : 
+	Variables:
+		R8 :	 Solution: 0b00000000000000000000000000111111 (others possible)
+			 Expression: BitwuzlaExpr(R8)
+		R7 :	 Solution: 0b00000000000000000000000000111111 (others possible)
+			 Expression: BitwuzlaExpr(R7)
+		XPSR :	 Constant: 0b00000000000000000000000000000000
+		SP :	 Constant: 0b00100000000001000000000000000000
+		any_4 :	 Solution: 0b00000101 (others possible)
+			 Expression: BitwuzlaExpr(any_4)
+		any_1 :	 Solution: 0b00010010 (others possible)
+			 Expression: BitwuzlaExpr(any_1)
+		R5 :	 Solution: 0b00000000000000000000000000111111 (others possible)
+			 Expression: BitwuzlaExpr(R5)
+		any_0 :	 Constant: 0b00000101
+		R0 :	 Constant: 0b00100000000000111111111111100110
+		any_2 :	 Solution: 0b00001101 (others possible)
+			 Expression: BitwuzlaExpr(any_2)
+		R1 :	 Constant: 0b00000000000000000000000000000001
+		FPSCR :	 Solution: 0b00000000100000000000000000000011 (others possible)
+			 Expression: BitwuzlaExpr(FPSCR)
+		LR :	 Constant: 0b11111111111111111111111111111110
+		any_5 :	 Solution: 0b10111001 (others possible)
+			 Expression: BitwuzlaExpr(any_5)
+		R6 :	 Solution: 0b00000000000000000000000000111111 (others possible)
+			 Expression: BitwuzlaExpr(R6)
+		any_3 :	 Solution: 0b00010110 (others possible)
+			 Expression: BitwuzlaExpr(any_3)
+		R2 :	 Solution: 0b00000000000000000000000000010001 (others possible)
+			 Expression: Large symbolic expression
+		R4 :	 Solution: 0b00000000000000000000000000111111 (others possible)
+			 Expression: BitwuzlaExpr(R4)
+	FP Variables:
+	Register file:
+		R1 :	 Constant: 0b00100000000000111111111111011000
+		R6 :	 Solution: 0b00000000000000000000000000111010 (others possible)
+			 Expression: Large symbolic expression
+		LR :	 Constant: 0b00000000000000000000001101110111
+		XPSR :	 Constant: 0b01100000000000000000000000000000
+		R4 :	 Solution: 0b00000000000000000000000000111010 (others possible)
+			 Expression: Large symbolic expression
+		R0 :	 Solution: 0b00000000000000000000000011110001 (others possible)
+			 Expression: Large symbolic expression
+		SP :	 Constant: 0b00100000000001000000000000000000
+		R2 :	 Solution: 0b00000000000000000000000010110100 (others possible)
+			 Expression: Large symbolic expression
+		FPSCR :	 Solution: 0b00000000110000000000000000000011 (others possible)
+			 Expression: Large symbolic expression
+		R5 :	 Solution: 0b00000000000000000000000000111010 (others possible)
+			 Expression: Large symbolic expression
+		R7 :	 Solution: 0b00000000000000000000000000111010 (others possible)
+			 Expression: Large symbolic expression
+		R8 :	 Solution: 0b00000000000000000000000000111010 (others possible)
+			 Expression: Large symbolic expression
+	Flags:
+
+Rounding mode : Ties toward zero
+
+
+Execution took : 361
+Result: Success
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ PATH 16 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+Logs:
+	<device_test_sum ()> -> [WARN]: PC: 0x2be: Forking paths due to conditional branch
+	<device_test_sum ()> -> [WARN]: PC : 0x2d4 -> in file /home/floris/.rustup/toolchains/stable-x86_64-unknown-linux-gnu/lib/rustlib/src/rust/library/core/src/slice/iter/macros.rs on line 180: Forking paths due to conditional branch
+	<device_test_sum ()> -> [WARN]: PC : 0x2ea -> in file /home/floris/.rustup/toolchains/stable-x86_64-unknown-linux-gnu/lib/rustlib/src/rust/library/core/src/slice/iter/macros.rs on line 180: Forking paths due to conditional branch
+	<device_test_sum ()> -> [WARN]: PC : 0x300 -> in file /home/floris/.rustup/toolchains/stable-x86_64-unknown-linux-gnu/lib/rustlib/src/rust/library/core/src/slice/iter/macros.rs on line 180: Forking paths due to conditional branch
+	<device_test_sum ()> -> [WARN]: PC : 0x316 -> in file /home/floris/.rustup/toolchains/stable-x86_64-unknown-linux-gnu/lib/rustlib/src/rust/library/core/src/slice/iter/macros.rs on line 180: Forking paths due to conditional branch
+	<device_test_sum ()> -> [WARN]: PC : 0x32c -> in file /home/floris/.rustup/toolchains/stable-x86_64-unknown-linux-gnu/lib/rustlib/src/rust/library/core/src/slice/iter/macros.rs on line 180: Forking paths due to conditional branch
+Visited:
+	device_test_sum
+	symbolic<core::mem::maybe_uninit::MaybeUninit<u8>>
+	symbolic_size<core::mem::maybe_uninit::MaybeUninit<u8>>
+	assume
+	symbolic<core::mem::maybe_uninit::MaybeUninit<u8>>
+	symbolic_size<core::mem::maybe_uninit::MaybeUninit<u8>>
+	symbolic<core::mem::maybe_uninit::MaybeUninit<u8>>
+	symbolic_size<core::mem::maybe_uninit::MaybeUninit<u8>>
+	symbolic<core::mem::maybe_uninit::MaybeUninit<u8>>
+	symbolic_size<core::mem::maybe_uninit::MaybeUninit<u8>>
+	symbolic<core::mem::maybe_uninit::MaybeUninit<u8>>
+	symbolic_size<core::mem::maybe_uninit::MaybeUninit<u8>>
+	symbolic<core::mem::maybe_uninit::MaybeUninit<u8>>
+	symbolic_size<core::mem::maybe_uninit::MaybeUninit<u8>>
+	symbolic<core::mem::maybe_uninit::MaybeUninit<u8>>
+	symbolic_size<core::mem::maybe_uninit::MaybeUninit<u8>>
+	panic
+	panic_fmt
+Constraints:
+
+	[CONSTRAINT]: un_named = 0x1
+Named variables : 
+	
+Function arguments: 
+	
+Final state : 
+	Variables:
+		R8 :	 Solution: 0b00000000000000000000000000111001 (others possible)
+			 Expression: BitwuzlaExpr(R8)
+		R7 :	 Solution: 0b00000000000000000000000000111001 (others possible)
+			 Expression: BitwuzlaExpr(R7)
+		XPSR :	 Constant: 0b00000000000000000000000000000000
+		SP :	 Constant: 0b00100000000001000000000000000000
+		any_4 :	 Solution: 0b00001100 (others possible)
+			 Expression: BitwuzlaExpr(any_4)
+		any_1 :	 Solution: 0b10010000 (others possible)
+			 Expression: BitwuzlaExpr(any_1)
+		R5 :	 Solution: 0b00000000000000000000000000111001 (others possible)
+			 Expression: BitwuzlaExpr(R5)
+		any_0 :	 Constant: 0b00000110
+		R0 :	 Constant: 0b00100000000000111111111111100110
+		any_2 :	 Solution: 0b11100100 (others possible)
+			 Expression: BitwuzlaExpr(any_2)
+		R1 :	 Constant: 0b00000000000000000000000000000001
+		FPSCR :	 Solution: 0b00000000100000000000000000000011 (others possible)
+			 Expression: BitwuzlaExpr(FPSCR)
+		LR :	 Constant: 0b11111111111111111111111111111110
+		any_5 :	 Solution: 0b10110001 (others possible)
+			 Expression: BitwuzlaExpr(any_5)
+		R6 :	 Solution: 0b00000000000000000000000000111001 (others possible)
+			 Expression: BitwuzlaExpr(R6)
+		any_3 :	 Solution: 0b10010111 (others possible)
+			 Expression: BitwuzlaExpr(any_3)
+		R2 :	 Solution: 0b00000000000000000000000010010101 (others possible)
+			 Expression: Large symbolic expression
+		any_6 :	 Solution: 0b00000011 (others possible)
+			 Expression: BitwuzlaExpr(any_6)
+		R4 :	 Solution: 0b00000000000000000000000000111001 (others possible)
+			 Expression: BitwuzlaExpr(R4)
+	FP Variables:
+	Register file:
+		R1 :	 Constant: 0b00100000000000111111111111011000
+		R6 :	 Constant: 0b00100000000000111111111111011000
+		LR :	 Constant: 0b00000000000000000000001111000111
+		XPSR :	 Constant: 0b10000000000000000000000000000000
+		R4 :	 Constant: 0b00000000000000000000000000000001
+		R0 :	 Solution: 0b10111101000000000000000000000000 (others possible)
+			 Expression: Large symbolic expression
+		SP :	 Constant: 0b00100000000000111111111111010000
+		R2 :	 Solution: 0b00000000000000000000000011100010 (others possible)
+			 Expression: Large symbolic expression
+		FPSCR :	 Solution: 0b00000000110000000000000000000011 (others possible)
+			 Expression: Large symbolic expression
+		R5 :	 Solution: 0b00000000000000000000000101111111 (others possible)
+			 Expression: Large symbolic expression
+		R7 :	 Constant: 0b00100000000000111111111111010000
+		R8 :	 Constant: 0b00000000000000000000000000000110
+	Flags:
+
+Rounding mode : Ties toward zero
+
+
+Execution took : 293
+Result: Failure panic
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ PATH 17 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+Logs:
+	<device_test_sum ()> -> [WARN]: PC: 0x2be: Forking paths due to conditional branch
+	<device_test_sum ()> -> [WARN]: PC : 0x2d4 -> in file /home/floris/.rustup/toolchains/stable-x86_64-unknown-linux-gnu/lib/rustlib/src/rust/library/core/src/slice/iter/macros.rs on line 180: Forking paths due to conditional branch
+	<device_test_sum ()> -> [WARN]: PC : 0x2ea -> in file /home/floris/.rustup/toolchains/stable-x86_64-unknown-linux-gnu/lib/rustlib/src/rust/library/core/src/slice/iter/macros.rs on line 180: Forking paths due to conditional branch
+	<device_test_sum ()> -> [WARN]: PC : 0x300 -> in file /home/floris/.rustup/toolchains/stable-x86_64-unknown-linux-gnu/lib/rustlib/src/rust/library/core/src/slice/iter/macros.rs on line 180: Forking paths due to conditional branch
+	<device_test_sum ()> -> [WARN]: PC : 0x316 -> in file /home/floris/.rustup/toolchains/stable-x86_64-unknown-linux-gnu/lib/rustlib/src/rust/library/core/src/slice/iter/macros.rs on line 180: Forking paths due to conditional branch
+	<device_test_sum ()> -> [WARN]: PC : 0x32c -> in file /home/floris/.rustup/toolchains/stable-x86_64-unknown-linux-gnu/lib/rustlib/src/rust/library/core/src/slice/iter/macros.rs on line 180: Forking paths due to conditional branch
+	<device_test_sum ()> -> [WARN]: PC: 0x37e: Forking paths due to conditional branch
+Visited:
+	device_test_sum
+	symbolic<core::mem::maybe_uninit::MaybeUninit<u8>>
+	symbolic_size<core::mem::maybe_uninit::MaybeUninit<u8>>
+	assume
+	symbolic<core::mem::maybe_uninit::MaybeUninit<u8>>
+	symbolic_size<core::mem::maybe_uninit::MaybeUninit<u8>>
+	symbolic<core::mem::maybe_uninit::MaybeUninit<u8>>
+	symbolic_size<core::mem::maybe_uninit::MaybeUninit<u8>>
+	symbolic<core::mem::maybe_uninit::MaybeUninit<u8>>
+	symbolic_size<core::mem::maybe_uninit::MaybeUninit<u8>>
+	symbolic<core::mem::maybe_uninit::MaybeUninit<u8>>
+	symbolic_size<core::mem::maybe_uninit::MaybeUninit<u8>>
+	symbolic<core::mem::maybe_uninit::MaybeUninit<u8>>
+	symbolic_size<core::mem::maybe_uninit::MaybeUninit<u8>>
+	symbolic<core::mem::maybe_uninit::MaybeUninit<u8>>
+	symbolic_size<core::mem::maybe_uninit::MaybeUninit<u8>>
+	panic
+	panic_fmt
+Constraints:
+
+	[CONSTRAINT]: un_named = 0x1
+Named variables : 
+	
+Function arguments: 
+	
+Final state : 
+	Variables:
+		R8 :	 Solution: 0b00000000000000000000000000101000 (others possible)
+			 Expression: BitwuzlaExpr(R8)
+		R7 :	 Solution: 0b00000000000000000000000000101000 (others possible)
+			 Expression: BitwuzlaExpr(R7)
+		XPSR :	 Constant: 0b00000000000000000000000000000000
+		SP :	 Constant: 0b00100000000001000000000000000000
+		any_4 :	 Solution: 0b00001001 (others possible)
+			 Expression: BitwuzlaExpr(any_4)
+		any_1 :	 Solution: 0b00011010 (others possible)
+			 Expression: BitwuzlaExpr(any_1)
+		R5 :	 Solution: 0b00000000000000000000000000101000 (others possible)
+			 Expression: BitwuzlaExpr(R5)
+		any_0 :	 Constant: 0b00000110
+		R0 :	 Constant: 0b00100000000000111111111111100110
+		any_2 :	 Solution: 0b10101010 (others possible)
+			 Expression: BitwuzlaExpr(any_2)
+		R1 :	 Constant: 0b00000000000000000000000000000001
+		FPSCR :	 Solution: 0b00000000100000000000000000000011 (others possible)
+			 Expression: BitwuzlaExpr(FPSCR)
+		LR :	 Constant: 0b11111111111111111111111111111110
+		any_5 :	 Solution: 0b00111110 (others possible)
+			 Expression: BitwuzlaExpr(any_5)
+		R6 :	 Solution: 0b00000000000000000000000000101000 (others possible)
+			 Expression: BitwuzlaExpr(R6)
+		any_3 :	 Solution: 0b11010000 (others possible)
+			 Expression: BitwuzlaExpr(any_3)
+		R2 :	 Solution: 0b00000000000000000000000000011111 (others possible)
+			 Expression: Large symbolic expression
+		any_6 :	 Solution: 0b00000110 (others possible)
+			 Expression: BitwuzlaExpr(any_6)
+		R4 :	 Solution: 0b00000000000000000000000000101000 (others possible)
+			 Expression: BitwuzlaExpr(R4)
+	FP Variables:
+	Register file:
+		R1 :	 Constant: 0b00100000000000111111111111011000
+		R6 :	 Constant: 0b00100000000000111111111111011000
+		LR :	 Constant: 0b00000000000000000000001111000111
+		XPSR :	 Constant: 0b10000000000000000000000000000000
+		R4 :	 Constant: 0b00000000000000000000000000000010
+		R0 :	 Solution: 0b11001101000000000000000000000000 (others possible)
+			 Expression: Large symbolic expression
+		SP :	 Constant: 0b00100000000000111111111111010000
+		R2 :	 Solution: 0b00000000000000000000000011010111 (others possible)
+			 Expression: Large symbolic expression
+		FPSCR :	 Solution: 0b00000000110000000000000000000011 (others possible)
+			 Expression: Large symbolic expression
+		R5 :	 Solution: 0b00000000000000000000000110011100 (others possible)
+			 Expression: Large symbolic expression
+		R7 :	 Constant: 0b00100000000000111111111111010000
+		R8 :	 Constant: 0b00000000000000000000000000000110
+	Flags:
+
+Rounding mode : Ties toward zero
+
+
+Execution took : 324
+Result: Failure panic
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ PATH 18 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+Logs:
+	<device_test_sum ()> -> [WARN]: PC: 0x2be: Forking paths due to conditional branch
+	<device_test_sum ()> -> [WARN]: PC : 0x2d4 -> in file /home/floris/.rustup/toolchains/stable-x86_64-unknown-linux-gnu/lib/rustlib/src/rust/library/core/src/slice/iter/macros.rs on line 180: Forking paths due to conditional branch
+	<device_test_sum ()> -> [WARN]: PC : 0x2ea -> in file /home/floris/.rustup/toolchains/stable-x86_64-unknown-linux-gnu/lib/rustlib/src/rust/library/core/src/slice/iter/macros.rs on line 180: Forking paths due to conditional branch
+	<device_test_sum ()> -> [WARN]: PC : 0x300 -> in file /home/floris/.rustup/toolchains/stable-x86_64-unknown-linux-gnu/lib/rustlib/src/rust/library/core/src/slice/iter/macros.rs on line 180: Forking paths due to conditional branch
+	<device_test_sum ()> -> [WARN]: PC : 0x316 -> in file /home/floris/.rustup/toolchains/stable-x86_64-unknown-linux-gnu/lib/rustlib/src/rust/library/core/src/slice/iter/macros.rs on line 180: Forking paths due to conditional branch
+	<device_test_sum ()> -> [WARN]: PC : 0x32c -> in file /home/floris/.rustup/toolchains/stable-x86_64-unknown-linux-gnu/lib/rustlib/src/rust/library/core/src/slice/iter/macros.rs on line 180: Forking paths due to conditional branch
+	<device_test_sum ()> -> [WARN]: PC: 0x37e: Forking paths due to conditional branch
+	<device_test_sum ()> -> [WARN]: PC: 0x37e: Forking paths due to conditional branch
+Visited:
+	device_test_sum
+	symbolic<core::mem::maybe_uninit::MaybeUninit<u8>>
+	symbolic_size<core::mem::maybe_uninit::MaybeUninit<u8>>
+	assume
+	symbolic<core::mem::maybe_uninit::MaybeUninit<u8>>
+	symbolic_size<core::mem::maybe_uninit::MaybeUninit<u8>>
+	symbolic<core::mem::maybe_uninit::MaybeUninit<u8>>
+	symbolic_size<core::mem::maybe_uninit::MaybeUninit<u8>>
+	symbolic<core::mem::maybe_uninit::MaybeUninit<u8>>
+	symbolic_size<core::mem::maybe_uninit::MaybeUninit<u8>>
+	symbolic<core::mem::maybe_uninit::MaybeUninit<u8>>
+	symbolic_size<core::mem::maybe_uninit::MaybeUninit<u8>>
+	symbolic<core::mem::maybe_uninit::MaybeUninit<u8>>
+	symbolic_size<core::mem::maybe_uninit::MaybeUninit<u8>>
+	symbolic<core::mem::maybe_uninit::MaybeUninit<u8>>
+	symbolic_size<core::mem::maybe_uninit::MaybeUninit<u8>>
+	panic
+	panic_fmt
+Constraints:
+
+	[CONSTRAINT]: un_named = 0x1
+Named variables : 
+	
+Function arguments: 
+	
+Final state : 
+	Variables:
+		R8 :	 Solution: 0b00000000000000000000000000101011 (others possible)
+			 Expression: BitwuzlaExpr(R8)
+		R7 :	 Solution: 0b00000000000000000000000000101011 (others possible)
+			 Expression: BitwuzlaExpr(R7)
+		XPSR :	 Constant: 0b00000000000000000000000000000000
+		SP :	 Constant: 0b00100000000001000000000000000000
+		any_4 :	 Solution: 0b01000010 (others possible)
+			 Expression: BitwuzlaExpr(any_4)
+		any_1 :	 Solution: 0b10001110 (others possible)
+			 Expression: BitwuzlaExpr(any_1)
+		R5 :	 Solution: 0b00000000000000000000000000101011 (others possible)
+			 Expression: BitwuzlaExpr(R5)
+		any_0 :	 Constant: 0b00000110
+		R0 :	 Constant: 0b00100000000000111111111111100110
+		any_2 :	 Solution: 0b01001010 (others possible)
+			 Expression: BitwuzlaExpr(any_2)
+		R1 :	 Constant: 0b00000000000000000000000000000001
+		FPSCR :	 Solution: 0b00000000100000000000000000000011 (others possible)
+			 Expression: BitwuzlaExpr(FPSCR)
+		LR :	 Constant: 0b11111111111111111111111111111110
+		any_5 :	 Solution: 0b00111011 (others possible)
+			 Expression: BitwuzlaExpr(any_5)
+		R6 :	 Solution: 0b00000000000000000000000000101011 (others possible)
+			 Expression: BitwuzlaExpr(R6)
+		any_3 :	 Solution: 0b00010000 (others possible)
+			 Expression: BitwuzlaExpr(any_3)
+		R2 :	 Solution: 0b00000000000000000000000010001000 (others possible)
+			 Expression: Large symbolic expression
+		any_6 :	 Solution: 0b00000101 (others possible)
+			 Expression: BitwuzlaExpr(any_6)
+		R4 :	 Solution: 0b00000000000000000000000000101011 (others possible)
+			 Expression: BitwuzlaExpr(R4)
+	FP Variables:
+	Register file:
+		R1 :	 Constant: 0b00100000000000111111111111011000
+		R6 :	 Constant: 0b00100000000000111111111111011000
+		LR :	 Constant: 0b00000000000000000000001111000111
+		XPSR :	 Constant: 0b10000000000000000000000000000000
+		R4 :	 Constant: 0b00000000000000000000000000000011
+		R0 :	 Solution: 0b10010011100000000000000000000000 (others possible)
+			 Expression: Large symbolic expression
+		SP :	 Constant: 0b00100000000000111111111111010000
+		R2 :	 Solution: 0b00000000000000000000000001110100 (others possible)
+			 Expression: Large symbolic expression
+		FPSCR :	 Solution: 0b00000000110000000000000000000011 (others possible)
+			 Expression: Large symbolic expression
+		R5 :	 Solution: 0b00000000000000000000000101100100 (others possible)
+			 Expression: Large symbolic expression
+		R7 :	 Constant: 0b00100000000000111111111111010000
+		R8 :	 Constant: 0b00000000000000000000000000000110
+	Flags:
+
+Rounding mode : Ties toward zero
+
+
+Execution took : 355
+Result: Failure panic
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ PATH 19 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+Logs:
+	<device_test_sum ()> -> [WARN]: PC: 0x2be: Forking paths due to conditional branch
+	<device_test_sum ()> -> [WARN]: PC : 0x2d4 -> in file /home/floris/.rustup/toolchains/stable-x86_64-unknown-linux-gnu/lib/rustlib/src/rust/library/core/src/slice/iter/macros.rs on line 180: Forking paths due to conditional branch
+	<device_test_sum ()> -> [WARN]: PC : 0x2ea -> in file /home/floris/.rustup/toolchains/stable-x86_64-unknown-linux-gnu/lib/rustlib/src/rust/library/core/src/slice/iter/macros.rs on line 180: Forking paths due to conditional branch
+	<device_test_sum ()> -> [WARN]: PC : 0x300 -> in file /home/floris/.rustup/toolchains/stable-x86_64-unknown-linux-gnu/lib/rustlib/src/rust/library/core/src/slice/iter/macros.rs on line 180: Forking paths due to conditional branch
+	<device_test_sum ()> -> [WARN]: PC : 0x316 -> in file /home/floris/.rustup/toolchains/stable-x86_64-unknown-linux-gnu/lib/rustlib/src/rust/library/core/src/slice/iter/macros.rs on line 180: Forking paths due to conditional branch
+	<device_test_sum ()> -> [WARN]: PC : 0x32c -> in file /home/floris/.rustup/toolchains/stable-x86_64-unknown-linux-gnu/lib/rustlib/src/rust/library/core/src/slice/iter/macros.rs on line 180: Forking paths due to conditional branch
+	<device_test_sum ()> -> [WARN]: PC: 0x37e: Forking paths due to conditional branch
+	<device_test_sum ()> -> [WARN]: PC: 0x37e: Forking paths due to conditional branch
+	<device_test_sum ()> -> [WARN]: PC: 0x37e: Forking paths due to conditional branch
+Visited:
+	device_test_sum
+	symbolic<core::mem::maybe_uninit::MaybeUninit<u8>>
+	symbolic_size<core::mem::maybe_uninit::MaybeUninit<u8>>
+	assume
+	symbolic<core::mem::maybe_uninit::MaybeUninit<u8>>
+	symbolic_size<core::mem::maybe_uninit::MaybeUninit<u8>>
+	symbolic<core::mem::maybe_uninit::MaybeUninit<u8>>
+	symbolic_size<core::mem::maybe_uninit::MaybeUninit<u8>>
+	symbolic<core::mem::maybe_uninit::MaybeUninit<u8>>
+	symbolic_size<core::mem::maybe_uninit::MaybeUninit<u8>>
+	symbolic<core::mem::maybe_uninit::MaybeUninit<u8>>
+	symbolic_size<core::mem::maybe_uninit::MaybeUninit<u8>>
+	symbolic<core::mem::maybe_uninit::MaybeUninit<u8>>
+	symbolic_size<core::mem::maybe_uninit::MaybeUninit<u8>>
+	symbolic<core::mem::maybe_uninit::MaybeUninit<u8>>
+	symbolic_size<core::mem::maybe_uninit::MaybeUninit<u8>>
+	panic
+	panic_fmt
+Constraints:
+
+	[CONSTRAINT]: un_named = 0x1
+Named variables : 
+	
+Function arguments: 
+	
+Final state : 
+	Variables:
+		R8 :	 Solution: 0b00000000000000000000000000101110 (others possible)
+			 Expression: BitwuzlaExpr(R8)
+		R7 :	 Solution: 0b00000000000000000000000000101110 (others possible)
+			 Expression: BitwuzlaExpr(R7)
+		XPSR :	 Constant: 0b00000000000000000000000000000000
+		SP :	 Constant: 0b00100000000001000000000000000000
+		any_4 :	 Solution: 0b01110010 (others possible)
+			 Expression: BitwuzlaExpr(any_4)
+		any_1 :	 Solution: 0b00101001 (others possible)
+			 Expression: BitwuzlaExpr(any_1)
+		R5 :	 Solution: 0b00000000000000000000000000101110 (others possible)
+			 Expression: BitwuzlaExpr(R5)
+		any_0 :	 Constant: 0b00000110
+		R0 :	 Constant: 0b00100000000000111111111111100110
+		any_2 :	 Solution: 0b00101000 (others possible)
+			 Expression: BitwuzlaExpr(any_2)
+		R1 :	 Constant: 0b00000000000000000000000000000001
+		FPSCR :	 Solution: 0b00000000100000000000000000000011 (others possible)
+			 Expression: BitwuzlaExpr(FPSCR)
+		LR :	 Constant: 0b11111111111111111111111111111110
+		any_5 :	 Solution: 0b01011000 (others possible)
+			 Expression: BitwuzlaExpr(any_5)
+		R6 :	 Solution: 0b00000000000000000000000000101110 (others possible)
+			 Expression: BitwuzlaExpr(R6)
+		any_3 :	 Solution: 0b00100010 (others possible)
+			 Expression: BitwuzlaExpr(any_3)
+		R2 :	 Solution: 0b00000000000000000000000000101010 (others possible)
+			 Expression: Large symbolic expression
+		any_6 :	 Solution: 0b00001100 (others possible)
+			 Expression: BitwuzlaExpr(any_6)
+		R4 :	 Solution: 0b00000000000000000000000000101110 (others possible)
+			 Expression: BitwuzlaExpr(R4)
+	FP Variables:
+	Register file:
+		R1 :	 Constant: 0b00100000000000111111111111011000
+		R6 :	 Constant: 0b00100000000000111111111111011000
+		LR :	 Constant: 0b00000000000000000000001111000111
+		XPSR :	 Constant: 0b10000000000000000000000000000000
+		R4 :	 Constant: 0b00000000000000000000000000000100
+		R0 :	 Solution: 0b10011111100000000000000000000000 (others possible)
+			 Expression: Large symbolic expression
+		SP :	 Constant: 0b00100000000000111111111111010000
+		R2 :	 Solution: 0b00000000000000000000000001011101 (others possible)
+			 Expression: Large symbolic expression
+		FPSCR :	 Solution: 0b00000000110000000000000000000011 (others possible)
+			 Expression: Large symbolic expression
+		R5 :	 Solution: 0b00000000000000000000000100111010 (others possible)
+			 Expression: Large symbolic expression
+		R7 :	 Constant: 0b00100000000000111111111111010000
+		R8 :	 Constant: 0b00000000000000000000000000000110
+	Flags:
+
+Rounding mode : Ties toward zero
+
+
+Execution took : 386
+Result: Failure panic
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ PATH 20 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+Logs:
+	<device_test_sum ()> -> [WARN]: PC: 0x2be: Forking paths due to conditional branch
+	<device_test_sum ()> -> [WARN]: PC : 0x2d4 -> in file /home/floris/.rustup/toolchains/stable-x86_64-unknown-linux-gnu/lib/rustlib/src/rust/library/core/src/slice/iter/macros.rs on line 180: Forking paths due to conditional branch
+	<device_test_sum ()> -> [WARN]: PC : 0x2ea -> in file /home/floris/.rustup/toolchains/stable-x86_64-unknown-linux-gnu/lib/rustlib/src/rust/library/core/src/slice/iter/macros.rs on line 180: Forking paths due to conditional branch
+	<device_test_sum ()> -> [WARN]: PC : 0x300 -> in file /home/floris/.rustup/toolchains/stable-x86_64-unknown-linux-gnu/lib/rustlib/src/rust/library/core/src/slice/iter/macros.rs on line 180: Forking paths due to conditional branch
+	<device_test_sum ()> -> [WARN]: PC : 0x316 -> in file /home/floris/.rustup/toolchains/stable-x86_64-unknown-linux-gnu/lib/rustlib/src/rust/library/core/src/slice/iter/macros.rs on line 180: Forking paths due to conditional branch
+	<device_test_sum ()> -> [WARN]: PC : 0x32c -> in file /home/floris/.rustup/toolchains/stable-x86_64-unknown-linux-gnu/lib/rustlib/src/rust/library/core/src/slice/iter/macros.rs on line 180: Forking paths due to conditional branch
+	<device_test_sum ()> -> [WARN]: PC: 0x37e: Forking paths due to conditional branch
+	<device_test_sum ()> -> [WARN]: PC: 0x37e: Forking paths due to conditional branch
+	<device_test_sum ()> -> [WARN]: PC: 0x37e: Forking paths due to conditional branch
+	<device_test_sum ()> -> [WARN]: PC: 0x37e: Forking paths due to conditional branch
+Visited:
+	device_test_sum
+	symbolic<core::mem::maybe_uninit::MaybeUninit<u8>>
+	symbolic_size<core::mem::maybe_uninit::MaybeUninit<u8>>
+	assume
+	symbolic<core::mem::maybe_uninit::MaybeUninit<u8>>
+	symbolic_size<core::mem::maybe_uninit::MaybeUninit<u8>>
+	symbolic<core::mem::maybe_uninit::MaybeUninit<u8>>
+	symbolic_size<core::mem::maybe_uninit::MaybeUninit<u8>>
+	symbolic<core::mem::maybe_uninit::MaybeUninit<u8>>
+	symbolic_size<core::mem::maybe_uninit::MaybeUninit<u8>>
+	symbolic<core::mem::maybe_uninit::MaybeUninit<u8>>
+	symbolic_size<core::mem::maybe_uninit::MaybeUninit<u8>>
+	symbolic<core::mem::maybe_uninit::MaybeUninit<u8>>
+	symbolic_size<core::mem::maybe_uninit::MaybeUninit<u8>>
+	symbolic<core::mem::maybe_uninit::MaybeUninit<u8>>
+	symbolic_size<core::mem::maybe_uninit::MaybeUninit<u8>>
+	panic
+	panic_fmt
+Constraints:
+
+	[CONSTRAINT]: un_named = 0x1
+Named variables : 
+	
+Function arguments: 
+	
+Final state : 
+	Variables:
+		R8 :	 Solution: 0b00000000000000000000000000101101 (others possible)
+			 Expression: BitwuzlaExpr(R8)
+		R7 :	 Solution: 0b00000000000000000000000000101101 (others possible)
+			 Expression: BitwuzlaExpr(R7)
+		XPSR :	 Constant: 0b00000000000000000000000000000000
+		SP :	 Constant: 0b00100000000001000000000000000000
+		any_4 :	 Solution: 0b01110100 (others possible)
+			 Expression: BitwuzlaExpr(any_4)
+		any_1 :	 Solution: 0b00000011 (others possible)
+			 Expression: BitwuzlaExpr(any_1)
+		R5 :	 Solution: 0b00000000000000000000000000101101 (others possible)
+			 Expression: BitwuzlaExpr(R5)
+		any_0 :	 Constant: 0b00000110
+		R0 :	 Constant: 0b00100000000000111111111111100110
+		any_2 :	 Solution: 0b00000100 (others possible)
+			 Expression: BitwuzlaExpr(any_2)
+		R1 :	 Constant: 0b00000000000000000000000000000001
+		FPSCR :	 Solution: 0b00000000100000000000000000000011 (others possible)
+			 Expression: BitwuzlaExpr(FPSCR)
+		LR :	 Constant: 0b11111111111111111111111111111110
+		any_5 :	 Solution: 0b00101000 (others possible)
+			 Expression: BitwuzlaExpr(any_5)
+		R6 :	 Solution: 0b00000000000000000000000000101101 (others possible)
+			 Expression: BitwuzlaExpr(R6)
+		any_3 :	 Solution: 0b00000111 (others possible)
+			 Expression: BitwuzlaExpr(any_3)
+		R2 :	 Solution: 0b00000000000000000000000000000010 (others possible)
+			 Expression: Large symbolic expression
+		any_6 :	 Solution: 0b11010101 (others possible)
+			 Expression: BitwuzlaExpr(any_6)
+		R4 :	 Solution: 0b00000000000000000000000000101101 (others possible)
+			 Expression: BitwuzlaExpr(R4)
+	FP Variables:
+	Register file:
+		R1 :	 Constant: 0b00100000000000111111111111011000
+		R6 :	 Constant: 0b00100000000000111111111111011000
+		LR :	 Constant: 0b00000000000000000000001111000111
+		XPSR :	 Constant: 0b10000000000000000000000000000000
+		R4 :	 Constant: 0b00000000000000000000000000000101
+		R0 :	 Solution: 0b11010011100000000000000000000000 (others possible)
+			 Expression: Large symbolic expression
+		SP :	 Constant: 0b00100000000000111111111111010000
+		R2 :	 Solution: 0b00000000000000000000000011011110 (others possible)
+			 Expression: Large symbolic expression
+		FPSCR :	 Solution: 0b00000000110000000000000000000011 (others possible)
+			 Expression: Large symbolic expression
+		R5 :	 Solution: 0b00000000000000000000000110100010 (others possible)
+			 Expression: Large symbolic expression
+		R7 :	 Constant: 0b00100000000000111111111111010000
+		R8 :	 Constant: 0b00000000000000000000000000000110
+	Flags:
+
+Rounding mode : Ties toward zero
+
+
+Execution took : 417
+Result: Failure panic
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ PATH 21 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+Logs:
+	<device_test_sum ()> -> [WARN]: PC: 0x2be: Forking paths due to conditional branch
+	<device_test_sum ()> -> [WARN]: PC : 0x2d4 -> in file /home/floris/.rustup/toolchains/stable-x86_64-unknown-linux-gnu/lib/rustlib/src/rust/library/core/src/slice/iter/macros.rs on line 180: Forking paths due to conditional branch
+	<device_test_sum ()> -> [WARN]: PC : 0x2ea -> in file /home/floris/.rustup/toolchains/stable-x86_64-unknown-linux-gnu/lib/rustlib/src/rust/library/core/src/slice/iter/macros.rs on line 180: Forking paths due to conditional branch
+	<device_test_sum ()> -> [WARN]: PC : 0x300 -> in file /home/floris/.rustup/toolchains/stable-x86_64-unknown-linux-gnu/lib/rustlib/src/rust/library/core/src/slice/iter/macros.rs on line 180: Forking paths due to conditional branch
+	<device_test_sum ()> -> [WARN]: PC : 0x316 -> in file /home/floris/.rustup/toolchains/stable-x86_64-unknown-linux-gnu/lib/rustlib/src/rust/library/core/src/slice/iter/macros.rs on line 180: Forking paths due to conditional branch
+	<device_test_sum ()> -> [WARN]: PC : 0x32c -> in file /home/floris/.rustup/toolchains/stable-x86_64-unknown-linux-gnu/lib/rustlib/src/rust/library/core/src/slice/iter/macros.rs on line 180: Forking paths due to conditional branch
+	<device_test_sum ()> -> [WARN]: PC: 0x37e: Forking paths due to conditional branch
+	<device_test_sum ()> -> [WARN]: PC: 0x37e: Forking paths due to conditional branch
+	<device_test_sum ()> -> [WARN]: PC: 0x37e: Forking paths due to conditional branch
+	<device_test_sum ()> -> [WARN]: PC: 0x37e: Forking paths due to conditional branch
+	<device_test_sum ()> -> [WARN]: PC: 0x37e: Forking paths due to conditional branch
+Visited:
+	device_test_sum
+	symbolic<core::mem::maybe_uninit::MaybeUninit<u8>>
+	symbolic_size<core::mem::maybe_uninit::MaybeUninit<u8>>
+	assume
+	symbolic<core::mem::maybe_uninit::MaybeUninit<u8>>
+	symbolic_size<core::mem::maybe_uninit::MaybeUninit<u8>>
+	symbolic<core::mem::maybe_uninit::MaybeUninit<u8>>
+	symbolic_size<core::mem::maybe_uninit::MaybeUninit<u8>>
+	symbolic<core::mem::maybe_uninit::MaybeUninit<u8>>
+	symbolic_size<core::mem::maybe_uninit::MaybeUninit<u8>>
+	symbolic<core::mem::maybe_uninit::MaybeUninit<u8>>
+	symbolic_size<core::mem::maybe_uninit::MaybeUninit<u8>>
+	symbolic<core::mem::maybe_uninit::MaybeUninit<u8>>
+	symbolic_size<core::mem::maybe_uninit::MaybeUninit<u8>>
+	symbolic<core::mem::maybe_uninit::MaybeUninit<u8>>
+	symbolic_size<core::mem::maybe_uninit::MaybeUninit<u8>>
+Constraints:
+
+	[CONSTRAINT]: un_named = 0x1
+Named variables : 
+	
+Function arguments: 
+	
+Final state : 
+	Variables:
+		R8 :	 Solution: 0b00000000000000000000000000100100 (others possible)
+			 Expression: BitwuzlaExpr(R8)
+		R7 :	 Solution: 0b00000000000000000000000000100100 (others possible)
+			 Expression: BitwuzlaExpr(R7)
+		XPSR :	 Constant: 0b00000000000000000000000000000000
+		SP :	 Constant: 0b00100000000001000000000000000000
+		any_4 :	 Solution: 0b00010000 (others possible)
+			 Expression: BitwuzlaExpr(any_4)
+		any_1 :	 Solution: 0b00000001 (others possible)
+			 Expression: BitwuzlaExpr(any_1)
+		R5 :	 Solution: 0b00000000000000000000000000100100 (others possible)
+			 Expression: BitwuzlaExpr(R5)
+		any_0 :	 Constant: 0b00000110
+		R0 :	 Constant: 0b00100000000000111111111111100110
+		any_2 :	 Solution: 0b00001000 (others possible)
+			 Expression: BitwuzlaExpr(any_2)
+		R1 :	 Constant: 0b00000000000000000000000000000001
+		FPSCR :	 Solution: 0b00000000100000000000000000000011 (others possible)
+			 Expression: BitwuzlaExpr(FPSCR)
+		LR :	 Constant: 0b11111111111111111111111111111110
+		any_5 :	 Solution: 0b00000101 (others possible)
+			 Expression: BitwuzlaExpr(any_5)
+		R6 :	 Solution: 0b00000000000000000000000000100100 (others possible)
+			 Expression: BitwuzlaExpr(R6)
+		any_3 :	 Solution: 0b00000100 (others possible)
+			 Expression: BitwuzlaExpr(any_3)
+		R2 :	 Solution: 0b00000000000000000000000000000101 (others possible)
+			 Expression: Large symbolic expression
+		any_6 :	 Solution: 0b11011101 (others possible)
+			 Expression: BitwuzlaExpr(any_6)
+		R4 :	 Solution: 0b00000000000000000000000000100100 (others possible)
+			 Expression: BitwuzlaExpr(R4)
+	FP Variables:
+	Register file:
+		R1 :	 Constant: 0b00100000000000111111111111011000
+		R6 :	 Solution: 0b00000000000000000000000000100111 (others possible)
+			 Expression: Large symbolic expression
+		LR :	 Constant: 0b00000000000000000000001101110111
+		XPSR :	 Constant: 0b01100000000000000000000000000000
+		R4 :	 Solution: 0b00000000000000000000000000100111 (others possible)
+			 Expression: Large symbolic expression
+		R0 :	 Solution: 0b00000000000000000000000011111110 (others possible)
+			 Expression: Large symbolic expression
+		SP :	 Constant: 0b00100000000001000000000000000000
+		R2 :	 Solution: 0b00000000000000000000000011011000 (others possible)
+			 Expression: Large symbolic expression
+		FPSCR :	 Solution: 0b00000000110000000000000000000011 (others possible)
+			 Expression: Large symbolic expression
+		R5 :	 Solution: 0b00000000000000000000000000100111 (others possible)
+			 Expression: Large symbolic expression
+		R7 :	 Solution: 0b00000000000000000000000000100111 (others possible)
+			 Expression: Large symbolic expression
+		R8 :	 Solution: 0b00000000000000000000000000100111 (others possible)
+			 Expression: Large symbolic expression
+	Flags:
+
+Rounding mode : Ties toward zero
+
+
+Execution took : 417
+Result: Success
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ PATH 22 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+Logs:
+	<device_test_sum ()> -> [WARN]: PC: 0x2be: Forking paths due to conditional branch
+	<device_test_sum ()> -> [WARN]: PC : 0x2d4 -> in file /home/floris/.rustup/toolchains/stable-x86_64-unknown-linux-gnu/lib/rustlib/src/rust/library/core/src/slice/iter/macros.rs on line 180: Forking paths due to conditional branch
+	<device_test_sum ()> -> [WARN]: PC : 0x2ea -> in file /home/floris/.rustup/toolchains/stable-x86_64-unknown-linux-gnu/lib/rustlib/src/rust/library/core/src/slice/iter/macros.rs on line 180: Forking paths due to conditional branch
+	<device_test_sum ()> -> [WARN]: PC : 0x300 -> in file /home/floris/.rustup/toolchains/stable-x86_64-unknown-linux-gnu/lib/rustlib/src/rust/library/core/src/slice/iter/macros.rs on line 180: Forking paths due to conditional branch
+	<device_test_sum ()> -> [WARN]: PC : 0x316 -> in file /home/floris/.rustup/toolchains/stable-x86_64-unknown-linux-gnu/lib/rustlib/src/rust/library/core/src/slice/iter/macros.rs on line 180: Forking paths due to conditional branch
+	<device_test_sum ()> -> [WARN]: PC : 0x32c -> in file /home/floris/.rustup/toolchains/stable-x86_64-unknown-linux-gnu/lib/rustlib/src/rust/library/core/src/slice/iter/macros.rs on line 180: Forking paths due to conditional branch
+	<device_test_sum ()> -> [WARN]: PC : 0x342 -> in file /home/floris/.rustup/toolchains/stable-x86_64-unknown-linux-gnu/lib/rustlib/src/rust/library/core/src/slice/iter/macros.rs on line 180: Forking paths due to conditional branch
+Visited:
+	device_test_sum
+	symbolic<core::mem::maybe_uninit::MaybeUninit<u8>>
+	symbolic_size<core::mem::maybe_uninit::MaybeUninit<u8>>
+	assume
+	symbolic<core::mem::maybe_uninit::MaybeUninit<u8>>
+	symbolic_size<core::mem::maybe_uninit::MaybeUninit<u8>>
+	symbolic<core::mem::maybe_uninit::MaybeUninit<u8>>
+	symbolic_size<core::mem::maybe_uninit::MaybeUninit<u8>>
+	symbolic<core::mem::maybe_uninit::MaybeUninit<u8>>
+	symbolic_size<core::mem::maybe_uninit::MaybeUninit<u8>>
+	symbolic<core::mem::maybe_uninit::MaybeUninit<u8>>
+	symbolic_size<core::mem::maybe_uninit::MaybeUninit<u8>>
+	symbolic<core::mem::maybe_uninit::MaybeUninit<u8>>
+	symbolic_size<core::mem::maybe_uninit::MaybeUninit<u8>>
+	symbolic<core::mem::maybe_uninit::MaybeUninit<u8>>
+	symbolic_size<core::mem::maybe_uninit::MaybeUninit<u8>>
+	symbolic<core::mem::maybe_uninit::MaybeUninit<u8>>
+	symbolic_size<core::mem::maybe_uninit::MaybeUninit<u8>>
+	panic
+	panic_fmt
+Constraints:
+
+	[CONSTRAINT]: un_named = 0x1
+Named variables : 
+	
+Function arguments: 
+	
+Final state : 
+	Variables:
+		R8 :	 Solution: 0b00000000000000000000000000100010 (others possible)
+			 Expression: BitwuzlaExpr(R8)
+		R7 :	 Solution: 0b00000000000000000000000000100010 (others possible)
+			 Expression: BitwuzlaExpr(R7)
+		XPSR :	 Constant: 0b00000000000000000000000000000000
+		SP :	 Constant: 0b00100000000001000000000000000000
+		any_4 :	 Solution: 0b00000000 (others possible)
+			 Expression: BitwuzlaExpr(any_4)
+		any_7 :	 Solution: 0b00000011 (others possible)
+			 Expression: BitwuzlaExpr(any_7)
+		any_1 :	 Solution: 0b01111100 (others possible)
+			 Expression: BitwuzlaExpr(any_1)
+		R5 :	 Solution: 0b00000000000000000000000000100010 (others possible)
+			 Expression: BitwuzlaExpr(R5)
+		any_0 :	 Constant: 0b00000111
+		R0 :	 Constant: 0b00100000000000111111111111100110
+		any_2 :	 Solution: 0b11000000 (others possible)
+			 Expression: BitwuzlaExpr(any_2)
+		R1 :	 Constant: 0b00000000000000000000000000000001
+		FPSCR :	 Solution: 0b00000000100000000000000000000011 (others possible)
+			 Expression: BitwuzlaExpr(FPSCR)
+		LR :	 Constant: 0b11111111111111111111111111111110
+		any_5 :	 Solution: 0b00000011 (others possible)
+			 Expression: BitwuzlaExpr(any_5)
+		R6 :	 Solution: 0b00000000000000000000000000100010 (others possible)
+			 Expression: BitwuzlaExpr(R6)
+		any_3 :	 Solution: 0b00001101 (others possible)
+			 Expression: BitwuzlaExpr(any_3)
+		R2 :	 Solution: 0b00000000000000000000000001111001 (others possible)
+			 Expression: Large symbolic expression
+		any_6 :	 Solution: 0b01011001 (others possible)
+			 Expression: BitwuzlaExpr(any_6)
+		R4 :	 Solution: 0b00000000000000000000000000100010 (others possible)
+			 Expression: BitwuzlaExpr(R4)
+	FP Variables:
+	Register file:
+		R1 :	 Constant: 0b00100000000000111111111111011000
+		R6 :	 Constant: 0b00100000000000111111111111011000
+		LR :	 Constant: 0b00000000000000000000001111000111
+		XPSR :	 Constant: 0b10000000000000000000000000000000
+		R4 :	 Constant: 0b00000000000000000000000000000001
+		R0 :	 Solution: 0b10011101000000000000000000000000 (others possible)
+			 Expression: Large symbolic expression
+		SP :	 Constant: 0b00100000000000111111111111010000
+		R2 :	 Solution: 0b00000000000000000000000011000110 (others possible)
+			 Expression: Large symbolic expression
+		FPSCR :	 Solution: 0b00000000110000000000000000000011 (others possible)
+			 Expression: Large symbolic expression
+		R5 :	 Solution: 0b00000000000000000000000100110111 (others possible)
+			 Expression: Large symbolic expression
+		R7 :	 Constant: 0b00100000000000111111111111010000
+		R8 :	 Constant: 0b00000000000000000000000000000111
+	Flags:
+
+Rounding mode : Ties toward zero
+
+
+Execution took : 318
+Result: Failure panic
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ PATH 23 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+Logs:
+	<device_test_sum ()> -> [WARN]: PC: 0x2be: Forking paths due to conditional branch
+	<device_test_sum ()> -> [WARN]: PC : 0x2d4 -> in file /home/floris/.rustup/toolchains/stable-x86_64-unknown-linux-gnu/lib/rustlib/src/rust/library/core/src/slice/iter/macros.rs on line 180: Forking paths due to conditional branch
+	<device_test_sum ()> -> [WARN]: PC : 0x2ea -> in file /home/floris/.rustup/toolchains/stable-x86_64-unknown-linux-gnu/lib/rustlib/src/rust/library/core/src/slice/iter/macros.rs on line 180: Forking paths due to conditional branch
+	<device_test_sum ()> -> [WARN]: PC : 0x300 -> in file /home/floris/.rustup/toolchains/stable-x86_64-unknown-linux-gnu/lib/rustlib/src/rust/library/core/src/slice/iter/macros.rs on line 180: Forking paths due to conditional branch
+	<device_test_sum ()> -> [WARN]: PC : 0x316 -> in file /home/floris/.rustup/toolchains/stable-x86_64-unknown-linux-gnu/lib/rustlib/src/rust/library/core/src/slice/iter/macros.rs on line 180: Forking paths due to conditional branch
+	<device_test_sum ()> -> [WARN]: PC : 0x32c -> in file /home/floris/.rustup/toolchains/stable-x86_64-unknown-linux-gnu/lib/rustlib/src/rust/library/core/src/slice/iter/macros.rs on line 180: Forking paths due to conditional branch
+	<device_test_sum ()> -> [WARN]: PC : 0x342 -> in file /home/floris/.rustup/toolchains/stable-x86_64-unknown-linux-gnu/lib/rustlib/src/rust/library/core/src/slice/iter/macros.rs on line 180: Forking paths due to conditional branch
+	<device_test_sum ()> -> [WARN]: PC: 0x37e: Forking paths due to conditional branch
+Visited:
+	device_test_sum
+	symbolic<core::mem::maybe_uninit::MaybeUninit<u8>>
+	symbolic_size<core::mem::maybe_uninit::MaybeUninit<u8>>
+	assume
+	symbolic<core::mem::maybe_uninit::MaybeUninit<u8>>
+	symbolic_size<core::mem::maybe_uninit::MaybeUninit<u8>>
+	symbolic<core::mem::maybe_uninit::MaybeUninit<u8>>
+	symbolic_size<core::mem::maybe_uninit::MaybeUninit<u8>>
+	symbolic<core::mem::maybe_uninit::MaybeUninit<u8>>
+	symbolic_size<core::mem::maybe_uninit::MaybeUninit<u8>>
+	symbolic<core::mem::maybe_uninit::MaybeUninit<u8>>
+	symbolic_size<core::mem::maybe_uninit::MaybeUninit<u8>>
+	symbolic<core::mem::maybe_uninit::MaybeUninit<u8>>
+	symbolic_size<core::mem::maybe_uninit::MaybeUninit<u8>>
+	symbolic<core::mem::maybe_uninit::MaybeUninit<u8>>
+	symbolic_size<core::mem::maybe_uninit::MaybeUninit<u8>>
+	symbolic<core::mem::maybe_uninit::MaybeUninit<u8>>
+	symbolic_size<core::mem::maybe_uninit::MaybeUninit<u8>>
+	panic
+	panic_fmt
+Constraints:
+
+	[CONSTRAINT]: un_named = 0x1
+Named variables : 
+	
+Function arguments: 
+	
+Final state : 
+	Variables:
+		R8 :	 Solution: 0b00000000000000000000000000100001 (others possible)
+			 Expression: BitwuzlaExpr(R8)
+		R7 :	 Solution: 0b00000000000000000000000000100001 (others possible)
+			 Expression: BitwuzlaExpr(R7)
+		XPSR :	 Constant: 0b00000000000000000000000000000000
+		SP :	 Constant: 0b00100000000001000000000000000000
+		any_4 :	 Solution: 0b10100101 (others possible)
+			 Expression: BitwuzlaExpr(any_4)
+		any_7 :	 Solution: 0b00000110 (others possible)
+			 Expression: BitwuzlaExpr(any_7)
+		any_1 :	 Solution: 0b00110010 (others possible)
+			 Expression: BitwuzlaExpr(any_1)
+		R5 :	 Solution: 0b00000000000000000000000000100001 (others possible)
+			 Expression: BitwuzlaExpr(R5)
+		any_0 :	 Constant: 0b00000111
+		R0 :	 Constant: 0b00100000000000111111111111100110
+		any_2 :	 Solution: 0b01000110 (others possible)
+			 Expression: BitwuzlaExpr(any_2)
+		R1 :	 Constant: 0b00000000000000000000000000000001
+		FPSCR :	 Solution: 0b00000000100000000000000000000011 (others possible)
+			 Expression: BitwuzlaExpr(FPSCR)
+		LR :	 Constant: 0b11111111111111111111111111111110
+		any_5 :	 Solution: 0b10000010 (others possible)
+			 Expression: BitwuzlaExpr(any_5)
+		R6 :	 Solution: 0b00000000000000000000000000100001 (others possible)
+			 Expression: BitwuzlaExpr(R6)
+		any_3 :	 Solution: 0b10010101 (others possible)
+			 Expression: BitwuzlaExpr(any_3)
+		R2 :	 Solution: 0b00000000000000000000000000110111 (others possible)
+			 Expression: Large symbolic expression
+		any_6 :	 Solution: 0b10111010 (others possible)
+			 Expression: BitwuzlaExpr(any_6)
+		R4 :	 Solution: 0b00000000000000000000000000100001 (others possible)
+			 Expression: BitwuzlaExpr(R4)
+	FP Variables:
+	Register file:
+		R1 :	 Constant: 0b00100000000000111111111111011000
+		R6 :	 Constant: 0b00100000000000111111111111011000
+		LR :	 Constant: 0b00000000000000000000001111000111
+		XPSR :	 Constant: 0b10000000000000000000000000000000
+		R4 :	 Constant: 0b00000000000000000000000000000010
+		R0 :	 Solution: 0b10001000100000000000000000000000 (others possible)
+			 Expression: Large symbolic expression
+		SP :	 Constant: 0b00100000000000111111111111010000
+		R2 :	 Solution: 0b00000000000000000000000010011101 (others possible)
+			 Expression: Large symbolic expression
+		FPSCR :	 Solution: 0b00000000110000000000000000000011 (others possible)
+			 Expression: Large symbolic expression
+		R5 :	 Solution: 0b00000000000000000000000110010000 (others possible)
+			 Expression: Large symbolic expression
+		R7 :	 Constant: 0b00100000000000111111111111010000
+		R8 :	 Constant: 0b00000000000000000000000000000111
+	Flags:
+
+Rounding mode : Ties toward zero
+
+
+Execution took : 349
+Result: Failure panic
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ PATH 24 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+Logs:
+	<device_test_sum ()> -> [WARN]: PC: 0x2be: Forking paths due to conditional branch
+	<device_test_sum ()> -> [WARN]: PC : 0x2d4 -> in file /home/floris/.rustup/toolchains/stable-x86_64-unknown-linux-gnu/lib/rustlib/src/rust/library/core/src/slice/iter/macros.rs on line 180: Forking paths due to conditional branch
+	<device_test_sum ()> -> [WARN]: PC : 0x2ea -> in file /home/floris/.rustup/toolchains/stable-x86_64-unknown-linux-gnu/lib/rustlib/src/rust/library/core/src/slice/iter/macros.rs on line 180: Forking paths due to conditional branch
+	<device_test_sum ()> -> [WARN]: PC : 0x300 -> in file /home/floris/.rustup/toolchains/stable-x86_64-unknown-linux-gnu/lib/rustlib/src/rust/library/core/src/slice/iter/macros.rs on line 180: Forking paths due to conditional branch
+	<device_test_sum ()> -> [WARN]: PC : 0x316 -> in file /home/floris/.rustup/toolchains/stable-x86_64-unknown-linux-gnu/lib/rustlib/src/rust/library/core/src/slice/iter/macros.rs on line 180: Forking paths due to conditional branch
+	<device_test_sum ()> -> [WARN]: PC : 0x32c -> in file /home/floris/.rustup/toolchains/stable-x86_64-unknown-linux-gnu/lib/rustlib/src/rust/library/core/src/slice/iter/macros.rs on line 180: Forking paths due to conditional branch
+	<device_test_sum ()> -> [WARN]: PC : 0x342 -> in file /home/floris/.rustup/toolchains/stable-x86_64-unknown-linux-gnu/lib/rustlib/src/rust/library/core/src/slice/iter/macros.rs on line 180: Forking paths due to conditional branch
+	<device_test_sum ()> -> [WARN]: PC: 0x37e: Forking paths due to conditional branch
+	<device_test_sum ()> -> [WARN]: PC: 0x37e: Forking paths due to conditional branch
+Visited:
+	device_test_sum
+	symbolic<core::mem::maybe_uninit::MaybeUninit<u8>>
+	symbolic_size<core::mem::maybe_uninit::MaybeUninit<u8>>
+	assume
+	symbolic<core::mem::maybe_uninit::MaybeUninit<u8>>
+	symbolic_size<core::mem::maybe_uninit::MaybeUninit<u8>>
+	symbolic<core::mem::maybe_uninit::MaybeUninit<u8>>
+	symbolic_size<core::mem::maybe_uninit::MaybeUninit<u8>>
+	symbolic<core::mem::maybe_uninit::MaybeUninit<u8>>
+	symbolic_size<core::mem::maybe_uninit::MaybeUninit<u8>>
+	symbolic<core::mem::maybe_uninit::MaybeUninit<u8>>
+	symbolic_size<core::mem::maybe_uninit::MaybeUninit<u8>>
+	symbolic<core::mem::maybe_uninit::MaybeUninit<u8>>
+	symbolic_size<core::mem::maybe_uninit::MaybeUninit<u8>>
+	symbolic<core::mem::maybe_uninit::MaybeUninit<u8>>
+	symbolic_size<core::mem::maybe_uninit::MaybeUninit<u8>>
+	symbolic<core::mem::maybe_uninit::MaybeUninit<u8>>
+	symbolic_size<core::mem::maybe_uninit::MaybeUninit<u8>>
+	panic
+	panic_fmt
+Constraints:
+
+	[CONSTRAINT]: un_named = 0x1
+Named variables : 
+	
+Function arguments: 
+	
+Final state : 
+	Variables:
+		R8 :	 Solution: 0b00000000000000000000000001100000 (others possible)
+			 Expression: BitwuzlaExpr(R8)
+		R7 :	 Solution: 0b00000000000000000000000001100000 (others possible)
+			 Expression: BitwuzlaExpr(R7)
+		XPSR :	 Constant: 0b00000000000000000000000000000000
+		SP :	 Constant: 0b00100000000001000000000000000000
+		any_4 :	 Solution: 0b11101100 (others possible)
+			 Expression: BitwuzlaExpr(any_4)
+		any_7 :	 Solution: 0b00000101 (others possible)
+			 Expression: BitwuzlaExpr(any_7)
+		any_1 :	 Solution: 0b00100000 (others possible)
+			 Expression: BitwuzlaExpr(any_1)
+		R5 :	 Solution: 0b00000000000000000000000001100000 (others possible)
+			 Expression: BitwuzlaExpr(R5)
+		any_0 :	 Constant: 0b00000111
+		R0 :	 Constant: 0b00100000000000111111111111100110
+		any_2 :	 Solution: 0b01010000 (others possible)
+			 Expression: BitwuzlaExpr(any_2)
+		R1 :	 Constant: 0b00000000000000000000000000000001
+		FPSCR :	 Solution: 0b00000000100000000000000000000011 (others possible)
+			 Expression: BitwuzlaExpr(FPSCR)
+		LR :	 Constant: 0b11111111111111111111111111111110
+		any_5 :	 Solution: 0b10000001 (others possible)
+			 Expression: BitwuzlaExpr(any_5)
+		R6 :	 Solution: 0b00000000000000000000000001100000 (others possible)
+			 Expression: BitwuzlaExpr(R6)
+		any_3 :	 Solution: 0b01010011 (others possible)
+			 Expression: BitwuzlaExpr(any_3)
+		R2 :	 Solution: 0b00000000000000000000000000100101 (others possible)
+			 Expression: Large symbolic expression
+		any_6 :	 Solution: 0b10111001 (others possible)
+			 Expression: BitwuzlaExpr(any_6)
+		R4 :	 Solution: 0b00000000000000000000000001100000 (others possible)
+			 Expression: BitwuzlaExpr(R4)
+	FP Variables:
+	Register file:
+		R1 :	 Constant: 0b00100000000000111111111111011000
+		R6 :	 Constant: 0b00100000000000111111111111011000
+		LR :	 Constant: 0b00000000000000000000001111000111
+		XPSR :	 Constant: 0b10000000000000000000000000000000
+		R4 :	 Constant: 0b00000000000000000000000000000011
+		R0 :	 Solution: 0b11011011100000000000000000000000 (others possible)
+			 Expression: Large symbolic expression
+		SP :	 Constant: 0b00100000000000111111111111010000
+		R2 :	 Solution: 0b00000000000000000000000011001110 (others possible)
+			 Expression: Large symbolic expression
+		FPSCR :	 Solution: 0b00000000110000000000000000000011 (others possible)
+			 Expression: Large symbolic expression
+		R5 :	 Solution: 0b00000000000000000000000100110110 (others possible)
+			 Expression: Large symbolic expression
+		R7 :	 Constant: 0b00100000000000111111111111010000
+		R8 :	 Constant: 0b00000000000000000000000000000111
+	Flags:
+
+Rounding mode : Ties toward zero
+
+
+Execution took : 380
+Result: Failure panic
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ PATH 25 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+Logs:
+	<device_test_sum ()> -> [WARN]: PC: 0x2be: Forking paths due to conditional branch
+	<device_test_sum ()> -> [WARN]: PC : 0x2d4 -> in file /home/floris/.rustup/toolchains/stable-x86_64-unknown-linux-gnu/lib/rustlib/src/rust/library/core/src/slice/iter/macros.rs on line 180: Forking paths due to conditional branch
+	<device_test_sum ()> -> [WARN]: PC : 0x2ea -> in file /home/floris/.rustup/toolchains/stable-x86_64-unknown-linux-gnu/lib/rustlib/src/rust/library/core/src/slice/iter/macros.rs on line 180: Forking paths due to conditional branch
+	<device_test_sum ()> -> [WARN]: PC : 0x300 -> in file /home/floris/.rustup/toolchains/stable-x86_64-unknown-linux-gnu/lib/rustlib/src/rust/library/core/src/slice/iter/macros.rs on line 180: Forking paths due to conditional branch
+	<device_test_sum ()> -> [WARN]: PC : 0x316 -> in file /home/floris/.rustup/toolchains/stable-x86_64-unknown-linux-gnu/lib/rustlib/src/rust/library/core/src/slice/iter/macros.rs on line 180: Forking paths due to conditional branch
+	<device_test_sum ()> -> [WARN]: PC : 0x32c -> in file /home/floris/.rustup/toolchains/stable-x86_64-unknown-linux-gnu/lib/rustlib/src/rust/library/core/src/slice/iter/macros.rs on line 180: Forking paths due to conditional branch
+	<device_test_sum ()> -> [WARN]: PC : 0x342 -> in file /home/floris/.rustup/toolchains/stable-x86_64-unknown-linux-gnu/lib/rustlib/src/rust/library/core/src/slice/iter/macros.rs on line 180: Forking paths due to conditional branch
+	<device_test_sum ()> -> [WARN]: PC: 0x37e: Forking paths due to conditional branch
+	<device_test_sum ()> -> [WARN]: PC: 0x37e: Forking paths due to conditional branch
+	<device_test_sum ()> -> [WARN]: PC: 0x37e: Forking paths due to conditional branch
+Visited:
+	device_test_sum
+	symbolic<core::mem::maybe_uninit::MaybeUninit<u8>>
+	symbolic_size<core::mem::maybe_uninit::MaybeUninit<u8>>
+	assume
+	symbolic<core::mem::maybe_uninit::MaybeUninit<u8>>
+	symbolic_size<core::mem::maybe_uninit::MaybeUninit<u8>>
+	symbolic<core::mem::maybe_uninit::MaybeUninit<u8>>
+	symbolic_size<core::mem::maybe_uninit::MaybeUninit<u8>>
+	symbolic<core::mem::maybe_uninit::MaybeUninit<u8>>
+	symbolic_size<core::mem::maybe_uninit::MaybeUninit<u8>>
+	symbolic<core::mem::maybe_uninit::MaybeUninit<u8>>
+	symbolic_size<core::mem::maybe_uninit::MaybeUninit<u8>>
+	symbolic<core::mem::maybe_uninit::MaybeUninit<u8>>
+	symbolic_size<core::mem::maybe_uninit::MaybeUninit<u8>>
+	symbolic<core::mem::maybe_uninit::MaybeUninit<u8>>
+	symbolic_size<core::mem::maybe_uninit::MaybeUninit<u8>>
+	symbolic<core::mem::maybe_uninit::MaybeUninit<u8>>
+	symbolic_size<core::mem::maybe_uninit::MaybeUninit<u8>>
+	panic
+	panic_fmt
+Constraints:
+
+	[CONSTRAINT]: un_named = 0x1
+Named variables : 
+	
+Function arguments: 
+	
+Final state : 
+	Variables:
+		R8 :	 Solution: 0b00000000000000000000000001100011 (others possible)
+			 Expression: BitwuzlaExpr(R8)
+		R7 :	 Solution: 0b00000000000000000000000001100011 (others possible)
+			 Expression: BitwuzlaExpr(R7)
+		XPSR :	 Constant: 0b00000000000000000000000000000000
+		SP :	 Constant: 0b00100000000001000000000000000000
+		any_4 :	 Solution: 0b01001101 (others possible)
+			 Expression: BitwuzlaExpr(any_4)
+		any_7 :	 Solution: 0b00001100 (others possible)
+			 Expression: BitwuzlaExpr(any_7)
+		any_1 :	 Solution: 0b00000101 (others possible)
+			 Expression: BitwuzlaExpr(any_1)
+		R5 :	 Solution: 0b00000000000000000000000001100011 (others possible)
+			 Expression: BitwuzlaExpr(R5)
+		any_0 :	 Constant: 0b00000111
+		R0 :	 Constant: 0b00100000000000111111111111100110
+		any_2 :	 Solution: 0b00010001 (others possible)
+			 Expression: BitwuzlaExpr(any_2)
+		R1 :	 Constant: 0b00000000000000000000000000000001
+		FPSCR :	 Solution: 0b00000000100000000000000000000011 (others possible)
+			 Expression: BitwuzlaExpr(FPSCR)
+		LR :	 Constant: 0b11111111111111111111111111111110
+		any_5 :	 Solution: 0b11000010 (others possible)
+			 Expression: BitwuzlaExpr(any_5)
+		R6 :	 Solution: 0b00000000000000000000000001100011 (others possible)
+			 Expression: BitwuzlaExpr(R6)
+		any_3 :	 Solution: 0b01010110 (others possible)
+			 Expression: BitwuzlaExpr(any_3)
+		R2 :	 Solution: 0b00000000000000000000000010000100 (others possible)
+			 Expression: Large symbolic expression
+		any_6 :	 Solution: 0b10111100 (others possible)
+			 Expression: BitwuzlaExpr(any_6)
+		R4 :	 Solution: 0b00000000000000000000000001100011 (others possible)
+			 Expression: BitwuzlaExpr(R4)
+	FP Variables:
+	Register file:
+		R1 :	 Constant: 0b00100000000000111111111111011000
+		R6 :	 Constant: 0b00100000000000111111111111011000
+		LR :	 Constant: 0b00000000000000000000001111000111
+		XPSR :	 Constant: 0b10000000000000000000000000000000
+		R4 :	 Constant: 0b00000000000000000000000000000100
+		R0 :	 Solution: 0b11011100100000000000000000000000 (others possible)
+			 Expression: Large symbolic expression
+		SP :	 Constant: 0b00100000000000111111111111010000
+		R2 :	 Solution: 0b00000000000000000000000010111111 (others possible)
+			 Expression: Large symbolic expression
+		FPSCR :	 Solution: 0b00000000110000000000000000000011 (others possible)
+			 Expression: Large symbolic expression
+		R5 :	 Solution: 0b00000000000000000000000110111010 (others possible)
+			 Expression: Large symbolic expression
+		R7 :	 Constant: 0b00100000000000111111111111010000
+		R8 :	 Constant: 0b00000000000000000000000000000111
+	Flags:
+
+Rounding mode : Ties toward zero
+
+
+Execution took : 411
+Result: Failure panic
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ PATH 26 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+Logs:
+	<device_test_sum ()> -> [WARN]: PC: 0x2be: Forking paths due to conditional branch
+	<device_test_sum ()> -> [WARN]: PC : 0x2d4 -> in file /home/floris/.rustup/toolchains/stable-x86_64-unknown-linux-gnu/lib/rustlib/src/rust/library/core/src/slice/iter/macros.rs on line 180: Forking paths due to conditional branch
+	<device_test_sum ()> -> [WARN]: PC : 0x2ea -> in file /home/floris/.rustup/toolchains/stable-x86_64-unknown-linux-gnu/lib/rustlib/src/rust/library/core/src/slice/iter/macros.rs on line 180: Forking paths due to conditional branch
+	<device_test_sum ()> -> [WARN]: PC : 0x300 -> in file /home/floris/.rustup/toolchains/stable-x86_64-unknown-linux-gnu/lib/rustlib/src/rust/library/core/src/slice/iter/macros.rs on line 180: Forking paths due to conditional branch
+	<device_test_sum ()> -> [WARN]: PC : 0x316 -> in file /home/floris/.rustup/toolchains/stable-x86_64-unknown-linux-gnu/lib/rustlib/src/rust/library/core/src/slice/iter/macros.rs on line 180: Forking paths due to conditional branch
+	<device_test_sum ()> -> [WARN]: PC : 0x32c -> in file /home/floris/.rustup/toolchains/stable-x86_64-unknown-linux-gnu/lib/rustlib/src/rust/library/core/src/slice/iter/macros.rs on line 180: Forking paths due to conditional branch
+	<device_test_sum ()> -> [WARN]: PC : 0x342 -> in file /home/floris/.rustup/toolchains/stable-x86_64-unknown-linux-gnu/lib/rustlib/src/rust/library/core/src/slice/iter/macros.rs on line 180: Forking paths due to conditional branch
+	<device_test_sum ()> -> [WARN]: PC: 0x37e: Forking paths due to conditional branch
+	<device_test_sum ()> -> [WARN]: PC: 0x37e: Forking paths due to conditional branch
+	<device_test_sum ()> -> [WARN]: PC: 0x37e: Forking paths due to conditional branch
+	<device_test_sum ()> -> [WARN]: PC: 0x37e: Forking paths due to conditional branch
+Visited:
+	device_test_sum
+	symbolic<core::mem::maybe_uninit::MaybeUninit<u8>>
+	symbolic_size<core::mem::maybe_uninit::MaybeUninit<u8>>
+	assume
+	symbolic<core::mem::maybe_uninit::MaybeUninit<u8>>
+	symbolic_size<core::mem::maybe_uninit::MaybeUninit<u8>>
+	symbolic<core::mem::maybe_uninit::MaybeUninit<u8>>
+	symbolic_size<core::mem::maybe_uninit::MaybeUninit<u8>>
+	symbolic<core::mem::maybe_uninit::MaybeUninit<u8>>
+	symbolic_size<core::mem::maybe_uninit::MaybeUninit<u8>>
+	symbolic<core::mem::maybe_uninit::MaybeUninit<u8>>
+	symbolic_size<core::mem::maybe_uninit::MaybeUninit<u8>>
+	symbolic<core::mem::maybe_uninit::MaybeUninit<u8>>
+	symbolic_size<core::mem::maybe_uninit::MaybeUninit<u8>>
+	symbolic<core::mem::maybe_uninit::MaybeUninit<u8>>
+	symbolic_size<core::mem::maybe_uninit::MaybeUninit<u8>>
+	symbolic<core::mem::maybe_uninit::MaybeUninit<u8>>
+	symbolic_size<core::mem::maybe_uninit::MaybeUninit<u8>>
+	panic
+	panic_fmt
+Constraints:
+
+	[CONSTRAINT]: un_named = 0x1
+Named variables : 
+	
+Function arguments: 
+	
+Final state : 
+	Variables:
+		R8 :	 Solution: 0b00000000000000000000000001100110 (others possible)
+			 Expression: BitwuzlaExpr(R8)
+		R7 :	 Solution: 0b00000000000000000000000001100110 (others possible)
+			 Expression: BitwuzlaExpr(R7)
+		XPSR :	 Constant: 0b00000000000000000000000000000000
+		SP :	 Constant: 0b00100000000001000000000000000000
+		any_4 :	 Solution: 0b10000101 (others possible)
+			 Expression: BitwuzlaExpr(any_4)
+		any_7 :	 Solution: 0b00001111 (others possible)
+			 Expression: BitwuzlaExpr(any_7)
+		any_1 :	 Solution: 0b10000101 (others possible)
+			 Expression: BitwuzlaExpr(any_1)
+		R5 :	 Solution: 0b00000000000000000000000001100110 (others possible)
+			 Expression: BitwuzlaExpr(R5)
+		any_0 :	 Constant: 0b00000111
+		R0 :	 Constant: 0b00100000000000111111111111100110
+		any_2 :	 Solution: 0b00110001 (others possible)
+			 Expression: BitwuzlaExpr(any_2)
+		R1 :	 Constant: 0b00000000000000000000000000000001
+		FPSCR :	 Solution: 0b00000000100000000000000000000011 (others possible)
+			 Expression: BitwuzlaExpr(FPSCR)
+		LR :	 Constant: 0b11111111111111111111111111111110
+		any_5 :	 Solution: 0b00011000 (others possible)
+			 Expression: BitwuzlaExpr(any_5)
+		R6 :	 Solution: 0b00000000000000000000000001100110 (others possible)
+			 Expression: BitwuzlaExpr(R6)
+		any_3 :	 Solution: 0b00000010 (others possible)
+			 Expression: BitwuzlaExpr(any_3)
+		R2 :	 Solution: 0b00000000000000000000000010000111 (others possible)
+			 Expression: Large symbolic expression
+		any_6 :	 Solution: 0b01010111 (others possible)
+			 Expression: BitwuzlaExpr(any_6)
+		R4 :	 Solution: 0b00000000000000000000000001100110 (others possible)
+			 Expression: BitwuzlaExpr(R4)
+	FP Variables:
+	Register file:
+		R1 :	 Constant: 0b00100000000000111111111111011000
+		R6 :	 Constant: 0b00100000000000111111111111011000
+		LR :	 Constant: 0b00000000000000000000001111000111
+		XPSR :	 Constant: 0b10000000000000000000000000000000
+		R4 :	 Constant: 0b00000000000000000000000000000101
+		R0 :	 Solution: 0b10100110100000000000000000000000 (others possible)
+			 Expression: Large symbolic expression
+		SP :	 Constant: 0b00100000000000111111111111010000
+		R2 :	 Solution: 0b00000000000000000000000001010010 (others possible)
+			 Expression: Large symbolic expression
+		FPSCR :	 Solution: 0b00000000110000000000000000000011 (others possible)
+			 Expression: Large symbolic expression
+		R5 :	 Solution: 0b00000000000000000000000101001000 (others possible)
+			 Expression: Large symbolic expression
+		R7 :	 Constant: 0b00100000000000111111111111010000
+		R8 :	 Constant: 0b00000000000000000000000000000111
+	Flags:
+
+Rounding mode : Ties toward zero
+
+
+Execution took : 442
+Result: Failure panic
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ PATH 27 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+Logs:
+	<device_test_sum ()> -> [WARN]: PC: 0x2be: Forking paths due to conditional branch
+	<device_test_sum ()> -> [WARN]: PC : 0x2d4 -> in file /home/floris/.rustup/toolchains/stable-x86_64-unknown-linux-gnu/lib/rustlib/src/rust/library/core/src/slice/iter/macros.rs on line 180: Forking paths due to conditional branch
+	<device_test_sum ()> -> [WARN]: PC : 0x2ea -> in file /home/floris/.rustup/toolchains/stable-x86_64-unknown-linux-gnu/lib/rustlib/src/rust/library/core/src/slice/iter/macros.rs on line 180: Forking paths due to conditional branch
+	<device_test_sum ()> -> [WARN]: PC : 0x300 -> in file /home/floris/.rustup/toolchains/stable-x86_64-unknown-linux-gnu/lib/rustlib/src/rust/library/core/src/slice/iter/macros.rs on line 180: Forking paths due to conditional branch
+	<device_test_sum ()> -> [WARN]: PC : 0x316 -> in file /home/floris/.rustup/toolchains/stable-x86_64-unknown-linux-gnu/lib/rustlib/src/rust/library/core/src/slice/iter/macros.rs on line 180: Forking paths due to conditional branch
+	<device_test_sum ()> -> [WARN]: PC : 0x32c -> in file /home/floris/.rustup/toolchains/stable-x86_64-unknown-linux-gnu/lib/rustlib/src/rust/library/core/src/slice/iter/macros.rs on line 180: Forking paths due to conditional branch
+	<device_test_sum ()> -> [WARN]: PC : 0x342 -> in file /home/floris/.rustup/toolchains/stable-x86_64-unknown-linux-gnu/lib/rustlib/src/rust/library/core/src/slice/iter/macros.rs on line 180: Forking paths due to conditional branch
+	<device_test_sum ()> -> [WARN]: PC: 0x37e: Forking paths due to conditional branch
+	<device_test_sum ()> -> [WARN]: PC: 0x37e: Forking paths due to conditional branch
+	<device_test_sum ()> -> [WARN]: PC: 0x37e: Forking paths due to conditional branch
+	<device_test_sum ()> -> [WARN]: PC: 0x37e: Forking paths due to conditional branch
+	<device_test_sum ()> -> [WARN]: PC: 0x37e: Forking paths due to conditional branch
+Visited:
+	device_test_sum
+	symbolic<core::mem::maybe_uninit::MaybeUninit<u8>>
+	symbolic_size<core::mem::maybe_uninit::MaybeUninit<u8>>
+	assume
+	symbolic<core::mem::maybe_uninit::MaybeUninit<u8>>
+	symbolic_size<core::mem::maybe_uninit::MaybeUninit<u8>>
+	symbolic<core::mem::maybe_uninit::MaybeUninit<u8>>
+	symbolic_size<core::mem::maybe_uninit::MaybeUninit<u8>>
+	symbolic<core::mem::maybe_uninit::MaybeUninit<u8>>
+	symbolic_size<core::mem::maybe_uninit::MaybeUninit<u8>>
+	symbolic<core::mem::maybe_uninit::MaybeUninit<u8>>
+	symbolic_size<core::mem::maybe_uninit::MaybeUninit<u8>>
+	symbolic<core::mem::maybe_uninit::MaybeUninit<u8>>
+	symbolic_size<core::mem::maybe_uninit::MaybeUninit<u8>>
+	symbolic<core::mem::maybe_uninit::MaybeUninit<u8>>
+	symbolic_size<core::mem::maybe_uninit::MaybeUninit<u8>>
+	symbolic<core::mem::maybe_uninit::MaybeUninit<u8>>
+	symbolic_size<core::mem::maybe_uninit::MaybeUninit<u8>>
+	panic
+	panic_fmt
+Constraints:
+
+	[CONSTRAINT]: un_named = 0x1
+Named variables : 
+	
+Function arguments: 
+	
+Final state : 
+	Variables:
+		R8 :	 Solution: 0b00000000000000000000000001100101 (others possible)
+			 Expression: BitwuzlaExpr(R8)
+		R7 :	 Solution: 0b00000000000000000000000001100101 (others possible)
+			 Expression: BitwuzlaExpr(R7)
+		XPSR :	 Constant: 0b00000000000000000000000000000000
+		SP :	 Constant: 0b00100000000001000000000000000000
+		any_4 :	 Solution: 0b10000101 (others possible)
+			 Expression: BitwuzlaExpr(any_4)
+		any_7 :	 Solution: 0b11001000 (others possible)
+			 Expression: BitwuzlaExpr(any_7)
+		any_1 :	 Solution: 0b00000111 (others possible)
+			 Expression: BitwuzlaExpr(any_1)
+		R5 :	 Solution: 0b00000000000000000000000001100101 (others possible)
+			 Expression: BitwuzlaExpr(R5)
+		any_0 :	 Constant: 0b00000111
+		R0 :	 Constant: 0b00100000000000111111111111100110
+		any_2 :	 Solution: 0b00010111 (others possible)
+			 Expression: BitwuzlaExpr(any_2)
+		R1 :	 Constant: 0b00000000000000000000000000000001
+		FPSCR :	 Solution: 0b00000000100000000000000000000011 (others possible)
+			 Expression: BitwuzlaExpr(FPSCR)
+		LR :	 Constant: 0b11111111111111111111111111111110
+		any_5 :	 Solution: 0b00000101 (others possible)
+			 Expression: BitwuzlaExpr(any_5)
+		R6 :	 Solution: 0b00000000000000000000000001100101 (others possible)
+			 Expression: BitwuzlaExpr(R6)
+		any_3 :	 Solution: 0b00000001 (others possible)
+			 Expression: BitwuzlaExpr(any_3)
+		R2 :	 Solution: 0b00000000000000000000000000000001 (others possible)
+			 Expression: Large symbolic expression
+		any_6 :	 Solution: 0b01010010 (others possible)
+			 Expression: BitwuzlaExpr(any_6)
+		R4 :	 Solution: 0b00000000000000000000000001100101 (others possible)
+			 Expression: BitwuzlaExpr(R4)
+	FP Variables:
+	Register file:
+		R1 :	 Constant: 0b00100000000000111111111111011000
+		R6 :	 Constant: 0b00100000000000111111111111011000
+		LR :	 Constant: 0b00000000000000000000001111000111
+		XPSR :	 Constant: 0b10000000000000000000000000000000
+		R4 :	 Constant: 0b00000000000000000000000000000110
+		R0 :	 Solution: 0b11011001000000000000000000000000 (others possible)
+			 Expression: Large symbolic expression
+		SP :	 Constant: 0b00100000000000111111111111010000
+		R2 :	 Solution: 0b00000000000000000000000011001100 (others possible)
+			 Expression: Large symbolic expression
+		FPSCR :	 Solution: 0b00000000110000000000000000000011 (others possible)
+			 Expression: Large symbolic expression
+		R5 :	 Solution: 0b00000000000000000000000110101111 (others possible)
+			 Expression: Large symbolic expression
+		R7 :	 Constant: 0b00100000000000111111111111010000
+		R8 :	 Constant: 0b00000000000000000000000000000111
+	Flags:
+
+Rounding mode : Ties toward zero
+
+
+Execution took : 473
+Result: Failure panic
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ PATH 28 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+Logs:
+	<device_test_sum ()> -> [WARN]: PC: 0x2be: Forking paths due to conditional branch
+	<device_test_sum ()> -> [WARN]: PC : 0x2d4 -> in file /home/floris/.rustup/toolchains/stable-x86_64-unknown-linux-gnu/lib/rustlib/src/rust/library/core/src/slice/iter/macros.rs on line 180: Forking paths due to conditional branch
+	<device_test_sum ()> -> [WARN]: PC : 0x2ea -> in file /home/floris/.rustup/toolchains/stable-x86_64-unknown-linux-gnu/lib/rustlib/src/rust/library/core/src/slice/iter/macros.rs on line 180: Forking paths due to conditional branch
+	<device_test_sum ()> -> [WARN]: PC : 0x300 -> in file /home/floris/.rustup/toolchains/stable-x86_64-unknown-linux-gnu/lib/rustlib/src/rust/library/core/src/slice/iter/macros.rs on line 180: Forking paths due to conditional branch
+	<device_test_sum ()> -> [WARN]: PC : 0x316 -> in file /home/floris/.rustup/toolchains/stable-x86_64-unknown-linux-gnu/lib/rustlib/src/rust/library/core/src/slice/iter/macros.rs on line 180: Forking paths due to conditional branch
+	<device_test_sum ()> -> [WARN]: PC : 0x32c -> in file /home/floris/.rustup/toolchains/stable-x86_64-unknown-linux-gnu/lib/rustlib/src/rust/library/core/src/slice/iter/macros.rs on line 180: Forking paths due to conditional branch
+	<device_test_sum ()> -> [WARN]: PC : 0x342 -> in file /home/floris/.rustup/toolchains/stable-x86_64-unknown-linux-gnu/lib/rustlib/src/rust/library/core/src/slice/iter/macros.rs on line 180: Forking paths due to conditional branch
+	<device_test_sum ()> -> [WARN]: PC: 0x37e: Forking paths due to conditional branch
+	<device_test_sum ()> -> [WARN]: PC: 0x37e: Forking paths due to conditional branch
+	<device_test_sum ()> -> [WARN]: PC: 0x37e: Forking paths due to conditional branch
+	<device_test_sum ()> -> [WARN]: PC: 0x37e: Forking paths due to conditional branch
+	<device_test_sum ()> -> [WARN]: PC: 0x37e: Forking paths due to conditional branch
+	<device_test_sum ()> -> [WARN]: PC: 0x37e: Forking paths due to conditional branch
+Visited:
+	device_test_sum
+	symbolic<core::mem::maybe_uninit::MaybeUninit<u8>>
+	symbolic_size<core::mem::maybe_uninit::MaybeUninit<u8>>
+	assume
+	symbolic<core::mem::maybe_uninit::MaybeUninit<u8>>
+	symbolic_size<core::mem::maybe_uninit::MaybeUninit<u8>>
+	symbolic<core::mem::maybe_uninit::MaybeUninit<u8>>
+	symbolic_size<core::mem::maybe_uninit::MaybeUninit<u8>>
+	symbolic<core::mem::maybe_uninit::MaybeUninit<u8>>
+	symbolic_size<core::mem::maybe_uninit::MaybeUninit<u8>>
+	symbolic<core::mem::maybe_uninit::MaybeUninit<u8>>
+	symbolic_size<core::mem::maybe_uninit::MaybeUninit<u8>>
+	symbolic<core::mem::maybe_uninit::MaybeUninit<u8>>
+	symbolic_size<core::mem::maybe_uninit::MaybeUninit<u8>>
+	symbolic<core::mem::maybe_uninit::MaybeUninit<u8>>
+	symbolic_size<core::mem::maybe_uninit::MaybeUninit<u8>>
+	symbolic<core::mem::maybe_uninit::MaybeUninit<u8>>
+	symbolic_size<core::mem::maybe_uninit::MaybeUninit<u8>>
+Constraints:
+
+	[CONSTRAINT]: un_named = 0x1
+Named variables : 
+	
+Function arguments: 
+	
+Final state : 
+	Variables:
+		R8 :	 Solution: 0b00000000000000000000000001101100 (others possible)
+			 Expression: BitwuzlaExpr(R8)
+		R7 :	 Solution: 0b00000000000000000000000001101100 (others possible)
+			 Expression: BitwuzlaExpr(R7)
+		XPSR :	 Constant: 0b00000000000000000000000000000000
+		SP :	 Constant: 0b00100000000001000000000000000000
+		any_4 :	 Solution: 0b00100101 (others possible)
+			 Expression: BitwuzlaExpr(any_4)
+		any_7 :	 Solution: 0b00101101 (others possible)
+			 Expression: BitwuzlaExpr(any_7)
+		any_1 :	 Solution: 0b00000001 (others possible)
+			 Expression: BitwuzlaExpr(any_1)
+		R5 :	 Solution: 0b00000000000000000000000001101100 (others possible)
+			 Expression: BitwuzlaExpr(R5)
+		any_0 :	 Constant: 0b00000111
+		R0 :	 Constant: 0b00100000000000111111111111100110
+		any_2 :	 Solution: 0b00000110 (others possible)
+			 Expression: BitwuzlaExpr(any_2)
+		R1 :	 Constant: 0b00000000000000000000000000000001
+		FPSCR :	 Solution: 0b00000000100000000000000000000011 (others possible)
+			 Expression: BitwuzlaExpr(FPSCR)
+		LR :	 Constant: 0b11111111111111111111111111111110
+		any_5 :	 Solution: 0b00010110 (others possible)
+			 Expression: BitwuzlaExpr(any_5)
+		R6 :	 Solution: 0b00000000000000000000000001101100 (others possible)
+			 Expression: BitwuzlaExpr(R6)
+		any_3 :	 Solution: 0b00000001 (others possible)
+			 Expression: BitwuzlaExpr(any_3)
+		R2 :	 Solution: 0b00000000000000000000000000000000 (others possible)
+			 Expression: Large symbolic expression
+		any_6 :	 Solution: 0b10001111 (others possible)
+			 Expression: BitwuzlaExpr(any_6)
+		R4 :	 Solution: 0b00000000000000000000000001101100 (others possible)
+			 Expression: BitwuzlaExpr(R4)
+	FP Variables:
+	Register file:
+		R1 :	 Constant: 0b00100000000000111111111111011000
+		R6 :	 Solution: 0b00000000000000000000000001101111 (others possible)
+			 Expression: Large symbolic expression
+		LR :	 Constant: 0b00000000000000000000001101110111
+		XPSR :	 Constant: 0b01100000000000000000000000000000
+		R4 :	 Solution: 0b00000000000000000000000001101111 (others possible)
+			 Expression: Large symbolic expression
+		R0 :	 Solution: 0b00000000000000000000000011111011 (others possible)
+			 Expression: Large symbolic expression
+		SP :	 Constant: 0b00100000000001000000000000000000
+		R2 :	 Solution: 0b00000000000000000000000000110011 (others possible)
+			 Expression: Large symbolic expression
+		FPSCR :	 Solution: 0b00000000110000000000000000000011 (others possible)
+			 Expression: Large symbolic expression
+		R5 :	 Solution: 0b00000000000000000000000001101111 (others possible)
+			 Expression: Large symbolic expression
+		R7 :	 Solution: 0b00000000000000000000000001101111 (others possible)
+			 Expression: Large symbolic expression
+		R8 :	 Solution: 0b00000000000000000000000001101111 (others possible)
+			 Expression: Large symbolic expression
+	Flags:
+
+Rounding mode : Ties toward zero
+
+
+Execution took : 473
+Result: Success
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ PATH 29 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+Logs:
+	<device_test_sum ()> -> [WARN]: PC: 0x2be: Forking paths due to conditional branch
+	<device_test_sum ()> -> [WARN]: PC : 0x2d4 -> in file /home/floris/.rustup/toolchains/stable-x86_64-unknown-linux-gnu/lib/rustlib/src/rust/library/core/src/slice/iter/macros.rs on line 180: Forking paths due to conditional branch
+	<device_test_sum ()> -> [WARN]: PC : 0x2ea -> in file /home/floris/.rustup/toolchains/stable-x86_64-unknown-linux-gnu/lib/rustlib/src/rust/library/core/src/slice/iter/macros.rs on line 180: Forking paths due to conditional branch
+	<device_test_sum ()> -> [WARN]: PC : 0x300 -> in file /home/floris/.rustup/toolchains/stable-x86_64-unknown-linux-gnu/lib/rustlib/src/rust/library/core/src/slice/iter/macros.rs on line 180: Forking paths due to conditional branch
+	<device_test_sum ()> -> [WARN]: PC : 0x316 -> in file /home/floris/.rustup/toolchains/stable-x86_64-unknown-linux-gnu/lib/rustlib/src/rust/library/core/src/slice/iter/macros.rs on line 180: Forking paths due to conditional branch
+	<device_test_sum ()> -> [WARN]: PC : 0x32c -> in file /home/floris/.rustup/toolchains/stable-x86_64-unknown-linux-gnu/lib/rustlib/src/rust/library/core/src/slice/iter/macros.rs on line 180: Forking paths due to conditional branch
+	<device_test_sum ()> -> [WARN]: PC : 0x342 -> in file /home/floris/.rustup/toolchains/stable-x86_64-unknown-linux-gnu/lib/rustlib/src/rust/library/core/src/slice/iter/macros.rs on line 180: Forking paths due to conditional branch
+	<device_test_sum ()> -> [WARN]: PC : 0x358 -> in file /home/floris/.rustup/toolchains/stable-x86_64-unknown-linux-gnu/lib/rustlib/src/rust/library/core/src/slice/iter/macros.rs on line 180: Forking paths due to conditional branch
+Visited:
+	device_test_sum
+	symbolic<core::mem::maybe_uninit::MaybeUninit<u8>>
+	symbolic_size<core::mem::maybe_uninit::MaybeUninit<u8>>
+	assume
+	symbolic<core::mem::maybe_uninit::MaybeUninit<u8>>
+	symbolic_size<core::mem::maybe_uninit::MaybeUninit<u8>>
+	symbolic<core::mem::maybe_uninit::MaybeUninit<u8>>
+	symbolic_size<core::mem::maybe_uninit::MaybeUninit<u8>>
+	symbolic<core::mem::maybe_uninit::MaybeUninit<u8>>
+	symbolic_size<core::mem::maybe_uninit::MaybeUninit<u8>>
+	symbolic<core::mem::maybe_uninit::MaybeUninit<u8>>
+	symbolic_size<core::mem::maybe_uninit::MaybeUninit<u8>>
+	symbolic<core::mem::maybe_uninit::MaybeUninit<u8>>
+	symbolic_size<core::mem::maybe_uninit::MaybeUninit<u8>>
+	symbolic<core::mem::maybe_uninit::MaybeUninit<u8>>
+	symbolic_size<core::mem::maybe_uninit::MaybeUninit<u8>>
+	symbolic<core::mem::maybe_uninit::MaybeUninit<u8>>
+	symbolic_size<core::mem::maybe_uninit::MaybeUninit<u8>>
+	symbolic<core::mem::maybe_uninit::MaybeUninit<u8>>
+	symbolic_size<core::mem::maybe_uninit::MaybeUninit<u8>>
+	panic
+	panic_fmt
+Constraints:
+
+	[CONSTRAINT]: un_named = 0x1
+Named variables : 
+	
+Function arguments: 
+	
+Final state : 
+	Variables:
+		R8 :	 Solution: 0b00000000000000000000000001101010 (others possible)
+			 Expression: BitwuzlaExpr(R8)
+		R7 :	 Solution: 0b00000000000000000000000001101010 (others possible)
+			 Expression: BitwuzlaExpr(R7)
+		XPSR :	 Constant: 0b00000000000000000000000000000000
+		SP :	 Constant: 0b00100000000001000000000000000000
+		any_4 :	 Solution: 0b00001101 (others possible)
+			 Expression: BitwuzlaExpr(any_4)
+		any_7 :	 Solution: 0b00110000 (others possible)
+			 Expression: BitwuzlaExpr(any_7)
+		any_1 :	 Solution: 0b11010001 (others possible)
+			 Expression: BitwuzlaExpr(any_1)
+		R5 :	 Solution: 0b00000000000000000000000001101010 (others possible)
+			 Expression: BitwuzlaExpr(R5)
+		any_0 :	 Constant: 0b00001000
+		R0 :	 Constant: 0b00100000000000111111111111100110
+		any_8 :	 Solution: 0b00000011 (others possible)
+			 Expression: BitwuzlaExpr(any_8)
+		any_2 :	 Solution: 0b01000001 (others possible)
+			 Expression: BitwuzlaExpr(any_2)
+		R1 :	 Constant: 0b00000000000000000000000000000001
+		FPSCR :	 Solution: 0b00000000100000000000000000000011 (others possible)
+			 Expression: BitwuzlaExpr(FPSCR)
+		LR :	 Constant: 0b11111111111111111111111111111110
+		any_5 :	 Solution: 0b10010110 (others possible)
+			 Expression: BitwuzlaExpr(any_5)
+		R6 :	 Solution: 0b00000000000000000000000001101010 (others possible)
+			 Expression: BitwuzlaExpr(R6)
+		any_3 :	 Solution: 0b10001001 (others possible)
+			 Expression: BitwuzlaExpr(any_3)
+		R2 :	 Solution: 0b00000000000000000000000011100001 (others possible)
+			 Expression: Large symbolic expression
+		any_6 :	 Solution: 0b10001101 (others possible)
+			 Expression: BitwuzlaExpr(any_6)
+		R4 :	 Solution: 0b00000000000000000000000001101010 (others possible)
+			 Expression: BitwuzlaExpr(R4)
+	FP Variables:
+	Register file:
+		R1 :	 Constant: 0b00100000000000111111111111011000
+		R6 :	 Constant: 0b00100000000000111111111111011000
+		LR :	 Constant: 0b00000000000000000000001111000111
+		XPSR :	 Constant: 0b10000000000000000000000000000000
+		R4 :	 Constant: 0b00000000000000000000000000000001
+		R0 :	 Solution: 0b10010000100000000000000000000000 (others possible)
+			 Expression: Large symbolic expression
+		SP :	 Constant: 0b00100000000000111111111111010000
+		R2 :	 Solution: 0b00000000000000000000000000111101 (others possible)
+			 Expression: Large symbolic expression
+		FPSCR :	 Solution: 0b00000000110000000000000000000011 (others possible)
+			 Expression: Large symbolic expression
+		R5 :	 Solution: 0b00000000000000000000000100100010 (others possible)
+			 Expression: Large symbolic expression
+		R7 :	 Constant: 0b00100000000000111111111111010000
+		R8 :	 Constant: 0b00000000000000000000000000001000
+	Flags:
+
+Rounding mode : Ties toward zero
+
+
+Execution took : 338
+Result: Failure panic
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ PATH 30 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+Logs:
+	<device_test_sum ()> -> [WARN]: PC: 0x2be: Forking paths due to conditional branch
+	<device_test_sum ()> -> [WARN]: PC : 0x2d4 -> in file /home/floris/.rustup/toolchains/stable-x86_64-unknown-linux-gnu/lib/rustlib/src/rust/library/core/src/slice/iter/macros.rs on line 180: Forking paths due to conditional branch
+	<device_test_sum ()> -> [WARN]: PC : 0x2ea -> in file /home/floris/.rustup/toolchains/stable-x86_64-unknown-linux-gnu/lib/rustlib/src/rust/library/core/src/slice/iter/macros.rs on line 180: Forking paths due to conditional branch
+	<device_test_sum ()> -> [WARN]: PC : 0x300 -> in file /home/floris/.rustup/toolchains/stable-x86_64-unknown-linux-gnu/lib/rustlib/src/rust/library/core/src/slice/iter/macros.rs on line 180: Forking paths due to conditional branch
+	<device_test_sum ()> -> [WARN]: PC : 0x316 -> in file /home/floris/.rustup/toolchains/stable-x86_64-unknown-linux-gnu/lib/rustlib/src/rust/library/core/src/slice/iter/macros.rs on line 180: Forking paths due to conditional branch
+	<device_test_sum ()> -> [WARN]: PC : 0x32c -> in file /home/floris/.rustup/toolchains/stable-x86_64-unknown-linux-gnu/lib/rustlib/src/rust/library/core/src/slice/iter/macros.rs on line 180: Forking paths due to conditional branch
+	<device_test_sum ()> -> [WARN]: PC : 0x342 -> in file /home/floris/.rustup/toolchains/stable-x86_64-unknown-linux-gnu/lib/rustlib/src/rust/library/core/src/slice/iter/macros.rs on line 180: Forking paths due to conditional branch
+	<device_test_sum ()> -> [WARN]: PC : 0x358 -> in file /home/floris/.rustup/toolchains/stable-x86_64-unknown-linux-gnu/lib/rustlib/src/rust/library/core/src/slice/iter/macros.rs on line 180: Forking paths due to conditional branch
+	<device_test_sum ()> -> [WARN]: PC: 0x37e: Forking paths due to conditional branch
+Visited:
+	device_test_sum
+	symbolic<core::mem::maybe_uninit::MaybeUninit<u8>>
+	symbolic_size<core::mem::maybe_uninit::MaybeUninit<u8>>
+	assume
+	symbolic<core::mem::maybe_uninit::MaybeUninit<u8>>
+	symbolic_size<core::mem::maybe_uninit::MaybeUninit<u8>>
+	symbolic<core::mem::maybe_uninit::MaybeUninit<u8>>
+	symbolic_size<core::mem::maybe_uninit::MaybeUninit<u8>>
+	symbolic<core::mem::maybe_uninit::MaybeUninit<u8>>
+	symbolic_size<core::mem::maybe_uninit::MaybeUninit<u8>>
+	symbolic<core::mem::maybe_uninit::MaybeUninit<u8>>
+	symbolic_size<core::mem::maybe_uninit::MaybeUninit<u8>>
+	symbolic<core::mem::maybe_uninit::MaybeUninit<u8>>
+	symbolic_size<core::mem::maybe_uninit::MaybeUninit<u8>>
+	symbolic<core::mem::maybe_uninit::MaybeUninit<u8>>
+	symbolic_size<core::mem::maybe_uninit::MaybeUninit<u8>>
+	symbolic<core::mem::maybe_uninit::MaybeUninit<u8>>
+	symbolic_size<core::mem::maybe_uninit::MaybeUninit<u8>>
+	symbolic<core::mem::maybe_uninit::MaybeUninit<u8>>
+	symbolic_size<core::mem::maybe_uninit::MaybeUninit<u8>>
+	panic
+	panic_fmt
+Constraints:
+
+	[CONSTRAINT]: un_named = 0x1
+Named variables : 
+	
+Function arguments: 
+	
+Final state : 
+	Variables:
+		R8 :	 Solution: 0b00000000000000000000000001101001 (others possible)
+			 Expression: BitwuzlaExpr(R8)
+		R7 :	 Solution: 0b00000000000000000000000001101001 (others possible)
+			 Expression: BitwuzlaExpr(R7)
+		XPSR :	 Constant: 0b00000000000000000000000000000000
+		SP :	 Constant: 0b00100000000001000000000000000000
+		any_4 :	 Solution: 0b01011000 (others possible)
+			 Expression: BitwuzlaExpr(any_4)
+		any_7 :	 Solution: 0b00110101 (others possible)
+			 Expression: BitwuzlaExpr(any_7)
+		any_1 :	 Solution: 0b01100101 (others possible)
+			 Expression: BitwuzlaExpr(any_1)
+		R5 :	 Solution: 0b00000000000000000000000001101001 (others possible)
+			 Expression: BitwuzlaExpr(R5)
+		any_0 :	 Constant: 0b00001000
+		R0 :	 Constant: 0b00100000000000111111111111100110
+		any_8 :	 Solution: 0b00000110 (others possible)
+			 Expression: BitwuzlaExpr(any_8)
+		any_2 :	 Solution: 0b10001100 (others possible)
+			 Expression: BitwuzlaExpr(any_2)
+		R1 :	 Constant: 0b00000000000000000000000000000001
+		FPSCR :	 Solution: 0b00000000100000000000000000000011 (others possible)
+			 Expression: BitwuzlaExpr(FPSCR)
+		LR :	 Constant: 0b11111111111111111111111111111110
+		any_5 :	 Solution: 0b10100101 (others possible)
+			 Expression: BitwuzlaExpr(any_5)
+		R6 :	 Solution: 0b00000000000000000000000001101001 (others possible)
+			 Expression: BitwuzlaExpr(R6)
+		any_3 :	 Solution: 0b01011111 (others possible)
+			 Expression: BitwuzlaExpr(any_3)
+		R2 :	 Solution: 0b00000000000000000000000001100000 (others possible)
+			 Expression: Large symbolic expression
+		any_6 :	 Solution: 0b10001000 (others possible)
+			 Expression: BitwuzlaExpr(any_6)
+		R4 :	 Solution: 0b00000000000000000000000001101001 (others possible)
+			 Expression: BitwuzlaExpr(R4)
+	FP Variables:
+	Register file:
+		R1 :	 Constant: 0b00100000000000111111111111011000
+		R6 :	 Constant: 0b00100000000000111111111111011000
+		LR :	 Constant: 0b00000000000000000000001111000111
+		XPSR :	 Constant: 0b10000000000000000000000000000000
+		R4 :	 Constant: 0b00000000000000000000000000000010
+		R0 :	 Solution: 0b10100101000000000000000000000000 (others possible)
+			 Expression: Large symbolic expression
+		SP :	 Constant: 0b00100000000000111111111111010000
+		R2 :	 Solution: 0b00000000000000000000000001011110 (others possible)
+			 Expression: Large symbolic expression
+		FPSCR :	 Solution: 0b00000000110000000000000000000011 (others possible)
+			 Expression: Large symbolic expression
+		R5 :	 Solution: 0b00000000000000000000000101001111 (others possible)
+			 Expression: Large symbolic expression
+		R7 :	 Constant: 0b00100000000000111111111111010000
+		R8 :	 Constant: 0b00000000000000000000000000001000
+	Flags:
+
+Rounding mode : Ties toward zero
+
+
+Execution took : 369
+Result: Failure panic
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ PATH 31 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+Logs:
+	<device_test_sum ()> -> [WARN]: PC: 0x2be: Forking paths due to conditional branch
+	<device_test_sum ()> -> [WARN]: PC : 0x2d4 -> in file /home/floris/.rustup/toolchains/stable-x86_64-unknown-linux-gnu/lib/rustlib/src/rust/library/core/src/slice/iter/macros.rs on line 180: Forking paths due to conditional branch
+	<device_test_sum ()> -> [WARN]: PC : 0x2ea -> in file /home/floris/.rustup/toolchains/stable-x86_64-unknown-linux-gnu/lib/rustlib/src/rust/library/core/src/slice/iter/macros.rs on line 180: Forking paths due to conditional branch
+	<device_test_sum ()> -> [WARN]: PC : 0x300 -> in file /home/floris/.rustup/toolchains/stable-x86_64-unknown-linux-gnu/lib/rustlib/src/rust/library/core/src/slice/iter/macros.rs on line 180: Forking paths due to conditional branch
+	<device_test_sum ()> -> [WARN]: PC : 0x316 -> in file /home/floris/.rustup/toolchains/stable-x86_64-unknown-linux-gnu/lib/rustlib/src/rust/library/core/src/slice/iter/macros.rs on line 180: Forking paths due to conditional branch
+	<device_test_sum ()> -> [WARN]: PC : 0x32c -> in file /home/floris/.rustup/toolchains/stable-x86_64-unknown-linux-gnu/lib/rustlib/src/rust/library/core/src/slice/iter/macros.rs on line 180: Forking paths due to conditional branch
+	<device_test_sum ()> -> [WARN]: PC : 0x342 -> in file /home/floris/.rustup/toolchains/stable-x86_64-unknown-linux-gnu/lib/rustlib/src/rust/library/core/src/slice/iter/macros.rs on line 180: Forking paths due to conditional branch
+	<device_test_sum ()> -> [WARN]: PC : 0x358 -> in file /home/floris/.rustup/toolchains/stable-x86_64-unknown-linux-gnu/lib/rustlib/src/rust/library/core/src/slice/iter/macros.rs on line 180: Forking paths due to conditional branch
+	<device_test_sum ()> -> [WARN]: PC: 0x37e: Forking paths due to conditional branch
+	<device_test_sum ()> -> [WARN]: PC: 0x37e: Forking paths due to conditional branch
+Visited:
+	device_test_sum
+	symbolic<core::mem::maybe_uninit::MaybeUninit<u8>>
+	symbolic_size<core::mem::maybe_uninit::MaybeUninit<u8>>
+	assume
+	symbolic<core::mem::maybe_uninit::MaybeUninit<u8>>
+	symbolic_size<core::mem::maybe_uninit::MaybeUninit<u8>>
+	symbolic<core::mem::maybe_uninit::MaybeUninit<u8>>
+	symbolic_size<core::mem::maybe_uninit::MaybeUninit<u8>>
+	symbolic<core::mem::maybe_uninit::MaybeUninit<u8>>
+	symbolic_size<core::mem::maybe_uninit::MaybeUninit<u8>>
+	symbolic<core::mem::maybe_uninit::MaybeUninit<u8>>
+	symbolic_size<core::mem::maybe_uninit::MaybeUninit<u8>>
+	symbolic<core::mem::maybe_uninit::MaybeUninit<u8>>
+	symbolic_size<core::mem::maybe_uninit::MaybeUninit<u8>>
+	symbolic<core::mem::maybe_uninit::MaybeUninit<u8>>
+	symbolic_size<core::mem::maybe_uninit::MaybeUninit<u8>>
+	symbolic<core::mem::maybe_uninit::MaybeUninit<u8>>
+	symbolic_size<core::mem::maybe_uninit::MaybeUninit<u8>>
+	symbolic<core::mem::maybe_uninit::MaybeUninit<u8>>
+	symbolic_size<core::mem::maybe_uninit::MaybeUninit<u8>>
+	panic
+	panic_fmt
+Constraints:
+
+	[CONSTRAINT]: un_named = 0x1
+Named variables : 
+	
+Function arguments: 
+	
+Final state : 
+	Variables:
+		R8 :	 Solution: 0b00000000000000000000000001111000 (others possible)
+			 Expression: BitwuzlaExpr(R8)
+		R7 :	 Solution: 0b00000000000000000000000001111000 (others possible)
+			 Expression: BitwuzlaExpr(R7)
+		XPSR :	 Constant: 0b00000000000000000000000000000000
+		SP :	 Constant: 0b00100000000001000000000000000000
+		any_4 :	 Solution: 0b11101011 (others possible)
+			 Expression: BitwuzlaExpr(any_4)
+		any_7 :	 Solution: 0b00110110 (others possible)
+			 Expression: BitwuzlaExpr(any_7)
+		any_1 :	 Solution: 0b01101111 (others possible)
+			 Expression: BitwuzlaExpr(any_1)
+		R5 :	 Solution: 0b00000000000000000000000001111000 (others possible)
+			 Expression: BitwuzlaExpr(R5)
+		any_0 :	 Constant: 0b00001000
+		R0 :	 Constant: 0b00100000000000111111111111100110
+		any_8 :	 Solution: 0b00000101 (others possible)
+			 Expression: BitwuzlaExpr(any_8)
+		any_2 :	 Solution: 0b00000001 (others possible)
+			 Expression: BitwuzlaExpr(any_2)
+		R1 :	 Constant: 0b00000000000000000000000000000001
+		FPSCR :	 Solution: 0b00000000100000000000000000000011 (others possible)
+			 Expression: BitwuzlaExpr(FPSCR)
+		LR :	 Constant: 0b11111111111111111111111111111110
+		any_5 :	 Solution: 0b00100010 (others possible)
+			 Expression: BitwuzlaExpr(any_5)
+		R6 :	 Solution: 0b00000000000000000000000001111000 (others possible)
+			 Expression: BitwuzlaExpr(R6)
+		any_3 :	 Solution: 0b01000010 (others possible)
+			 Expression: BitwuzlaExpr(any_3)
+		R2 :	 Solution: 0b00000000000000000000000001101010 (others possible)
+			 Expression: Large symbolic expression
+		any_6 :	 Solution: 0b10001011 (others possible)
+			 Expression: BitwuzlaExpr(any_6)
+		R4 :	 Solution: 0b00000000000000000000000001111000 (others possible)
+			 Expression: BitwuzlaExpr(R4)
+	FP Variables:
+	Register file:
+		R1 :	 Constant: 0b00100000000000111111111111011000
+		R6 :	 Constant: 0b00100000000000111111111111011000
+		LR :	 Constant: 0b00000000000000000000001111000111
+		XPSR :	 Constant: 0b10000000000000000000000000000000
+		R4 :	 Constant: 0b00000000000000000000000000000011
+		R0 :	 Solution: 0b11001110100000000000000000000000 (others possible)
+			 Expression: Large symbolic expression
+		SP :	 Constant: 0b00100000000000111111111111010000
+		R2 :	 Solution: 0b00000000000000000000000010101001 (others possible)
+			 Expression: Large symbolic expression
+		FPSCR :	 Solution: 0b00000000110000000000000000000011 (others possible)
+			 Expression: Large symbolic expression
+		R5 :	 Solution: 0b00000000000000000000000110011010 (others possible)
+			 Expression: Large symbolic expression
+		R7 :	 Constant: 0b00100000000000111111111111010000
+		R8 :	 Constant: 0b00000000000000000000000000001000
+	Flags:
+
+Rounding mode : Ties toward zero
+
+
+Execution took : 400
+Result: Failure panic
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ PATH 32 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+Logs:
+	<device_test_sum ()> -> [WARN]: PC: 0x2be: Forking paths due to conditional branch
+	<device_test_sum ()> -> [WARN]: PC : 0x2d4 -> in file /home/floris/.rustup/toolchains/stable-x86_64-unknown-linux-gnu/lib/rustlib/src/rust/library/core/src/slice/iter/macros.rs on line 180: Forking paths due to conditional branch
+	<device_test_sum ()> -> [WARN]: PC : 0x2ea -> in file /home/floris/.rustup/toolchains/stable-x86_64-unknown-linux-gnu/lib/rustlib/src/rust/library/core/src/slice/iter/macros.rs on line 180: Forking paths due to conditional branch
+	<device_test_sum ()> -> [WARN]: PC : 0x300 -> in file /home/floris/.rustup/toolchains/stable-x86_64-unknown-linux-gnu/lib/rustlib/src/rust/library/core/src/slice/iter/macros.rs on line 180: Forking paths due to conditional branch
+	<device_test_sum ()> -> [WARN]: PC : 0x316 -> in file /home/floris/.rustup/toolchains/stable-x86_64-unknown-linux-gnu/lib/rustlib/src/rust/library/core/src/slice/iter/macros.rs on line 180: Forking paths due to conditional branch
+	<device_test_sum ()> -> [WARN]: PC : 0x32c -> in file /home/floris/.rustup/toolchains/stable-x86_64-unknown-linux-gnu/lib/rustlib/src/rust/library/core/src/slice/iter/macros.rs on line 180: Forking paths due to conditional branch
+	<device_test_sum ()> -> [WARN]: PC : 0x342 -> in file /home/floris/.rustup/toolchains/stable-x86_64-unknown-linux-gnu/lib/rustlib/src/rust/library/core/src/slice/iter/macros.rs on line 180: Forking paths due to conditional branch
+	<device_test_sum ()> -> [WARN]: PC : 0x358 -> in file /home/floris/.rustup/toolchains/stable-x86_64-unknown-linux-gnu/lib/rustlib/src/rust/library/core/src/slice/iter/macros.rs on line 180: Forking paths due to conditional branch
+	<device_test_sum ()> -> [WARN]: PC: 0x37e: Forking paths due to conditional branch
+	<device_test_sum ()> -> [WARN]: PC: 0x37e: Forking paths due to conditional branch
+	<device_test_sum ()> -> [WARN]: PC: 0x37e: Forking paths due to conditional branch
+Visited:
+	device_test_sum
+	symbolic<core::mem::maybe_uninit::MaybeUninit<u8>>
+	symbolic_size<core::mem::maybe_uninit::MaybeUninit<u8>>
+	assume
+	symbolic<core::mem::maybe_uninit::MaybeUninit<u8>>
+	symbolic_size<core::mem::maybe_uninit::MaybeUninit<u8>>
+	symbolic<core::mem::maybe_uninit::MaybeUninit<u8>>
+	symbolic_size<core::mem::maybe_uninit::MaybeUninit<u8>>
+	symbolic<core::mem::maybe_uninit::MaybeUninit<u8>>
+	symbolic_size<core::mem::maybe_uninit::MaybeUninit<u8>>
+	symbolic<core::mem::maybe_uninit::MaybeUninit<u8>>
+	symbolic_size<core::mem::maybe_uninit::MaybeUninit<u8>>
+	symbolic<core::mem::maybe_uninit::MaybeUninit<u8>>
+	symbolic_size<core::mem::maybe_uninit::MaybeUninit<u8>>
+	symbolic<core::mem::maybe_uninit::MaybeUninit<u8>>
+	symbolic_size<core::mem::maybe_uninit::MaybeUninit<u8>>
+	symbolic<core::mem::maybe_uninit::MaybeUninit<u8>>
+	symbolic_size<core::mem::maybe_uninit::MaybeUninit<u8>>
+	symbolic<core::mem::maybe_uninit::MaybeUninit<u8>>
+	symbolic_size<core::mem::maybe_uninit::MaybeUninit<u8>>
+	panic
+	panic_fmt
+Constraints:
+
+	[CONSTRAINT]: un_named = 0x1
+Named variables : 
+	
+Function arguments: 
+	
+Final state : 
+	Variables:
+		R8 :	 Solution: 0b00000000000000000000000001111011 (others possible)
+			 Expression: BitwuzlaExpr(R8)
+		R7 :	 Solution: 0b00000000000000000000000001111011 (others possible)
+			 Expression: BitwuzlaExpr(R7)
+		XPSR :	 Constant: 0b00000000000000000000000000000000
+		SP :	 Constant: 0b00100000000001000000000000000000
+		any_4 :	 Solution: 0b10101100 (others possible)
+			 Expression: BitwuzlaExpr(any_4)
+		any_7 :	 Solution: 0b00111111 (others possible)
+			 Expression: BitwuzlaExpr(any_7)
+		any_1 :	 Solution: 0b00101111 (others possible)
+			 Expression: BitwuzlaExpr(any_1)
+		R5 :	 Solution: 0b00000000000000000000000001111011 (others possible)
+			 Expression: BitwuzlaExpr(R5)
+		any_0 :	 Constant: 0b00001000
+		R0 :	 Constant: 0b00100000000000111111111111100110
+		any_8 :	 Solution: 0b00001100 (others possible)
+			 Expression: BitwuzlaExpr(any_8)
+		any_2 :	 Solution: 0b00100001 (others possible)
+			 Expression: BitwuzlaExpr(any_2)
+		R1 :	 Constant: 0b00000000000000000000000000000001
+		FPSCR :	 Solution: 0b00000000100000000000000000000011 (others possible)
+			 Expression: BitwuzlaExpr(FPSCR)
+		LR :	 Constant: 0b11111111111111111111111111111110
+		any_5 :	 Solution: 0b00100111 (others possible)
+			 Expression: BitwuzlaExpr(any_5)
+		R6 :	 Solution: 0b00000000000000000000000001111011 (others possible)
+			 Expression: BitwuzlaExpr(R6)
+		any_3 :	 Solution: 0b00000100 (others possible)
+			 Expression: BitwuzlaExpr(any_3)
+		R2 :	 Solution: 0b00000000000000000000000000101100 (others possible)
+			 Expression: Large symbolic expression
+		any_6 :	 Solution: 0b00101010 (others possible)
+			 Expression: BitwuzlaExpr(any_6)
+		R4 :	 Solution: 0b00000000000000000000000001111011 (others possible)
+			 Expression: BitwuzlaExpr(R4)
+	FP Variables:
+	Register file:
+		R1 :	 Constant: 0b00100000000000111111111111011000
+		R6 :	 Constant: 0b00100000000000111111111111011000
+		LR :	 Constant: 0b00000000000000000000001111000111
+		XPSR :	 Constant: 0b10000000000000000000000000000000
+		R4 :	 Constant: 0b00000000000000000000000000000100
+		R0 :	 Solution: 0b10010011100000000000000000000000 (others possible)
+			 Expression: Large symbolic expression
+		SP :	 Constant: 0b00100000000000111111111111010000
+		R2 :	 Solution: 0b00000000000000000000000001010000 (others possible)
+			 Expression: Large symbolic expression
+		FPSCR :	 Solution: 0b00000000110000000000000000000011 (others possible)
+			 Expression: Large symbolic expression
+		R5 :	 Solution: 0b00000000000000000000000100100010 (others possible)
+			 Expression: Large symbolic expression
+		R7 :	 Constant: 0b00100000000000111111111111010000
+		R8 :	 Constant: 0b00000000000000000000000000001000
+	Flags:
+
+Rounding mode : Ties toward zero
+
+
+Execution took : 431
+Result: Failure panic
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ PATH 33 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+Logs:
+	<device_test_sum ()> -> [WARN]: PC: 0x2be: Forking paths due to conditional branch
+	<device_test_sum ()> -> [WARN]: PC : 0x2d4 -> in file /home/floris/.rustup/toolchains/stable-x86_64-unknown-linux-gnu/lib/rustlib/src/rust/library/core/src/slice/iter/macros.rs on line 180: Forking paths due to conditional branch
+	<device_test_sum ()> -> [WARN]: PC : 0x2ea -> in file /home/floris/.rustup/toolchains/stable-x86_64-unknown-linux-gnu/lib/rustlib/src/rust/library/core/src/slice/iter/macros.rs on line 180: Forking paths due to conditional branch
+	<device_test_sum ()> -> [WARN]: PC : 0x300 -> in file /home/floris/.rustup/toolchains/stable-x86_64-unknown-linux-gnu/lib/rustlib/src/rust/library/core/src/slice/iter/macros.rs on line 180: Forking paths due to conditional branch
+	<device_test_sum ()> -> [WARN]: PC : 0x316 -> in file /home/floris/.rustup/toolchains/stable-x86_64-unknown-linux-gnu/lib/rustlib/src/rust/library/core/src/slice/iter/macros.rs on line 180: Forking paths due to conditional branch
+	<device_test_sum ()> -> [WARN]: PC : 0x32c -> in file /home/floris/.rustup/toolchains/stable-x86_64-unknown-linux-gnu/lib/rustlib/src/rust/library/core/src/slice/iter/macros.rs on line 180: Forking paths due to conditional branch
+	<device_test_sum ()> -> [WARN]: PC : 0x342 -> in file /home/floris/.rustup/toolchains/stable-x86_64-unknown-linux-gnu/lib/rustlib/src/rust/library/core/src/slice/iter/macros.rs on line 180: Forking paths due to conditional branch
+	<device_test_sum ()> -> [WARN]: PC : 0x358 -> in file /home/floris/.rustup/toolchains/stable-x86_64-unknown-linux-gnu/lib/rustlib/src/rust/library/core/src/slice/iter/macros.rs on line 180: Forking paths due to conditional branch
+	<device_test_sum ()> -> [WARN]: PC: 0x37e: Forking paths due to conditional branch
+	<device_test_sum ()> -> [WARN]: PC: 0x37e: Forking paths due to conditional branch
+	<device_test_sum ()> -> [WARN]: PC: 0x37e: Forking paths due to conditional branch
+	<device_test_sum ()> -> [WARN]: PC: 0x37e: Forking paths due to conditional branch
+Visited:
+	device_test_sum
+	symbolic<core::mem::maybe_uninit::MaybeUninit<u8>>
+	symbolic_size<core::mem::maybe_uninit::MaybeUninit<u8>>
+	assume
+	symbolic<core::mem::maybe_uninit::MaybeUninit<u8>>
+	symbolic_size<core::mem::maybe_uninit::MaybeUninit<u8>>
+	symbolic<core::mem::maybe_uninit::MaybeUninit<u8>>
+	symbolic_size<core::mem::maybe_uninit::MaybeUninit<u8>>
+	symbolic<core::mem::maybe_uninit::MaybeUninit<u8>>
+	symbolic_size<core::mem::maybe_uninit::MaybeUninit<u8>>
+	symbolic<core::mem::maybe_uninit::MaybeUninit<u8>>
+	symbolic_size<core::mem::maybe_uninit::MaybeUninit<u8>>
+	symbolic<core::mem::maybe_uninit::MaybeUninit<u8>>
+	symbolic_size<core::mem::maybe_uninit::MaybeUninit<u8>>
+	symbolic<core::mem::maybe_uninit::MaybeUninit<u8>>
+	symbolic_size<core::mem::maybe_uninit::MaybeUninit<u8>>
+	symbolic<core::mem::maybe_uninit::MaybeUninit<u8>>
+	symbolic_size<core::mem::maybe_uninit::MaybeUninit<u8>>
+	symbolic<core::mem::maybe_uninit::MaybeUninit<u8>>
+	symbolic_size<core::mem::maybe_uninit::MaybeUninit<u8>>
+	panic
+	panic_fmt
+Constraints:
+
+	[CONSTRAINT]: un_named = 0x1
+Named variables : 
+	
+Function arguments: 
+	
+Final state : 
+	Variables:
+		R8 :	 Solution: 0b00000000000000000000000001111110 (others possible)
+			 Expression: BitwuzlaExpr(R8)
+		R7 :	 Solution: 0b00000000000000000000000001111110 (others possible)
+			 Expression: BitwuzlaExpr(R7)
+		XPSR :	 Constant: 0b00000000000000000000000000000000
+		SP :	 Constant: 0b00100000000001000000000000000000
+		any_4 :	 Solution: 0b00001000 (others possible)
+			 Expression: BitwuzlaExpr(any_4)
+		any_7 :	 Solution: 0b10111100 (others possible)
+			 Expression: BitwuzlaExpr(any_7)
+		any_1 :	 Solution: 0b00100111 (others possible)
+			 Expression: BitwuzlaExpr(any_1)
+		R5 :	 Solution: 0b00000000000000000000000001111110 (others possible)
+			 Expression: BitwuzlaExpr(R5)
+		any_0 :	 Constant: 0b00001000
+		R0 :	 Constant: 0b00100000000000111111111111100110
+		any_8 :	 Solution: 0b00001111 (others possible)
+			 Expression: BitwuzlaExpr(any_8)
+		any_2 :	 Solution: 0b00100010 (others possible)
+			 Expression: BitwuzlaExpr(any_2)
+		R1 :	 Constant: 0b00000000000000000000000000000001
+		FPSCR :	 Solution: 0b00000000100000000000000000000011 (others possible)
+			 Expression: BitwuzlaExpr(FPSCR)
+		LR :	 Constant: 0b11111111111111111111111111111110
+		any_5 :	 Solution: 0b01010101 (others possible)
+			 Expression: BitwuzlaExpr(any_5)
+		R6 :	 Solution: 0b00000000000000000000000001111110 (others possible)
+			 Expression: BitwuzlaExpr(R6)
+		any_3 :	 Solution: 0b00001001 (others possible)
+			 Expression: BitwuzlaExpr(any_3)
+		R2 :	 Solution: 0b00000000000000000000000000101010 (others possible)
+			 Expression: Large symbolic expression
+		any_6 :	 Solution: 0b10101001 (others possible)
+			 Expression: BitwuzlaExpr(any_6)
+		R4 :	 Solution: 0b00000000000000000000000001111110 (others possible)
+			 Expression: BitwuzlaExpr(R4)
+	FP Variables:
+	Register file:
+		R1 :	 Constant: 0b00100000000000111111111111011000
+		R6 :	 Constant: 0b00100000000000111111111111011000
+		LR :	 Constant: 0b00000000000000000000001111000111
+		XPSR :	 Constant: 0b10000000000000000000000000000000
+		R4 :	 Constant: 0b00000000000000000000000000000101
+		R0 :	 Solution: 0b10101100000000000000000000000000 (others possible)
+			 Expression: Large symbolic expression
+		SP :	 Constant: 0b00100000000000111111111111010000
+		R2 :	 Solution: 0b00000000000000000000000010101100 (others possible)
+			 Expression: Large symbolic expression
+		FPSCR :	 Solution: 0b00000000110000000000000000000011 (others possible)
+			 Expression: Large symbolic expression
+		R5 :	 Solution: 0b00000000000000000000000101011101 (others possible)
+			 Expression: Large symbolic expression
+		R7 :	 Constant: 0b00100000000000111111111111010000
+		R8 :	 Constant: 0b00000000000000000000000000001000
+	Flags:
+
+Rounding mode : Ties toward zero
+
+
+Execution took : 462
+Result: Failure panic
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ PATH 34 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+Logs:
+	<device_test_sum ()> -> [WARN]: PC: 0x2be: Forking paths due to conditional branch
+	<device_test_sum ()> -> [WARN]: PC : 0x2d4 -> in file /home/floris/.rustup/toolchains/stable-x86_64-unknown-linux-gnu/lib/rustlib/src/rust/library/core/src/slice/iter/macros.rs on line 180: Forking paths due to conditional branch
+	<device_test_sum ()> -> [WARN]: PC : 0x2ea -> in file /home/floris/.rustup/toolchains/stable-x86_64-unknown-linux-gnu/lib/rustlib/src/rust/library/core/src/slice/iter/macros.rs on line 180: Forking paths due to conditional branch
+	<device_test_sum ()> -> [WARN]: PC : 0x300 -> in file /home/floris/.rustup/toolchains/stable-x86_64-unknown-linux-gnu/lib/rustlib/src/rust/library/core/src/slice/iter/macros.rs on line 180: Forking paths due to conditional branch
+	<device_test_sum ()> -> [WARN]: PC : 0x316 -> in file /home/floris/.rustup/toolchains/stable-x86_64-unknown-linux-gnu/lib/rustlib/src/rust/library/core/src/slice/iter/macros.rs on line 180: Forking paths due to conditional branch
+	<device_test_sum ()> -> [WARN]: PC : 0x32c -> in file /home/floris/.rustup/toolchains/stable-x86_64-unknown-linux-gnu/lib/rustlib/src/rust/library/core/src/slice/iter/macros.rs on line 180: Forking paths due to conditional branch
+	<device_test_sum ()> -> [WARN]: PC : 0x342 -> in file /home/floris/.rustup/toolchains/stable-x86_64-unknown-linux-gnu/lib/rustlib/src/rust/library/core/src/slice/iter/macros.rs on line 180: Forking paths due to conditional branch
+	<device_test_sum ()> -> [WARN]: PC : 0x358 -> in file /home/floris/.rustup/toolchains/stable-x86_64-unknown-linux-gnu/lib/rustlib/src/rust/library/core/src/slice/iter/macros.rs on line 180: Forking paths due to conditional branch
+	<device_test_sum ()> -> [WARN]: PC: 0x37e: Forking paths due to conditional branch
+	<device_test_sum ()> -> [WARN]: PC: 0x37e: Forking paths due to conditional branch
+	<device_test_sum ()> -> [WARN]: PC: 0x37e: Forking paths due to conditional branch
+	<device_test_sum ()> -> [WARN]: PC: 0x37e: Forking paths due to conditional branch
+	<device_test_sum ()> -> [WARN]: PC: 0x37e: Forking paths due to conditional branch
+Visited:
+	device_test_sum
+	symbolic<core::mem::maybe_uninit::MaybeUninit<u8>>
+	symbolic_size<core::mem::maybe_uninit::MaybeUninit<u8>>
+	assume
+	symbolic<core::mem::maybe_uninit::MaybeUninit<u8>>
+	symbolic_size<core::mem::maybe_uninit::MaybeUninit<u8>>
+	symbolic<core::mem::maybe_uninit::MaybeUninit<u8>>
+	symbolic_size<core::mem::maybe_uninit::MaybeUninit<u8>>
+	symbolic<core::mem::maybe_uninit::MaybeUninit<u8>>
+	symbolic_size<core::mem::maybe_uninit::MaybeUninit<u8>>
+	symbolic<core::mem::maybe_uninit::MaybeUninit<u8>>
+	symbolic_size<core::mem::maybe_uninit::MaybeUninit<u8>>
+	symbolic<core::mem::maybe_uninit::MaybeUninit<u8>>
+	symbolic_size<core::mem::maybe_uninit::MaybeUninit<u8>>
+	symbolic<core::mem::maybe_uninit::MaybeUninit<u8>>
+	symbolic_size<core::mem::maybe_uninit::MaybeUninit<u8>>
+	symbolic<core::mem::maybe_uninit::MaybeUninit<u8>>
+	symbolic_size<core::mem::maybe_uninit::MaybeUninit<u8>>
+	symbolic<core::mem::maybe_uninit::MaybeUninit<u8>>
+	symbolic_size<core::mem::maybe_uninit::MaybeUninit<u8>>
+	panic
+	panic_fmt
+Constraints:
+
+	[CONSTRAINT]: un_named = 0x1
+Named variables : 
+	
+Function arguments: 
+	
+Final state : 
+	Variables:
+		R8 :	 Solution: 0b00000000000000000000000001111101 (others possible)
+			 Expression: BitwuzlaExpr(R8)
+		R7 :	 Solution: 0b00000000000000000000000001111101 (others possible)
+			 Expression: BitwuzlaExpr(R7)
+		XPSR :	 Constant: 0b00000000000000000000000000000000
+		SP :	 Constant: 0b00100000000001000000000000000000
+		any_4 :	 Solution: 0b10000000 (others possible)
+			 Expression: BitwuzlaExpr(any_4)
+		any_7 :	 Solution: 0b01000011 (others possible)
+			 Expression: BitwuzlaExpr(any_7)
+		any_1 :	 Solution: 0b00101001 (others possible)
+			 Expression: BitwuzlaExpr(any_1)
+		R5 :	 Solution: 0b00000000000000000000000001111101 (others possible)
+			 Expression: BitwuzlaExpr(R5)
+		any_0 :	 Constant: 0b00001000
+		R0 :	 Constant: 0b00100000000000111111111111100110
+		any_8 :	 Solution: 0b00001010 (others possible)
+			 Expression: BitwuzlaExpr(any_8)
+		any_2 :	 Solution: 0b00000010 (others possible)
+			 Expression: BitwuzlaExpr(any_2)
+		R1 :	 Constant: 0b00000000000000000000000000000001
+		FPSCR :	 Solution: 0b00000000100000000000000000000011 (others possible)
+			 Expression: BitwuzlaExpr(FPSCR)
+		LR :	 Constant: 0b11111111111111111111111111111110
+		any_5 :	 Solution: 0b00100100 (others possible)
+			 Expression: BitwuzlaExpr(any_5)
+		R6 :	 Solution: 0b00000000000000000000000001111101 (others possible)
+			 Expression: BitwuzlaExpr(R6)
+		any_3 :	 Solution: 0b00000000 (others possible)
+			 Expression: BitwuzlaExpr(any_3)
+		R2 :	 Solution: 0b00000000000000000000000000100000 (others possible)
+			 Expression: Large symbolic expression
+		any_6 :	 Solution: 0b00110101 (others possible)
+			 Expression: BitwuzlaExpr(any_6)
+		R4 :	 Solution: 0b00000000000000000000000001111101 (others possible)
+			 Expression: BitwuzlaExpr(R4)
+	FP Variables:
+	Register file:
+		R1 :	 Constant: 0b00100000000000111111111111011000
+		R6 :	 Constant: 0b00100000000000111111111111011000
+		LR :	 Constant: 0b00000000000000000000001111000111
+		XPSR :	 Constant: 0b10000000000000000000000000000000
+		R4 :	 Constant: 0b00000000000000000000000000000110
+		R0 :	 Solution: 0b10100000100000000000000000000000 (others possible)
+			 Expression: Large symbolic expression
+		SP :	 Constant: 0b00100000000000111111111111010000
+		R2 :	 Solution: 0b00000000000000000000000001001011 (others possible)
+			 Expression: Large symbolic expression
+		FPSCR :	 Solution: 0b00000000110000000000000000000011 (others possible)
+			 Expression: Large symbolic expression
+		R5 :	 Solution: 0b00000000000000000000000100000000 (others possible)
+			 Expression: Large symbolic expression
+		R7 :	 Constant: 0b00100000000000111111111111010000
+		R8 :	 Constant: 0b00000000000000000000000000001000
+	Flags:
+
+Rounding mode : Ties toward zero
+
+
+Execution took : 493
+Result: Failure panic
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ PATH 35 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+Logs:
+	<device_test_sum ()> -> [WARN]: PC: 0x2be: Forking paths due to conditional branch
+	<device_test_sum ()> -> [WARN]: PC : 0x2d4 -> in file /home/floris/.rustup/toolchains/stable-x86_64-unknown-linux-gnu/lib/rustlib/src/rust/library/core/src/slice/iter/macros.rs on line 180: Forking paths due to conditional branch
+	<device_test_sum ()> -> [WARN]: PC : 0x2ea -> in file /home/floris/.rustup/toolchains/stable-x86_64-unknown-linux-gnu/lib/rustlib/src/rust/library/core/src/slice/iter/macros.rs on line 180: Forking paths due to conditional branch
+	<device_test_sum ()> -> [WARN]: PC : 0x300 -> in file /home/floris/.rustup/toolchains/stable-x86_64-unknown-linux-gnu/lib/rustlib/src/rust/library/core/src/slice/iter/macros.rs on line 180: Forking paths due to conditional branch
+	<device_test_sum ()> -> [WARN]: PC : 0x316 -> in file /home/floris/.rustup/toolchains/stable-x86_64-unknown-linux-gnu/lib/rustlib/src/rust/library/core/src/slice/iter/macros.rs on line 180: Forking paths due to conditional branch
+	<device_test_sum ()> -> [WARN]: PC : 0x32c -> in file /home/floris/.rustup/toolchains/stable-x86_64-unknown-linux-gnu/lib/rustlib/src/rust/library/core/src/slice/iter/macros.rs on line 180: Forking paths due to conditional branch
+	<device_test_sum ()> -> [WARN]: PC : 0x342 -> in file /home/floris/.rustup/toolchains/stable-x86_64-unknown-linux-gnu/lib/rustlib/src/rust/library/core/src/slice/iter/macros.rs on line 180: Forking paths due to conditional branch
+	<device_test_sum ()> -> [WARN]: PC : 0x358 -> in file /home/floris/.rustup/toolchains/stable-x86_64-unknown-linux-gnu/lib/rustlib/src/rust/library/core/src/slice/iter/macros.rs on line 180: Forking paths due to conditional branch
+	<device_test_sum ()> -> [WARN]: PC: 0x37e: Forking paths due to conditional branch
+	<device_test_sum ()> -> [WARN]: PC: 0x37e: Forking paths due to conditional branch
+	<device_test_sum ()> -> [WARN]: PC: 0x37e: Forking paths due to conditional branch
+	<device_test_sum ()> -> [WARN]: PC: 0x37e: Forking paths due to conditional branch
+	<device_test_sum ()> -> [WARN]: PC: 0x37e: Forking paths due to conditional branch
+	<device_test_sum ()> -> [WARN]: PC: 0x37e: Forking paths due to conditional branch
+Visited:
+	device_test_sum
+	symbolic<core::mem::maybe_uninit::MaybeUninit<u8>>
+	symbolic_size<core::mem::maybe_uninit::MaybeUninit<u8>>
+	assume
+	symbolic<core::mem::maybe_uninit::MaybeUninit<u8>>
+	symbolic_size<core::mem::maybe_uninit::MaybeUninit<u8>>
+	symbolic<core::mem::maybe_uninit::MaybeUninit<u8>>
+	symbolic_size<core::mem::maybe_uninit::MaybeUninit<u8>>
+	symbolic<core::mem::maybe_uninit::MaybeUninit<u8>>
+	symbolic_size<core::mem::maybe_uninit::MaybeUninit<u8>>
+	symbolic<core::mem::maybe_uninit::MaybeUninit<u8>>
+	symbolic_size<core::mem::maybe_uninit::MaybeUninit<u8>>
+	symbolic<core::mem::maybe_uninit::MaybeUninit<u8>>
+	symbolic_size<core::mem::maybe_uninit::MaybeUninit<u8>>
+	symbolic<core::mem::maybe_uninit::MaybeUninit<u8>>
+	symbolic_size<core::mem::maybe_uninit::MaybeUninit<u8>>
+	symbolic<core::mem::maybe_uninit::MaybeUninit<u8>>
+	symbolic_size<core::mem::maybe_uninit::MaybeUninit<u8>>
+	symbolic<core::mem::maybe_uninit::MaybeUninit<u8>>
+	symbolic_size<core::mem::maybe_uninit::MaybeUninit<u8>>
+	panic
+	panic_fmt
+Constraints:
+
+	[CONSTRAINT]: un_named = 0x1
+Named variables : 
+	
+Function arguments: 
+	
+Final state : 
+	Variables:
+		R8 :	 Solution: 0b00000000000000000000000001110100 (others possible)
+			 Expression: BitwuzlaExpr(R8)
+		R7 :	 Solution: 0b00000000000000000000000001110100 (others possible)
+			 Expression: BitwuzlaExpr(R7)
+		XPSR :	 Constant: 0b00000000000000000000000000000000
+		SP :	 Constant: 0b00100000000001000000000000000000
+		any_4 :	 Solution: 0b00100011 (others possible)
+			 Expression: BitwuzlaExpr(any_4)
+		any_7 :	 Solution: 0b01011000 (others possible)
+			 Expression: BitwuzlaExpr(any_7)
+		any_1 :	 Solution: 0b00000000 (others possible)
+			 Expression: BitwuzlaExpr(any_1)
+		R5 :	 Solution: 0b00000000000000000000000001110100 (others possible)
+			 Expression: BitwuzlaExpr(R5)
+		any_0 :	 Constant: 0b00001000
+		R0 :	 Constant: 0b00100000000000111111111111100110
+		any_8 :	 Solution: 0b10111001 (others possible)
+			 Expression: BitwuzlaExpr(any_8)
+		any_2 :	 Solution: 0b00000000 (others possible)
+			 Expression: BitwuzlaExpr(any_2)
+		R1 :	 Constant: 0b00000000000000000000000000000001
+		FPSCR :	 Solution: 0b00000000100000000000000000000011 (others possible)
+			 Expression: BitwuzlaExpr(FPSCR)
+		LR :	 Constant: 0b11111111111111111111111111111110
+		any_5 :	 Solution: 0b00001001 (others possible)
+			 Expression: BitwuzlaExpr(any_5)
+		R6 :	 Solution: 0b00000000000000000000000001110100 (others possible)
+			 Expression: BitwuzlaExpr(R6)
+		any_3 :	 Solution: 0b00010001 (others possible)
+			 Expression: BitwuzlaExpr(any_3)
+		R2 :	 Solution: 0b00000000000000000000000000000001 (others possible)
+			 Expression: Large symbolic expression
+		any_6 :	 Solution: 0b00100011 (others possible)
+			 Expression: BitwuzlaExpr(any_6)
+		R4 :	 Solution: 0b00000000000000000000000001110100 (others possible)
+			 Expression: BitwuzlaExpr(R4)
+	FP Variables:
+	Register file:
+		R1 :	 Constant: 0b00100000000000111111111111011000
+		R6 :	 Constant: 0b00100000000000111111111111011000
+		LR :	 Constant: 0b00000000000000000000001111000111
+		XPSR :	 Constant: 0b10000000000000000000000000000000
+		R4 :	 Constant: 0b00000000000000000000000000000111
+		R0 :	 Solution: 0b10111110000000000000000000000000 (others possible)
+			 Expression: Large symbolic expression
+		SP :	 Constant: 0b00100000000000111111111111010000
+		R2 :	 Solution: 0b00000000000000000000000010111100 (others possible)
+			 Expression: Large symbolic expression
+		FPSCR :	 Solution: 0b00000000110000000000000000000011 (others possible)
+			 Expression: Large symbolic expression
+		R5 :	 Solution: 0b00000000000000000000000101111001 (others possible)
+			 Expression: Large symbolic expression
+		R7 :	 Constant: 0b00100000000000111111111111010000
+		R8 :	 Constant: 0b00000000000000000000000000001000
+	Flags:
+
+Rounding mode : Ties toward zero
+
+
+Execution took : 524
+Result: Failure panic
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ PATH 36 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+Logs:
+	<device_test_sum ()> -> [WARN]: PC: 0x2be: Forking paths due to conditional branch
+	<device_test_sum ()> -> [WARN]: PC : 0x2d4 -> in file /home/floris/.rustup/toolchains/stable-x86_64-unknown-linux-gnu/lib/rustlib/src/rust/library/core/src/slice/iter/macros.rs on line 180: Forking paths due to conditional branch
+	<device_test_sum ()> -> [WARN]: PC : 0x2ea -> in file /home/floris/.rustup/toolchains/stable-x86_64-unknown-linux-gnu/lib/rustlib/src/rust/library/core/src/slice/iter/macros.rs on line 180: Forking paths due to conditional branch
+	<device_test_sum ()> -> [WARN]: PC : 0x300 -> in file /home/floris/.rustup/toolchains/stable-x86_64-unknown-linux-gnu/lib/rustlib/src/rust/library/core/src/slice/iter/macros.rs on line 180: Forking paths due to conditional branch
+	<device_test_sum ()> -> [WARN]: PC : 0x316 -> in file /home/floris/.rustup/toolchains/stable-x86_64-unknown-linux-gnu/lib/rustlib/src/rust/library/core/src/slice/iter/macros.rs on line 180: Forking paths due to conditional branch
+	<device_test_sum ()> -> [WARN]: PC : 0x32c -> in file /home/floris/.rustup/toolchains/stable-x86_64-unknown-linux-gnu/lib/rustlib/src/rust/library/core/src/slice/iter/macros.rs on line 180: Forking paths due to conditional branch
+	<device_test_sum ()> -> [WARN]: PC : 0x342 -> in file /home/floris/.rustup/toolchains/stable-x86_64-unknown-linux-gnu/lib/rustlib/src/rust/library/core/src/slice/iter/macros.rs on line 180: Forking paths due to conditional branch
+	<device_test_sum ()> -> [WARN]: PC : 0x358 -> in file /home/floris/.rustup/toolchains/stable-x86_64-unknown-linux-gnu/lib/rustlib/src/rust/library/core/src/slice/iter/macros.rs on line 180: Forking paths due to conditional branch
+	<device_test_sum ()> -> [WARN]: PC: 0x37e: Forking paths due to conditional branch
+	<device_test_sum ()> -> [WARN]: PC: 0x37e: Forking paths due to conditional branch
+	<device_test_sum ()> -> [WARN]: PC: 0x37e: Forking paths due to conditional branch
+	<device_test_sum ()> -> [WARN]: PC: 0x37e: Forking paths due to conditional branch
+	<device_test_sum ()> -> [WARN]: PC: 0x37e: Forking paths due to conditional branch
+	<device_test_sum ()> -> [WARN]: PC: 0x37e: Forking paths due to conditional branch
+	<device_test_sum ()> -> [WARN]: PC: 0x37e: Forking paths due to conditional branch
+Visited:
+	device_test_sum
+	symbolic<core::mem::maybe_uninit::MaybeUninit<u8>>
+	symbolic_size<core::mem::maybe_uninit::MaybeUninit<u8>>
+	assume
+	symbolic<core::mem::maybe_uninit::MaybeUninit<u8>>
+	symbolic_size<core::mem::maybe_uninit::MaybeUninit<u8>>
+	symbolic<core::mem::maybe_uninit::MaybeUninit<u8>>
+	symbolic_size<core::mem::maybe_uninit::MaybeUninit<u8>>
+	symbolic<core::mem::maybe_uninit::MaybeUninit<u8>>
+	symbolic_size<core::mem::maybe_uninit::MaybeUninit<u8>>
+	symbolic<core::mem::maybe_uninit::MaybeUninit<u8>>
+	symbolic_size<core::mem::maybe_uninit::MaybeUninit<u8>>
+	symbolic<core::mem::maybe_uninit::MaybeUninit<u8>>
+	symbolic_size<core::mem::maybe_uninit::MaybeUninit<u8>>
+	symbolic<core::mem::maybe_uninit::MaybeUninit<u8>>
+	symbolic_size<core::mem::maybe_uninit::MaybeUninit<u8>>
+	symbolic<core::mem::maybe_uninit::MaybeUninit<u8>>
+	symbolic_size<core::mem::maybe_uninit::MaybeUninit<u8>>
+	symbolic<core::mem::maybe_uninit::MaybeUninit<u8>>
+	symbolic_size<core::mem::maybe_uninit::MaybeUninit<u8>>
+Constraints:
+
+	[CONSTRAINT]: un_named = 0x1
+Named variables : 
+	
+Function arguments: 
+	
+Final state : 
+	Variables:
+		R8 :	 Solution: 0b00000000000000000000000001110111 (others possible)
+			 Expression: BitwuzlaExpr(R8)
+		R7 :	 Solution: 0b00000000000000000000000001110111 (others possible)
+			 Expression: BitwuzlaExpr(R7)
+		XPSR :	 Constant: 0b00000000000000000000000000000000
+		SP :	 Constant: 0b00100000000001000000000000000000
+		any_4 :	 Solution: 0b00100110 (others possible)
+			 Expression: BitwuzlaExpr(any_4)
+		any_7 :	 Solution: 0b00001011 (others possible)
+			 Expression: BitwuzlaExpr(any_7)
+		any_1 :	 Solution: 0b00000001 (others possible)
+			 Expression: BitwuzlaExpr(any_1)
+		R5 :	 Solution: 0b00000000000000000000000001110111 (others possible)
+			 Expression: BitwuzlaExpr(R5)
+		any_0 :	 Constant: 0b00001000
+		R0 :	 Constant: 0b00100000000000111111111111100110
+		any_8 :	 Solution: 0b10001011 (others possible)
+			 Expression: BitwuzlaExpr(any_8)
+		any_2 :	 Solution: 0b00001000 (others possible)
+			 Expression: BitwuzlaExpr(any_2)
+		R1 :	 Constant: 0b00000000000000000000000000000001
+		FPSCR :	 Solution: 0b00000000100000000000000000000011 (others possible)
+			 Expression: BitwuzlaExpr(FPSCR)
+		LR :	 Constant: 0b11111111111111111111111111111110
+		any_5 :	 Solution: 0b00000011 (others possible)
+			 Expression: BitwuzlaExpr(any_5)
+		R6 :	 Solution: 0b00000000000000000000000001110111 (others possible)
+			 Expression: BitwuzlaExpr(R6)
+		any_3 :	 Solution: 0b00001101 (others possible)
+			 Expression: BitwuzlaExpr(any_3)
+		R2 :	 Solution: 0b00000000000000000000000000000001 (others possible)
+			 Expression: Large symbolic expression
+		any_6 :	 Solution: 0b00000010 (others possible)
+			 Expression: BitwuzlaExpr(any_6)
+		R4 :	 Solution: 0b00000000000000000000000001110111 (others possible)
+			 Expression: BitwuzlaExpr(R4)
+	FP Variables:
+	Register file:
+		R1 :	 Constant: 0b00100000000000111111111111011000
+		R6 :	 Solution: 0b00000000000000000000000001110010 (others possible)
+			 Expression: Large symbolic expression
+		LR :	 Constant: 0b00000000000000000000001101110111
+		XPSR :	 Constant: 0b01100000000000000000000000000000
+		R4 :	 Solution: 0b00000000000000000000000001110010 (others possible)
+			 Expression: Large symbolic expression
+		R0 :	 Solution: 0b00000000000000000000000011111000 (others possible)
+			 Expression: Large symbolic expression
+		SP :	 Constant: 0b00100000000001000000000000000000
+		R2 :	 Solution: 0b00000000000000000000000010001110 (others possible)
+			 Expression: Large symbolic expression
+		FPSCR :	 Solution: 0b00000000110000000000000000000011 (others possible)
+			 Expression: Large symbolic expression
+		R5 :	 Solution: 0b00000000000000000000000001110010 (others possible)
+			 Expression: Large symbolic expression
+		R7 :	 Solution: 0b00000000000000000000000001110010 (others possible)
+			 Expression: Large symbolic expression
+		R8 :	 Solution: 0b00000000000000000000000001110010 (others possible)
+			 Expression: Large symbolic expression
+	Flags:
+
+Rounding mode : Ties toward zero
+
+
+Execution took : 524
+Result: Success
+
