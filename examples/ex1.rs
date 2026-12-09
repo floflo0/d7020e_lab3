@@ -27,7 +27,7 @@ fn get_sign(v: i32) -> i32 {
 #[no_mangle]
 #[inline(never)]
 fn addu(v0: u32) -> (u32, u32) {
-    (v0, v0 + v0)
+    (v0, u32::saturating_add(v0, v0))
 }
 
 #[no_mangle]
