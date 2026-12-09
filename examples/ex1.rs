@@ -33,7 +33,14 @@ fn addu(v0: u32) -> (u32, u32) {
 #[no_mangle]
 #[inline(never)]
 fn addi(v0: i32) -> (i32, i32) {
-    (v0, v0 + v0)
+    let sum = if v0 > i32::MAX / 2 {
+        i32::MAX
+    } else if v0 < i32::MIN / 2 {
+        i32::MIN
+    } else {
+        v0 + v0
+    };
+    (v0, sum)
 }
 
 #[entry]

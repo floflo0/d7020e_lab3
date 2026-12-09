@@ -341,15 +341,102 @@ Result: Failure panic
 
   [Paste output here]
 
+```
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ PATH 0 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+Visited:
+        addi
+Named variables :
+
+Function arguments:
+
+Final state :
+        Variables:
+                FPSCR :  Solution: 0b00000000110000000000000000000011 (others possible)
+                         Expression: BitwuzlaExpr(FPSCR)
+                R0 :     Solution: 0b11000000000000000000000000000011 (others possible)
+                         Expression: BitwuzlaExpr(R0)
+                LR :     Constant: 0b11111111111111111111111111111110
+                XPSR :   Constant: 0b00000000000000000000000000000000
+        FP Variables:
+        Register file:
+                R1 :     Solution: 0b10000000000000000000000000000000 (others possible)
+                         Expression: BitwuzlaExpr((bvadd R0 R0))
+                SP :     Constant: 0b00100000000001000000000000000000
+                R0 :     Solution: 0b11000000000000000000000000000101 (others possible)
+                         Expression: BitwuzlaExpr(R0)
+                LR :     Constant: 0b11111111111111111111111111111110
+                XPSR :   Solution: 0b00000000000000000000000000000000 (others possible)
+                         Expression: Large symbolic expression
+                FPSCR :  Solution: 0b00000000110000000000000000000000 (others possible)
+                         Expression: Large symbolic expression
+        Flags:
+
+Rounding mode : Ties toward zero
+
+
+Execution took : 6
+Result: Success
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ PATH 1 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+Logs:
+        <addi ()> -> [WARN]: PC : 0x170 -> in file library/core/src/num/imp/flt2dec/mod.rs on line 319: Forking due to conditional execution, both options are possible
+Visited:
+        addi
+        panic_const_add_overflow
+Constraints:
+
+        [CONSTRAINT]: un_named = 0x1
+Named variables :
+
+Function arguments:
+
+Final state :
+        Variables:
+                FPSCR :  Solution: 0b11111111111111111111111111111111 (others possible)
+                         Expression: BitwuzlaExpr(FPSCR)
+                SP :     Constant: 0b00100000000001000000000000000000
+                R0 :     Solution: 0b10111111111111111111111111111111 (others possible)
+                         Expression: BitwuzlaExpr(R0)
+                LR :     Constant: 0b11111111111111111111111111111110
+                R7 :     Solution: 0b11111111111111111111111111111111 (others possible)
+                         Expression: BitwuzlaExpr(R7)
+                XPSR :   Constant: 0b00000000000000000000000000000000
+        FP Variables:
+        Register file:
+                SP :     Constant: 0b00100000000000111111111111111000
+                R7 :     Constant: 0b00100000000000111111111111111000
+                XPSR :   Solution: 0b00110000000000000000000000000000 (others possible)
+                         Expression: Large symbolic expression
+                R0 :     Constant: 0b00000000000000000000001000000100
+                LR :     Constant: 0b00000000000000000000000110000011
+                R1 :     Solution: 0b01111111111111111111111111111110 (others possible)
+                         Expression: BitwuzlaExpr((bvadd R0 R0))
+                FPSCR :  Solution: 0b11111111111111111111111111111111 (others possible)
+                         Expression: Large symbolic expression
+        Flags:
+
+Rounding mode : Ties toward zero
+
+
+Execution took : 16
+Result: Failure panic
+```
+
   Rust is designed for safety, so it generates a panic (by default) if a signed integer addition overflows.
 
   [Which input value in signed integer in decimal triggered the panic]
+
+  v0 = 0b10111111111111111111111111111111 = -1073741825
 
   You should also have a success path.
 
   [Which input value in signed integer in decimal triggered the success path]
 
+  v0 = 0b11000000000000000000000000000011 = -1073741821
+
   [Which was the corresponding result (R1) in signed decimal]
+
+  R1 = 0b10000000000000000000000000000000 = -2147483648
 
   Now fix the code such that it returns the `i32::MAX` in case the value would overflow on the positive side and `i32::MIN` if it would overflow on the negative side. The ARMv7 instruction set offers a saturating add instruction, exposed by the `core` library through `i32::saturating_add`. This is one of the few instructions Symex does not yet support, you may look into extending Symex with support for saturating operations as a higher grade project. Hint, to avoid the saturating add instruction, you can use an `if then else` expression here.
 
@@ -359,19 +446,35 @@ Result: Failure panic
 
   [Your answer here]
 
+  I have 3 paths.
+
   Now let us analyze the paths.
 
   [Which input value in signed integer in decimal triggered a normal add]
 
+  v0 = 0b11111111111111111111111111111111 = -1
+
   [Which was the corresponding result (R1) expression? What does it mean?]
+
+  R1 = Expression: BitwuzlaExpr((bvshl R0 #b00000000000000000000000000000001))
+
+  It mean that R1 = R0 << 1
 
   [Which input value in unsigned integer in decimal triggered a positive saturating add]
 
+  v0 = 0b01100000000000000000000000000011 = 1610612739
+
   [Which was the corresponding result (R1)?]
+
+  R1 = 0b01111111111111111111111111111111 = 2147483647
 
   [Which input value in unsigned integer in decimal triggered a negative saturating add]
 
+  v0 = 0b10000000000000000000000000000001 = -2147483647
+
   [Which was the corresponding result (R1)?]
+
+  R1 = 0b10000000000000000000000000000000 = -2147483648
 
 ---
 
@@ -382,10 +485,3 @@ The idea here is to exercise analysis, panic detection and avoidance (not necess
 The examples shown are trivial, you could probably have come up with panic:ing solutions by hand. However, for more complex examples `symex` holds your hand. Our tool will automatically find ALL paths that lead up to a panic, not relying on You to figure them out manually (by e.g., extensive unit testing).
 
 Already at this point you have learned to reap the benefits of symbolic execution though the `symex` tool is in early stages.
-
-
-
-
-
-
-
