@@ -54,6 +54,11 @@ Formulate in your own words what potential problem(s) you see with this approach
 
 [Your answer here]
 
+Each recursive call uses additional stack space and execution time to save its
+state and return to the caller. Deep recursion can therefore use a lot of stack
+and may overflow it. In this example the input is bounded, but recursion still
+adds call overhead compared with a loop or a direct formula.
+
 Hint: What does a recursive call imply in the general case.
 
 ---
@@ -150,23 +155,40 @@ For each test, report three values
 
 Your answer for complexity_sum_recursive:
 
-[P, C]
+P = 10
+
+C = 269
 
 Your answer for complexity_sum_iterative:
 
-[P, C]
+P = 10
+
+C = 111
 
 Your answer for complexity_sum_formula:
 
-[P, C]
+P = 1
+
+C = 33
 
 In your own words, compare the P, C results obtained, and why did the complexity_sum_formula just produce one path?
 
 [Your answer here]
 
+The recursive and iterative versions each produce 10 paths because their control
+flow depends on the input, with separate paths for the assumed values 0 through
+9. The recursive version has the highest final-path cycle count (269), since it
+makes repeated function calls. The loop also repeats work, but avoids recursive
+call overhead (111 cycles). The formula is straight-line arithmetic, so it has
+no input-dependent branches and produces one path (33 cycles). The cycle counts
+describe the final path reported by Symex for this release build.
+
 Which one would you consider the best regarding performance?
 
 [Your answer here]
+
+The mathematical formula is fastest in these results: it uses the fewest cycles
+and only one path. The iterative version is next, and recursion is slowest.
 
 ---
 
