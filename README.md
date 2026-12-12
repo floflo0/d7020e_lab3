@@ -34,6 +34,13 @@ Write a short reflection in your own words below, showing how you gained underst
 
 [Your reflection here]
 
+Across the four exercises, I learned to use Symex to explore program paths,
+check behavior, and compare implementations. It helped me find and fix bugs such
+as integer overflow, estimate execution time to assess a system's
+responsiveness, and model a device to check that our program interacts with it
+correctly. Finally, I used Symex to compare implementations that have the same
+behavior but different performance costs.
+
 ---
 
 ## Install
@@ -42,7 +49,7 @@ For Windows WSL please confer to [WSL.md](WSL.md).
 
 `symex` is in early development and has not yet been released through `crates.io`. Instead you can install the tool directly from the git repo.
 
-Symex is a symbolic execution engine building on the Bitwuzla SMT solver, which in turn builds on the Cadical SAT solver. 
+Symex is a symbolic execution engine building on the Bitwuzla SMT solver, which in turn builds on the Cadical SAT solver.
 
 Bitwuzla and Cadical are not Rust projects, and must be built out-of-tree. For our use-case, the easiest option is to build Bitwuzla directly as a Symex dependency
 
@@ -70,7 +77,7 @@ Once you've installed Cadical, you can install Symex by running
 cargo install --git https://github.com/symex-rs/Symex.git --features=build-bitwuzla,verbose-results
 ```
 
-On MacOS, the Homebrew installation directory for Cadical is not on the default library search path, so you will need to add a Rust flag to tell the compiler where to find the Cadical library. By default using Homebrew, instead running 
+On MacOS, the Homebrew installation directory for Cadical is not on the default library search path, so you will need to add a Rust flag to tell the compiler where to find the Cadical library. By default using Homebrew, instead running
 
 ```shell
 RUSTFLAGS='-L /opt/homebrew/lib' cargo install --git https://github.com/symex-rs/Symex.git --features=build-bitwuzla,verbose-results
